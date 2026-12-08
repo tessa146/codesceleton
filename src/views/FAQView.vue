@@ -45,7 +45,6 @@
         align-items: center;
         max-width: 48em;
         border: 0.1em solid;
-
   }
 
     .consent {
