@@ -33,6 +33,17 @@ const router = createRouter({
       path: '/result/:id',
       name: 'ResultView',
       component: () => import('../views/ResultView.vue')
+    },
+    {
+      path: '/faq/',
+      name: 'FAQ',
+      component: () => import('../views/FAQView.vue')
+
+    },
+    {
+      path: '/compare/',
+      name: 'CompareProgramView',
+      component: () => import('/src/views/CompareProgramView.vue')
     }
   ]
 })
