@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "question": "Hur skiljer sig kurserna i början mellan olika tekniska program?"
+  },
+  {
+    "id": 2,
+    "question": "Finns det möjlighet att byta spår eller inriktning efter första året?"
+  },
+  {
+    "id": 3,
+    "question": "Hur många timmar laborationer och projekt brukar det vara per vecka?"
+  },
+  {
+    "id": 4,
+    "question": "Hur brukar examensarbetet i slutet av utbildningen gå till?"
+  }
+]

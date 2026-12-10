@@ -2,6 +2,8 @@
 
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
+  this.faqQuestions = [];
+  this.nextFaqId = 1;
   this.polls = {};
   this.polls['test'] = {
     lang: "en",
@@ -71,6 +73,16 @@ Data.prototype.addQuestion = function(pollId, q) {
     this.polls[pollId].questions.push(q);
   }
 }
+
+Data.prototype.addFaqQuestion = function(questiontext) {
+  const faqItem = {
+    id:this.nextFaqId++,
+    question: questiontext,
+  }
+  this.faqQuestions.push(faqItem);
+  console.log(faqItem);
+}
+
 
 Data.prototype.activateQuestion = function(pollId, qId = null) {
   if (this.pollExists(pollId)) {

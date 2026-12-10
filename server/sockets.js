@@ -17,6 +17,10 @@ function sockets(io, socket, data, staticData) {
     data.addQuestion(d.pollId, {q: d.q, a: d.a});
     socket.emit('questionUpdate', data.activateQuestion(d.pollId));
   });
+  socket.on('addFaqQuestion', function(d) {
+    data.addFaqQuestion(d.question);
+    socket.emit("faqQuestionReceived", d.question);
+  });
 
   socket.on('joinPoll', function(pollId) {
     socket.join(pollId);

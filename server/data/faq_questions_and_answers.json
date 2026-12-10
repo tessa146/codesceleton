@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "question": "Hur ser studietakten ut?",
+    "answer": "Den motsvarar heltidsstudier på cirka 40 timmar i veckan."
+  },
+  {
+    "id": 2,
+    "question": "Behöver jag ha förkunskaper i programmering?",
+    "answer": "Nej, grunderna gås igenom från start under första terminen."
+  },
+  {
+    "id": 3,
+    "question": "Hur mycket schemalagd undervisning brukar det vara?",
+    "answer": "Det varierar mellan kurser och perioder, men består ofta av föreläsningar, lektioner, laborationer och grupparbete tillsammans med självstudier."
+  },
+  {
+    "id": 4,
+    "question": "Hur fungerar examinationerna i kurserna?",
+    "answer": "Vanliga examinationsformer är skriftliga tentamina, inlämningsuppgifter, laborationsredovisningar och projektarbeten."
+  },
+  {
+    "id": 5,
+    "question": "Finns det möjlighet att åka på utbytesstudier under utbildningen?",
+    "answer": "Ja, många studenter åker på utbyte under en termin senare i programmet efter att grundkurserna är avklarade."
+  },
+  {
+    "id": 6,
+    "question": "Hur brukar samarbetet med näringslivet eller branschen se ut?",
+    "answer": "Det förekommer bland annat genom gästföreläsningar, studiebesök, examensarbeten och projekt kopplade till verkliga case."
+  },
+  {
+    "id": 7,
+    "question": "Hur är sammanhållningen bland studenterna på programmet?",
+    "answer": "Många kurser bygger på grupparbete och labbar, vilket gör det lätt att lära känna kursare både i studierna och på fritiden."
+  },
+  {
+    "id": 8,
+    "question": "Vad kan man arbeta med efter examen?",
+    "answer": "Utbildningen öppnar dörrar till roller inom teknik, analys, utveckling, projektledning och rådgivning i både privat och offentlig sektor."
+  },
+  {
+    "id": 9,
+    "question": "Hur mycket matematik är det på programmet?",
+    "answer": "Under de första åren läser man flera grundläggande kurser i matematik, som envariabelanalys, flervariabelanalys, linjär algebra och matematisk statistik, som sedan används i tekniska kurser."
+  },
+  {
+    "id": 10,
+    "question": "Går det att kombinera studierna med extrajobb eller studentengagemang?",
+    "answer": "Ja, många engagerar sig i sektionen, nationer eller har ett extrajobb vid sidan av studierna, men under tentaperioder behöver man oftast prioritera plugget."
+  },
+  {
+    "id": 11,
+    "question": "Vilka inriktningar eller valmöjligheter finns längre fram i utbildningen?",
+    "answer": "Senare i programmet väljer man fördjupning och valbara kurser utifrån intresse, till exempel inom IT, energi, systemanalys eller hållbar utveckling."
+  },
+  {
+    "id": 12,
+    "question": "Hur ser en vanlig skoldag ut?",
+    "answer": "En dag kan innehålla en förmiddagsföreläsning, en lektion eller datorlabb på eftermiddagen och egen studietid med kursare mellan passen."
+  },
+  {
+    "id": 13,
+    "question": "Behöver man en särskilt kraftfull dator för utbildningen?",
+    "answer": "Nej, en vanlig bärbar dator räcker långt för programmering, rapportskrivning och beräkningsprogram, och vid tyngre uppgifter finns universitetets datorsalar."
+  },
+  {
+    "id": 14,
+    "question": "Vad händer om man inte klarar en tenta på första försöket?",
+    "answer": "Det är helt normalt och det finns alltid omtentamenstillfällen senare under läsåret där man kan skriva tentan igen."
+  },
+  {
+    "id": 15,
+    "question": "Hur är mottagningen för nya studenter i början av terminen?",
+    "answer": "Mottagningen ordnas av äldre studenter med både sociala aktiviteter och praktisk introduktion så att man snabbt lär känna klassen och hittar på campus."
+  },
+  {
+    "id": 16,
+    "question": "Hur mycket grupparbete ingår i kurserna?",
+    "answer": "I många projekt- och tillämpningskurser arbetar man i mindre grupper, vilket tränar samarbete, kommunikation och projektplanering."
+  }
+]
