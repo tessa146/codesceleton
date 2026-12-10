@@ -1,0 +1,16 @@
+[
+    {
+    "id": 1,
+    "question": "Välj de ämnen du föredrar",
+    "max": 3,
+    "alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
+
+},
+
+    {
+    "id": 2,
+    "question": "Välj de ämnen du helst undviker",
+    "max": 3,
+    "alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
+}
+]

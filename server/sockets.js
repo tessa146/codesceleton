@@ -1,5 +1,6 @@
 function sockets(io, socket, data, staticData) {
   
+
   socket.on('getUILabels', function(lang) {
     socket.emit('uiLabels', staticData.getUILabels(lang));
   });

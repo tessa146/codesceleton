@@ -1,38 +1,33 @@
 <template>
-  <header>
-    <div v-bind:class="['hamburger', {'close': !hideNav}]" 
-         v-on:click="toggleNav">
-    </div>
-    <div class="logo">
-      <img src="/img/logo.png">
-      Coursy course polling tool 
-      <img src="../assets/logo.svg">
-    </div>
-  </header>
   <ResponsiveNav v-bind:hideNav="hideNav">
     <button v-on:click="switchLanguage">
       {{ uiLabels.changeLanguage }}
     </button>
-    <router-link to="/create/">
-      {{ uiLabels.createPoll }}
-    </router-link>
-    <a href="">
-      {{ uiLabels.about }}
-    </a>
-    <a href="">FAQ</a>
   </ResponsiveNav>
-  <h1>{{ uiLabels["sales-pitch"] }}</h1>
-  <h2>{{ uiLabels.subHeading }}</h2>
-  <label>
-    Write poll id: 
-    <input type="text" v-model="newPollId">
-  </label>
-  <router-link v-bind:to="'/lobby/' + newPollId">
-    {{ uiLabels.participatePoll }}
-  </router-link>
+  <header>
+    <h1>{{ uiLabels.startPageTitle }}</h1>
+    </header>
+    <main>
+      <section id="startQuiz">
+        <StartQuizButton
+          v-bind:description="uiLabels.startQuizDescription"
+          v-bind:buttonText="uiLabels.startQuizButtonText"
+          v-bind:link="'/quiz/'"
+           />
+          
+      </section>
+      <section id="chooseSelf">
+        <ChooseSelfButton
+          v-bind:description="uiLabels.chooseSelfDescription"
+          v-bind:buttonText="uiLabels.chooseSelfButtonText"
+          v-bind:link="'/compare/'" />
+          </section>
+    </main>
 </template>
 
 <script>
+import StartQuizButton from '@/components/startQuizButton.vue';
+import ChooseSelfButton from '@/components/chooseSelfButton.vue';
 import ResponsiveNav from '@/components/ResponsiveNav.vue';
 import io from 'socket.io-client';
 const socket = io("localhost:3000");
@@ -40,7 +35,9 @@ const socket = io("localhost:3000");
 export default {
   name: 'StartView',
   components: {
-    ResponsiveNav
+    ResponsiveNav,
+    StartQuizButton,
+    ChooseSelfButton
   },
   data: function () {
     return {
@@ -73,16 +70,17 @@ export default {
 </script>
 <style scoped>
   header {
-    background-color: gray;
+    background-color: rgb(186, 50, 50);
     width: 100%;
     display: grid;
-    grid-template-columns: 2em auto;
+    text-align: center;
+
   }
   .logo {
     text-transform: uppercase;
     letter-spacing: 0.25em;
     font-size: 2.5rem;
-    color: white;
+    color: rgb(255, 255, 255);
     padding-top:0.2em;
   }
   .logo img {
@@ -91,7 +89,7 @@ export default {
     margin-right: 0.5rem; 
   }
   .hamburger {
-    color:white;
+    color:rgb(255, 255, 255);
     width:1em;
     display: flex;
     align-items: center;

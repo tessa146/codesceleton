@@ -1,4 +1,17 @@
-{
+{	
+	"startPageTitle": "Hitta rätt utbildning för dig",
+	"startQuizDescription": "Hitta rätt utbildning för dig genom att ta vårt quiz",
+	"startQuizButtonText": "Starta quiz",
+	"chooseSelfDescription": "Välj själv bland våra utbildningar och hitta den som passar dig bäst",
+	"chooseSelfButtonText": "Välj själv",
+
+
+	"adminPageTitle": "Admin svarssida",
+	"answerPlaceholder": "Skriv ditt svar på frågan här",
+	"submitAnswerButtonText": "Skicka svar",
+	"throwQuestionButtonText": "Släng fråga",
+
+
 	"sales-pitch": "Svar. Helt. Enkelt.",
 	"subHeading": "Ett enkelt enkätverktyg",
 	"invite": "Bjud in deltagare med den här länken:",

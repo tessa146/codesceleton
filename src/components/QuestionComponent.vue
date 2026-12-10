@@ -11,8 +11,8 @@ export default {
     question: Object
   },
   emits: ["answer"],
-  methods: {
-    answer: function (answer) {
+  methods: { 
+    answer: function (answer) { 
       this.$emit("answer", answer);
     } 
   }

@@ -1,4 +1,16 @@
-{
+{	
+	"startPageTitle": "Find the right programme for you",
+	"startQuizDescription": "Find the right programme for you by taking our quiz",
+	"startQuizButtonText": "Start quiz",
+	"chooseSelfDescription": "Explore our programmes and find the one that suits you best",
+	"chooseSelfButtonText": "Choose yourself",
+
+	"adminPageTitle": "Admin response page",
+	"answerPlaceholder": "Write your answer here",
+	"submitAnswerButtonText": "Submit answer",
+	"throwQuestionButtonText": "Discard question",
+	
+
 	"sales-pitch": "Simply. Great. Polling.",
 	"subHeading": "A simple polling tool",
 	"invite": "Invite participants with this link:",

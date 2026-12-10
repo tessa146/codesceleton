@@ -1,9 +1,11 @@
-import { createServer } from "http";
+//så server kan skapas
+import { createServer } from "http";  
 import { Server } from "socket.io";
 
+//skapar server
 const httpServer = createServer();
 const io = new Server(httpServer, {
-    cors: {
+    cors: { /*cors styr vilka webbplatser som får hämta data*/ 
       origin: "http://localhost:5173",
       methods: ["GET"],
       credentials: true
@@ -18,14 +20,15 @@ import { StaticData } from "./StaticData.js";
 //
 import { sockets } from "./sockets.js";
 
-let data = new Data();
+let data = new Data();  
 let staticData = new StaticData();
 
-io.on('connection', function (socket) {
-  sockets(this, socket, data, staticData);
+
+io.on('connection', function (socket) { 
+  sockets(this, socket, data, staticData); 
 });
 
 const PORT = process.env.PORT || 3000;
-httpServer.listen(PORT, function() {
+httpServer.listen(PORT, function() { 
     console.log("Socket.io server running on http://localhost:" + PORT);
 });
