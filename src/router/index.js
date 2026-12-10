@@ -15,11 +15,6 @@ const router = createRouter({
       component: () => import('../views/PollView.vue')
     },
     {
-      path: '/questions/',
-      name: 'Question',
-      component: () => import('../views/Questions.vue')
-    },
-    {
       path: '/lobby/:id',
       name: 'LobbyView',
       component: () => import('../views/LobbyView.vue')
