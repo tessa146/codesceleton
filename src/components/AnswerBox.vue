@@ -4,17 +4,16 @@
             rows="4" 
             cols="50" 
             maxlength="500"
-            placeholder="Skriv ditt svar på frågan här">  
-        </textarea>
-        <p>{{ answer }}</p>
-        <button v-on:click="submitAnswer">Skicka svar</button>
+            v-bind:placeholder="answerPlaceholder">  
+        </textarea><br>
+        <button v-on:click="submitAnswer">{{ buttonText }}</button>
     </div>
 </template>
 
 
 <script>
 export default {
-    props: ['questionID'],
+    props: ['questionID', 'buttonText', 'answerPlaceholder'],
     data: function() {
         return {
             answer: ""

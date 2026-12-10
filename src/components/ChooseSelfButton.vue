@@ -1,8 +1,7 @@
 <template>
     <div>
-        <h2>{{ title}}</h2>
         <p>{{ description}}</p>
-        <button v-bind:link="link" v-on:click="goToLink">Välj själv</button>
+        <button v-on:click="goToLink">{{ buttonText }}</button>
     </div>
 </template>
 
@@ -10,7 +9,7 @@
 
 
 export default {
-    props: ['description', 'link'],
+    props: ['description', 'link', 'buttonText'],
     methods: {
         goToLink() {
             this.$router.push(this.link);

@@ -1,14 +1,13 @@
 <template>
     <div>
-        <h2>{{ title}}</h2>
         <p>{{ description}}</p>
-        <button v-on:click="goToLink">Starta quiz</button>
+        <button v-on:click="goToLink">{{ buttonText }}</button>
     </div>
 </template>
 
 <script>
 export default {
-    props: ['description', 'link'],
+    props: ['description', 'link', 'buttonText'],
     methods: {
         goToLink() {
             if (this.link) {
