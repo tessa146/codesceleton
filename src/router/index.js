@@ -7,7 +7,8 @@ const router = createRouter({
     {
       path: '/',
       name: 'Start',
-      component: StartView
+      component: StartView,
+      meta:{title: 'crumbStart'}
     },
       {
       path: '/poll/:id',
@@ -33,29 +34,38 @@ const router = createRouter({
     {
       path: '/faq/',
       name: 'FAQ',
-      component: () => import('../views/FAQView.vue')
+      component: () => import('../views/FAQView.vue'),
+      meta:{title: 'crumbFAQ'}
     },
 
     {
       path: '/questions/',
       name: 'Question',
-      component: () => import('../views/Questions.vue')
+      component: () => import('../views/Questions.vue'),
+      meta:{title: 'crumbQuestions'}
     },
 
     {
       path: '/compare/',
       name: 'CompareProgramView',
-      component: () => import('/src/views/CompareProgramView.vue')
+      component: () => import('/src/views/CompareProgramView.vue'),
+      meta:{title: 'crumbCompareProgram'}
     },
    
     {
       path: '/admin/',
       name: 'AdminView',
       component: () => import('../views/AdminView.vue')
+      
+    }, 
+    {
+      path: '/ranking/',
+      name: 'RankingView',
+      component: () => import('../views/RankingView.vue'),
+      meta:{title: 'crumbRanking'}
     }
-
-    
   ]
+
 })
 
 export default router

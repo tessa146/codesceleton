@@ -11,15 +11,17 @@
 	"submitAnswerButtonText": "Skicka svar",
 	"throwQuestionButtonText": "Släng fråga",
 
+	"yourProgramRanking": "Din programranking",
+	"rankingColumn": "Ranking",
+	"programColumn": "Program",
+	"faqColumn": "Vanliga frågor och svar",
+	"comparePrograms": "Jämför program",
+	"changeLanguage":"English",
 
-	"sales-pitch": "Svar. Helt. Enkelt.",
-	"subHeading": "Ett enkelt enkätverktyg",
-	"invite": "Bjud in deltagare med den här länken:",
-	"createPoll": "Skapa röstning",
-	"participatePoll": "Delta i röstning",
-	"question": "Fråga",
-	"randomCourseQuestion": "Skapa slumpad kursfråga",
-	"changeLanguage": "Change to English",
-	"about": "Om oss",
-	"participateInPoll": "Delta i enkäten"
+	"crumbStart": "Start",
+	"crumbQuiz": "Quiz",
+	"crumbRanking": "Ranking",
+	"crumbFAQ": "Vanliga frågor och svar",
+	"crumbCompareProgram": "Jämför program",
+	"crumbQuestions": "Quiz"
 }
