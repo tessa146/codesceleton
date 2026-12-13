@@ -71,16 +71,14 @@
             sessionStorage.setItem('trail', JSON.stringify(this.trail));
         }
     },
-   
- 
 }
-
 </script>
 
 
 <style>
     .crumbLink{
     text-decoration:none;
+    
 }
 
 </style>

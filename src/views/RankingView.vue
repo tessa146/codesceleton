@@ -1,8 +1,10 @@
 <template>
-  <ResponsiveNav v-bind:hideNav="hideNav">
-    <button v-on:click="switchLanguage" >
+  <button class=langButton v-on:click="switchLanguage" >
       {{ uiLabels.changeLanguage }}
-    </button>
+  </button>
+
+  <ResponsiveNav v-bind:hideNav="hideNav">
+  
   </ResponsiveNav>
 
     <h1> {{uiLabels.yourProgramRanking}} </h1>
@@ -117,6 +119,17 @@
 }
 .faqButton:hover {
   cursor: pointer;
+}
+.langButton {
+  position: absolute;
+  left: 0;
+  height: 6em;
+  width: 8em;
+
+}
+.langButton:hover {
+  cursor: pointer;
+  background-color: lightpink;
 }
 
 </style>
