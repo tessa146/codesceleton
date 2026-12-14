@@ -66,6 +66,12 @@ export default {
 </script>
 
 <style scoped>
+
+.startPage {
+    background-color: rgb(248, 250, 227);
+    min-height: 100vh;  /*bakgrundsfärg till 100 procent av det synliga fönstret*/
+  }
+
   header {
     background-color: rgb(186, 50, 50);
     width: 100%;
@@ -73,17 +79,14 @@ export default {
     text-align: center;
     padding: 2em 0; 
   }
+
   header h1 {
     font-size: 2em;
     color: white;
     text-shadow: 0.1em 0.1em 0.3em #000000;
     font-family: 'Times New Roman', serif;
   }
-  .startPage {
-    background-color: rgb(248, 250, 227);
-    min-height: 100vh;  /*bakgrundsfärg till 100 procent av det synliga fönstret*/
-  }
-    
+  
   main {
     display: grid;
     grid-template-columns: auto auto;
