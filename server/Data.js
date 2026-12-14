@@ -3,7 +3,10 @@
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
   this.faqQuestions = [];
+  this.answeredFaqQuestions = [];
   this.nextFaqId = 1;
+  
+  
   this.polls = {};
   this.polls['test'] = {
     lang: "en",
@@ -82,7 +85,29 @@ Data.prototype.addFaqQuestion = function(questiontext) {
   this.faqQuestions.push(faqItem);
   console.log(faqItem);
 }
+Data.prototype.throwQuestion=function(questionID) {
+  for (let i=0; i < this.faqQuestions.length; i++) {
+    if (this.faqQuestions[i].id === questionID) {
+      this.faqQuestions.splice(i,1);
+      break;
+    }
+  }
+}
 
+Data.prototype.submitFaqAnswer = function(questionID, answer)
+{
+  for (let i=0; i < this.faqQuestions.length; i++) {
+    if (this.faqQuestions[i].id === questionID) {
+      this.answeredFaqQuestions.push({
+        id: questionID,
+        question: this.faqQuestions[i].text,
+        answer: answer
+      });
+      this.faqQuestions.splice(i,1);
+      break;
+    }
+  }
+}
 
 Data.prototype.activateQuestion = function(pollId, qId = null) {
   if (this.pollExists(pollId)) {
