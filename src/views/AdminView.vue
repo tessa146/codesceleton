@@ -1,18 +1,15 @@
 <template>
-    <ResponsiveNav v-bind:hideNav="hideNav">
     <button v-on:click="switchLanguage">
       {{ uiLabels.changeLanguage }}
     </button>
-  </ResponsiveNav>
-   <h1>{{uiLabels.adminPageTitle}}</h1>
+    <ResponsiveNav v-bind:hideNav="hideNav">
+    </ResponsiveNav>
+    <h1>{{uiLabels.adminPageTitle}}</h1>
     <main>
-       
         <section class="questions"
             v-for="question in questions"
             v-bind:key="question.ID">
-            <section class="question"> <!--använd komponent skapats för FAQ-->
-                <Question 
-                v-bind:question="question" />
+            <section class="question">
                 <p>{{ question.text }}</p>
             </section>
             <section class="answerBox">
@@ -79,14 +76,30 @@ export default {
       socket.emit( "getUILabels", this.lang );
     },
         submitAnswer({questionID, answer}) {
-            //skicka till FAQ och ta bort frågan från adminsidan
+            socket.emit('submitAnswer', {questionID, answer});
+
+            //nedanstående tar bort fråga efter svar skickats
+            for (let i = 0; i < this.questions.length; i++) {
+                if (this.questions[i].ID === questionID) {
+                    this.questions.splice(i, 1);
+                    break;
+                }
+            }
+            
            
         },
         throwQuestion(questionID) {
-            //skriv så att frågan raderas och försvinner från adminsidan
+            socket.emit('throwQuestion', questionID);
+
+            //nedanstående tar bort fråga efter den kastats
+            for (let i = 0; i < this.questions.length; i++) {
+                if (this.questions[i].ID === questionID) {
+                    this.questions.splice(i, 1);
+                    break;
+                }
+            }
+            
         }
     }
 }
-
 </script>
-
