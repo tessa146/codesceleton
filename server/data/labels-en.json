@@ -10,6 +10,11 @@
 	"submitAnswerButtonText": "Submit answer",
 	"throwQuestionButtonText": "Discard question",
 	
+	"yourProgramRanking": "Your programme ranking",
+	"rankingColumn": "Ranking",
+	"programColumn": "Programme",
+	"faqColumn": "Frequently asked questions",
+	"comparePrograms": "Compare programs",
 
 	"sales-pitch": "Simply. Great. Polling.",
 	"subHeading": "A simple polling tool",
@@ -25,5 +30,11 @@
 	"answersOnQuestions": "Have your questions answered by current students in the program!",
 	"othersQuestions": "See answers on others questions below",
 	"concentText": "It is okay to anonymously show my question for others",
-	"questionText": "Write your questions here"
+	"questionText": "Write your questions here",
+	"crumbStart": "Start",
+	"crumbQuiz": "Quiz",
+	"crumbRanking": "Ranking",
+	"crumbFAQ": "FAQ",
+	"crumbCompareProgram": "Compare programs",
+	"crumbQuestions": "Questions"
 }

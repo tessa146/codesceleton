@@ -11,6 +11,11 @@
 	"submitAnswerButtonText": "Skicka svar",
 	"throwQuestionButtonText": "Släng fråga",
 
+	"yourProgramRanking": "Din programranking",
+	"rankingColumn": "Ranking",
+	"programColumn": "Program",
+	"faqColumn": "Vanliga frågor och svar",
+	"comparePrograms": "Jämför program",
 
 	"sales-pitch": "Svar. Helt. Enkelt.",
 	"subHeading": "Ett enkelt enkätverktyg",
@@ -26,6 +31,12 @@
 	"answersOnQuestions": "Få svar på dina frågor från studenter på programmet!",
 	"othersQuestions": "Se svaren på frågor som andra har ställt",
 	"concentText": "Kan vi anonymt visa din fråga för andra på denna sida?",
-	"questionText": "Skriv din fråga här"
+	"questionText": "Skriv din fråga här",
 
+	"crumbStart": "Start",
+	"crumbQuiz": "Quiz",
+	"crumbRanking": "Ranking",
+	"crumbFAQ": "Vanliga frågor och svar",
+	"crumbCompareProgram": "Jämför program",
+	"crumbQuestions": "Quiz"
 }
