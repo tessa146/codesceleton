@@ -9,12 +9,13 @@
        
         <section class="questions"
             v-for="question in questions"
-            v-bind:key="question.ID">
-            <section class="question"> <!--använd komponent skapats för FAQ-->
+            v-bind:key="question.id"> <!--använd komponent skapats för FAQ-->
+            <!--<section class="question"> 
                 <Question 
-                v-bind:question="question" />
+                v-bind:question="question" /> -->
+                <section class="question">
                 <p>{{ question.text }}</p>
-            </section>
+                </section>
             <section class="answerBox">
                 <AnswerBox 
                     v-bind:questionID="question.ID"
@@ -54,18 +55,21 @@ export default {
             uiLabels: {},
             lang: localStorage.getItem( "lang") || "en",
             hideNav: true,
-
+            questions: []
             //testfrågor
-            questions: [
+            /*questions: [
                 { ID: 1, text: "Vad är ditt namn?" },
                 { ID: 2, text: "Vad är din favoritfärg?" },
                 
-            ]
+            ]*/
         }
     },
     created: function () {
     socket.on( "uiLabels", labels => this.uiLabels = labels );
+    socket.on("faqQuestionsUpdate", questions => {
+    this.questions = questions; });
     socket.emit( "getUILabels", this.lang );
+    socket.emit("getFaqQuestions");
   },
     methods: {
         switchLanguage: function() {

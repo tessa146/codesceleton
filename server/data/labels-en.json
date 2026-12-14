@@ -20,5 +20,10 @@
 	"randomCourseQuestion": "Generate random course question",
 	"changeLanguage": "Byt till svenska",
 	"about": "About",
-	"participateInPoll": "Participate in poll"
+	"participateInPoll": "Participate in poll",
+
+	"answersOnQuestions": "Have your questions answered by current students in the program!",
+	"othersQuestions": "See answers on others questions below",
+	"concentText": "It is okay to anonymously show my question for others",
+	"questionText": "Write your questions here"
 }

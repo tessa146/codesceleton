@@ -77,7 +77,7 @@ Data.prototype.addQuestion = function(pollId, q) {
 Data.prototype.addFaqQuestion = function(questiontext) {
   const faqItem = {
     id:this.nextFaqId++,
-    question: questiontext,
+    text: questiontext,
   }
   this.faqQuestions.push(faqItem);
   console.log(faqItem);

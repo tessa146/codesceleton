@@ -21,5 +21,11 @@
 	"randomCourseQuestion": "Skapa slumpad kursfråga",
 	"changeLanguage": "Change to English",
 	"about": "Om oss",
-	"participateInPoll": "Delta i enkäten"
+	"participateInPoll": "Delta i enkäten",
+
+	"answersOnQuestions": "Få svar på dina frågor från studenter på programmet!",
+	"othersQuestions": "Se svaren på frågor som andra har ställt",
+	"concentText": "Kan vi anonymt visa din fråga för andra på denna sida?",
+	"questionText": "Skriv din fråga här"
+
 }
