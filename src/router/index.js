@@ -32,7 +32,7 @@ const router = createRouter({
     },
     
     {
-      path: '/faq/',
+      path: '/faq/:programid',
       name: 'FAQ',
       component: () => import('../views/FAQView.vue'),
       meta:{title: 'crumbFAQ'}

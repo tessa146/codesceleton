@@ -20,7 +20,6 @@ export default {
 
 <style scoped>
     .faq_card {
-        width: 32%;
         background-color: rgb(240, 196, 240);
         border-radius: 0.5em;
         overflow: hidden;

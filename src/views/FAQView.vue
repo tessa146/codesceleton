@@ -3,10 +3,12 @@
     <button v-on:click="switchLanguage">
       {{ uiLabels.changeLanguage }}
     </button>
+    <button v-on:click=toggleWideScreen> Toggle wideScreen </button>
+    <p> wideScreen: {{ this.wideScreen }} </p>
   </ResponsiveNav>
     <header>
         <h1>FAQ</h1>
-        <!-- <h2> programmeName </h2> -->
+        <!-- <h2> programName </h2> -->
         <h2> {{uiLabels.answersOnQuestions}} </h2>
     </header>
     <div :class="{
@@ -22,6 +24,10 @@
                 v-for="item in questions"
                   v-bind:key="item.id"
                   v-bind:faq="item"
+                  :class="{
+                    wideView: wideScreen,
+                    skinnyView: !wideScreen
+                  }"
               />
             </div>
         </section>
@@ -47,15 +53,22 @@
     import FAQ from '../components/OneFAQ.vue'
     import ResponsiveNav from '../components/ResponsiveNav.vue';
     import faqData from '../../server/data/faq_questions_and_answers.json'
+    import programs from '../../server/data/program_names_sv.json'
     import io from 'socket.io-client';
     const socket = io("localhost:3000");
 
     export default {
         name: 'FAQView',
+        props: { programid: {
+                    type: String,
+                    required: true
+                    }
+        },
         components: {
         FAQ,
         ResponsiveNav
         },
+
         data: function () {
         return {
             questions:faqData,
@@ -63,8 +76,20 @@
             sq: false,
             lang: localStorage.getItem( "lang") || "en",
             hideNav: true,
-            uiLabels: {}
-        }
+            uiLabels: {},
+            wideScreen: true,
+            
+            }
+        },
+        computed: {
+            /*programId() {
+                return Object.keys(this.programs)
+                        .filter(id => id.endsWith('2Y'));
+            },*/
+            programName(){
+                return this.programs[this.programid][0]
+            }
+            
         },
         created: function () {
             socket.on( "uiLabels", labels => this.uiLabels = labels );
@@ -86,19 +111,27 @@
             },
             submitQuestion: function () {
             socket.emit("addFaqQuestion", { question: this.nq })
+            },
+            toggleWideScreen: function () {
+                this.wideScreen = !this.wideScreen;
             }
         }
     }
 </script>
 
 <style scoped>
-
-    .faq { /* delen med endast frågerutor*/
-        display: flex;
-        flex-wrap: wrap;
+    .faq {
+        padding: 1em 2em 6em;
         gap: 1rem;
-        padding: 1em 2em;
-        padding-bottom: 6em;
+    }   
+    .skinnyView .faq { /* delen med endast frågerutor*/
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+            }
+    .wideView .faq { /* delen med endast frågerutor*/
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
             }
 
     footer { 
