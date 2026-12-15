@@ -54,7 +54,6 @@ const router = createRouter({
       component: () => import('../views/AdminView.vue')
     }
 
-    
   ]
 })
 
