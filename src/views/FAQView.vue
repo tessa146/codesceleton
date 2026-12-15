@@ -95,8 +95,12 @@
             socket.on( "uiLabels", labels => this.uiLabels = labels );
             socket.emit( "getUILabels", this.lang );
             socket.on("faqQuestionReceived", function (questionText) {
-            console.log("Fråga mottagen av klienten:", questionText);
+                console.log("Fråga mottagen av klienten:", questionText);
             });
+             socket.on("answeredFaqQuestionsUpdate", questions => {
+                this.questions = [...faqData, ...questions];
+            });
+            socket.emit("getAnsweredFaqQuestions")
         },
         methods: {
             switchLanguage: function() {

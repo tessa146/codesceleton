@@ -13,18 +13,18 @@
             v-for="question in questions"
             v-bind:key="question.id">
             <section class="questionFromFAQ">
-                <p>{{ question.text }}</p>
+                <p>{{ question.text}}</p>
                 </section>
             <section class="answerBox">
                 <AnswerBox 
-                    v-bind:questionID="question.ID"
+                    v-bind:questionID="question.id"
                     v-bind:answerPlaceholder="uiLabels.answerPlaceholder"
                     v-bind:buttonText="uiLabels.submitAnswerButtonText"
-                    v-on:submitAnswer="submitAnswer" />
+                    v-on:submitFaqAnswer="submitFaqAnswer" />
             </section>
             <section class="throwQuestionButton">
                 <ThrowQuestionButton
-                    v-bind:questionID="question.ID"
+                    v-bind:questionID="question.id"
                     v-bind:buttonText="uiLabels.throwQuestionButtonText"
                     v-on:throwQuestion="throwQuestion" />
             </section>
@@ -55,12 +55,6 @@ export default {
             lang: localStorage.getItem( "lang") || "en",
             hideNav: true,
             questions: []
-            //testfrågor
-            /*questions: [
-                { ID: 1, text: "Vad är ditt namn?" },
-                { ID: 2, text: "Vad är din favoritfärg?" },
-                
-            ]*/
         }
     },
     created: function () {
@@ -81,29 +75,12 @@ export default {
       localStorage.setItem( "lang", this.lang );
       socket.emit( "getUILabels", this.lang );
     },
-        submitAnswer({questionID, answer}) {
-            socket.emit('submitAnswer', {questionID, answer});
-
-            //nedanstående tar bort fråga efter svar skickats
-            for (let i = 0; i < this.questions.length; i++) {
-                if (this.questions[i].ID === questionID) {
-                    this.questions.splice(i, 1);
-                    break;
-                }
-            }
+        submitFaqAnswer({questionID, answer}) {
+            socket.emit('submitFaqAnswer', {questionID, answer});
             
-           
         },
         throwQuestion(questionID) {
             socket.emit('throwQuestion', questionID);
-
-            //nedanstående tar bort fråga efter den kastats
-            for (let i = 0; i < this.questions.length; i++) {
-                if (this.questions[i].ID === questionID) {
-                    this.questions.splice(i, 1);
-                    break;
-                }
-            }
             
         }
     }

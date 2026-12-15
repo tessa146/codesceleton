@@ -29,6 +29,21 @@ function sockets(io, socket, data, staticData) {
     socket.emit("faqQuestionsUpdate", data.faqQuestions);
   });
 
+  socket.on('throwQuestion', function(questionID) {
+    data.throwQuestion(questionID);
+    io.emit("faqQuestionsUpdate", data.faqQuestions);
+  });
+
+  socket.on('submitFaqAnswer', function(d) {
+    data.submitFaqAnswer(d.questionID, d.answer);
+    io.emit('faqQuestionsUpdate', data.faqQuestions);
+    io.emit('answeredFaqQuestionsUpdate', data.answeredFaqQuestions);
+  });
+
+  socket.on('getAnsweredFaqQuestions', function() {
+    socket.emit('answeredFaqQuestionsUpdate', data.answeredFaqQuestions);
+  });
+  
   socket.on('joinPoll', function(pollId) {
     socket.join(pollId);
     socket.emit('questionUpdate', data.activateQuestion(pollId))
@@ -52,6 +67,8 @@ function sockets(io, socket, data, staticData) {
     data.submitAnswer(d.pollId, d.answer);
     io.to(d.pollId).emit('submittedAnswersUpdate', data.getSubmittedAnswers(d.pollId));
   }); 
+
 }
+
 
 export { sockets };

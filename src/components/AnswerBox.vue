@@ -4,7 +4,7 @@
             maxlength="500"
             v-bind:placeholder="answerPlaceholder">  
         </textarea>
-        <button v-on:click="submitAnswer">{{ buttonText }}</button>
+        <button v-on:click="submitFaqAnswer">{{ buttonText }}</button>
     </div>
 </template>
 
@@ -18,9 +18,9 @@ export default {
         }
     },
     methods: {
-        submitAnswer() {
-            this.$emit('submitAnswer', { questionID: this.questionID, answer: this.answer });
-            this.answer = ""; // Clear the answer after submission
+        submitFaqAnswer() {
+            this.$emit('submitFaqAnswer', { questionID: this.questionID, answer: this.answer });
+            this.answer = ""; 
         }
     }
 }

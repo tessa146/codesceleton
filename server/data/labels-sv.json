@@ -38,5 +38,25 @@
 	"crumbRanking": "Ranking",
 	"crumbFAQ": "Vanliga frågor och svar",
 	"crumbCompareProgram": "Jämför program",
-	"crumbQuestions": "Quiz"
+	"crumbQuestions": "Quiz",
+
+	"questionsTitle": "Svara på frågorna för att gå vidare!",
+	"questionsDescription": "Svara på frågorna nedan:",
+	"nextButton": "Nästa!",
+	"maxChoices": "Välj max",
+
+	"questions": [
+		{
+		"id": 1,
+    	"question": "Välj de ämnen du gillar",
+    	"max": 3,
+    	"alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
+		},
+		{
+		"id": 2,
+    	"question": "Välj de ämnen du ogillar",
+   		"max": 3,
+    	"alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
+}
+	]
 }
