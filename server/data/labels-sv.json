@@ -11,6 +11,11 @@
 	"submitAnswerButtonText": "Skicka svar",
 	"throwQuestionButtonText": "Släng fråga",
 
+	"yourProgramRanking": "Din programranking",
+	"rankingColumn": "Ranking",
+	"programColumn": "Program",
+	"faqColumn": "Vanliga frågor och svar",
+	"comparePrograms": "Jämför program",
 
 	"sales-pitch": "Svar. Helt. Enkelt.",
 	"subHeading": "Ett enkelt enkätverktyg",
@@ -21,5 +26,37 @@
 	"randomCourseQuestion": "Skapa slumpad kursfråga",
 	"changeLanguage": "Change to English",
 	"about": "Om oss",
-	"participateInPoll": "Delta i enkäten"
+	"participateInPoll": "Delta i enkäten",
+
+	"answersOnQuestions": "Få svar på dina frågor från studenter på programmet!",
+	"othersQuestions": "Se svaren på frågor som andra har ställt",
+	"concentText": "Kan vi anonymt visa din fråga för andra på denna sida?",
+	"questionText": "Skriv din fråga här",
+
+	"crumbStart": "Start",
+	"crumbQuiz": "Quiz",
+	"crumbRanking": "Ranking",
+	"crumbFAQ": "Vanliga frågor och svar",
+	"crumbCompareProgram": "Jämför program",
+	"crumbQuestions": "Quiz",
+
+	"questionsTitle": "Svara på frågorna för att gå vidare!",
+	"questionsDescription": "Svara på frågorna nedan:",
+	"nextButton": "Nästa!",
+	"maxChoices": "Välj max",
+
+	"questions": [
+		{
+		"id": 1,
+    	"question": "Välj de ämnen du gillar",
+    	"max": 3,
+    	"alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
+		},
+		{
+		"id": 2,
+    	"question": "Välj de ämnen du ogillar",
+   		"max": 3,
+    	"alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
+}
+	]
 }

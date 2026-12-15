@@ -10,6 +10,11 @@
 	"submitAnswerButtonText": "Submit answer",
 	"throwQuestionButtonText": "Discard question",
 	
+	"yourProgramRanking": "Your programme ranking",
+	"rankingColumn": "Ranking",
+	"programColumn": "Programme",
+	"faqColumn": "Frequently asked questions",
+	"comparePrograms": "Compare programs",
 
 	"sales-pitch": "Simply. Great. Polling.",
 	"subHeading": "A simple polling tool",
@@ -20,5 +25,36 @@
 	"randomCourseQuestion": "Generate random course question",
 	"changeLanguage": "Byt till svenska",
 	"about": "About",
-	"participateInPoll": "Participate in poll"
+	"participateInPoll": "Participate in poll",
+
+	"answersOnQuestions": "Have your questions answered by current students in the program!",
+	"othersQuestions": "See answers on others questions below",
+	"concentText": "It is okay to anonymously show my question for others",
+	"questionText": "Write your questions here",
+	"crumbStart": "Start",
+	"crumbQuiz": "Quiz",
+	"crumbRanking": "Ranking",
+	"crumbFAQ": "FAQ",
+	"crumbCompareProgram": "Compare programs",
+	"crumbQuestions": "Questions",
+
+	"questionsTitle": "Please answer the questions to proceed!",
+	"questionsDescription": "Answer the questions below:",
+	"nextButton": "Next!",
+	"maxChoices": "Please choose a maximum of",
+
+	"questions": [
+		{
+		"id": 1,
+    	"question": "Choose the subjects you like",
+    	"max": 3,
+    	"alternatives": ["Mathematics", "Chemistry", "Biology", "Electronics", "Technology", "Environmental", "Economics"]
+		},
+		{
+		"id": 2,
+    	"question": "Choose the subjects you dislike",
+   		"max": 3,
+    	"alternatives": ["Mathematics", "Chemistry", "Biology", "Electronics", "Technology", "Environmental", "Economics"]
+}
+	]
 }
