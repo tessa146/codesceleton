@@ -4,13 +4,13 @@
     <h1>{{ uiLabels.startPageTitle }}</h1>
     </header>
     <main>
-      <section id="startQuiz">
+      <section class="box">
         <StartQuizButton
           v-bind:description="uiLabels.startQuizDescription"
           v-bind:buttonText="uiLabels.startQuizButtonText"
           v-bind:link="'/questions/'"/> 
       </section>
-      <section id="chooseSelf">
+      <section class="box">
         <ChooseSelfButton
           v-bind:description="uiLabels.chooseSelfDescription"
           v-bind:buttonText="uiLabels.chooseSelfButtonText"
@@ -59,7 +59,7 @@ export default {
     margin: 1em 1em 0 1em;
   }
   
-  #startQuiz, #chooseSelf {
+  .box {
     display: grid;
     justify-content: center;
     align-items: center;
