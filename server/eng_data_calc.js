@@ -2,6 +2,7 @@
 import {readFileSync} from "fs";
 import fs from "fs";
 
+
 function loadJSON (fileName) {
     const ans = JSON.parse(readFileSync(new URL(`./data/${fileName}`, import.meta.url), "utf8"));
     console.log("file successfully loaded!");
@@ -14,9 +15,9 @@ function loadJSON (fileName) {
 //filen försvinner och byts ut med den nya!
 function writeJSON (file, data){
 
-    let jsonObject = JSON.stringify(data);
+    let jsonObject = JSON.stringify(data, null, 2);
 
-    fs.writeFile(file, jsonObject, 'utf8', (err) => {
+    fs.writeFileSync(file, jsonObject, 'utf8', (err) => {
         if (err) {
             console.error('Error writing file:', err);
             return;
@@ -43,6 +44,9 @@ let allEngSubjects = [];
 
 
 const allCourses = loadJSON("all_courses.json");
+const subjects = loadJSON("eng_data/course_classification.json");
+const sub_conversions = loadJSON("eng_data/subject_conversion.json");
+
 
 //programkoder för alla civilingenjörsprogram
 const engProgramIds = ["TKT2Y", "TES2Y", "TIT2Y", "TEL2Y", 
@@ -104,7 +108,7 @@ for (let course of allEngCourses){
 
 
 
-//skapa array av alla kurser för varje program och 
+//skapa array av alla obligatoriska kurser för varje program och 
 // lägg till som attribut för respektive program
 //loopa över alla ingenjörsprogram
 for (let [programId, programData] of Object.entries(engPrograms)){
@@ -118,11 +122,13 @@ for (let [programId, programData] of Object.entries(engPrograms)){
         //loopa över alla program kursen ges i
         for (let in_program of courseData.values.in_programs){
 
-            if (in_program.program == programId){
+            if (in_program.program == programId && in_program.mandatory == true){
                 
                 let obj = {
                     id: courseData.id,
-                    values: courseData.values
+                    credits: courseData.values.credits,
+                    classifications: courseData.values.classifications,
+                    semester_period: in_program["semester-period"]
                 };
 
                 programData.courses.push(obj);
@@ -132,12 +138,71 @@ for (let [programId, programData] of Object.entries(engPrograms)){
     }
 }
 
+//lägger till procentsats för varje ämnesområde i programmet
+//finns i attribut classifications, namnet är nyckel och mängden är värdet
+//loopa över alla ingenjörsprogram
+for (let program of Object.values(engPrograms)){
+    
+    let mandatory_credits = 0;
+
+    //skapar nytt attribut för alla ämnen
+    program.classifications = {};
+
+    //beräkna antal obligatoriska hp för programmet 
+    for (let course of program.courses){
+        mandatory_credits += course.credits;
+    }
+
+    for (let course of program.courses){
+        let no_class = course.classifications.length; //antal klassifikationer
+        let credits = course.credits;
+
+        //loopa över alla klassifikationer
+        for (let classification of course.classifications){
+            let subject = subjects[classification]; //ändrar namnet
+
+            //relativ storlek av kursen, avrundar till 2 decimaler
+            let rel_credits = Math.round(100*(credits/no_class)/mandatory_credits)/100;
+
+                if(subject in program.classifications){
+                    program.classifications[subject] += rel_credits;
+                }
+
+                else{
+                    program.classifications[subject] = rel_credits;
+                }
+            //ngt av ett problem att vissa ämnen totalt är < 1%, 
+            // kanske kan anpassas i grafiken
+        }
+    }
+}
+
+
+for (let program of Object.values(engPrograms)){
+
+    program.quiz_classifications = {};
+
+    //loopa över alla ämnen och relativ storlek
+    for (let [subject, amount] of Object.entries(program.classifications)){
+
+        //översätter till gymnasieämne
+        let newName = sub_conversions[subject];
+        
+        //om attributen redan finns, öka mängden
+        if(newName in program.quiz_classifications){
+            program.quiz_classifications[newName] += amount;
+        }
+
+        else{
+            program.quiz_classifications[newName] = amount;
+        }
+    }
+}
+
+
 //writeJSON("engPrograms.json", engPrograms);
 
 
-
-// för varje program
-// id, beskrivning, länk till kurshemsida och studieplan, ämnesfördelning
 
 
 
