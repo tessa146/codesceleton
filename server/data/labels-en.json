@@ -6,6 +6,9 @@
 	"chooseSelfButtonText": "Choose yourself",
 
 	"adminPageTitle": "Admin response page",
+	"emailAddress": "Email Address",
+	"publicationAccepeted": "Consent given to publication on FAQ",
+	"publicationNotAccepted": "No consent given to publication on FAQ",
 	"answerPlaceholder": "Write your answer here",
 	"submitAnswerButtonText": "Submit answer",
 	"throwQuestionButtonText": "Discard question",
@@ -37,6 +40,7 @@
 	"crumbFAQ": "FAQ",
 	"crumbCompareProgram": "Compare programs",
 	"crumbQuestions": "Questions",
+	"crumbAdmin": "Admin",
 
 	"questionsTitle": "Please answer the questions to proceed!",
 	"questionsDescription": "Answer the questions below:",

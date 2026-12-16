@@ -1,20 +1,27 @@
 <template>
     <div class="adminPage">
-    <button class="langButton" v-on:click="switchLanguage">
-      {{ uiLabels.changeLanguage }}
-    </button>
-    <ResponsiveNav v-bind:hideNav="hideNav">
-    </ResponsiveNav>
     <header>
         <h1>{{uiLabels.adminPageTitle}}</h1>
     </header>
     <main>
-        <section class="adminQuestions"
+        <section class="box"
             v-for="question in questions"
             v-bind:key="question.id">
             <section class="questionFromFAQ">
                 <p>{{ question.text}}</p>
-                </section>
+            </section>
+            <section class="questionInformation">
+                <p class="email"> 
+                    {{ uiLabels.emailAddress }}: {{question.email}}</p>
+                <p class="accepted" v-if="question.consent === true">
+                    {{ uiLabels.publicationAccepted }}
+                </p>
+                <p class="unAccepted" v-else>
+                    {{ uiLabels.publicationNotAccepted }}
+                </p>
+                
+            </section>
+
             <section class="answerBox">
                 <AnswerBox 
                     v-bind:questionID="question.id"
@@ -34,47 +41,31 @@
 </template>
 
 <script>
-import ResponsiveNav from '@/components/ResponsiveNav.vue';
 import io from 'socket.io-client';
 const socket = io("localhost:3000");
 import AnswerBox from '@/components/AnswerBox.vue';
 import ThrowQuestionButton from '@/components/ThrowQuestionButton.vue';
-//import Question from '@/components/Question.vue';
+
 
 export default {
     name: 'AdminView',
+    props: ['uiLabels'],
     components: {
-        ResponsiveNav,
         AnswerBox,
         ThrowQuestionButton,
-        //Question
+    
     },
     data: function () {
         return {
-            uiLabels: {},
-            lang: localStorage.getItem( "lang") || "en",
-            hideNav: true,
             questions: []
         }
     },
     created: function () {
-    socket.on( "uiLabels", labels => this.uiLabels = labels );
     socket.on("faqQuestionsUpdate", questions => {
     this.questions = questions; });
-    socket.emit( "getUILabels", this.lang );
     socket.emit("getFaqQuestions");
   },
     methods: {
-        switchLanguage: function() {
-      if (this.lang === "en") {
-        this.lang = "sv"
-      }
-      else {
-        this.lang = "en"
-      }
-      localStorage.setItem( "lang", this.lang );
-      socket.emit( "getUILabels", this.lang );
-    },
         submitFaqAnswer({questionID, answer}) {
             socket.emit('submitFaqAnswer', {questionID, answer});
             
@@ -89,20 +80,17 @@ export default {
 
 <style scoped>
     .adminPage {
-        background-color: rgb(248, 250, 227);
         min-height: 100vh;
     }
     header {
-        background-color: rgb(186, 50, 50);
         width: 100%;
         display: grid;
         text-align: center;
-        padding: 2em 0; 
+        padding: 1em 0; 
     }
     header h1 {
         font-size: 2em;
-        color: white;
-        text-shadow: 0.1em 0.1em 0.2em #000000;
+        color: rgb(6, 1, 1);
         font-family: 'Times New Roman', serif;
     }
     main {
@@ -111,35 +99,44 @@ export default {
         margin: 2em 2em 0 2em;
     }
     
-    .adminQuestions {
-        background-color: rgb(186, 50, 50);
-        color: white;
-        border-radius: 1em;
+    .box{
+        background-color: rgb(105, 205, 207);
+        color: black;
+        border-radius: 0.1em;
         box-shadow: 0.5em 0.5em 1em #000000;
         padding: 1em;
         margin: 1em;
     }
+
+    .email {
+        font-size: 1em;
+        margin: 0.1em;
+    }
+
+    .accepted {
+        font-size: 1em;
+        color:rgb(33, 233, 33)
+    }
+
+    .unAccepted {
+        font-size: 1em;
+        color: rgb(148, 76, 76);
+    }
+
     .questionFromFAQ {
-        font-size: 1.2em;
+        font-size: 1.5em;
         font-family: 'Times New Roman', serif;
-        color: white;
-        padding: 0.3em;
-        margin: 0.3em;
+        color: black;
+        padding: 0.1em;
+        margin: 0.1em;
         overflow-wrap: break-word;
     }
 
-    .langButton {
-        position: absolute;
-        top: 1.5em;
-        right: 0.5em;
-        background-color: white;
-        color: black;
-        border: none;
-        padding: 0.5em 1em;
-        cursor: pointer;
+    .questionInformation {
         font-size: 1em;
-        border-radius: 0.5em;
-        
+        font-family: 'Times New Roman', serif;
+        padding: 0.1em;
+        margin:0.1em;
     }
 
 </style>

@@ -7,6 +7,9 @@
 
 
 	"adminPageTitle": "Admin svarssida",
+	"emailAddress": "E-postadress",
+	"publicationAccepted": "Samtycke givet till publicering på FAQ",
+	"publicationNotAccepted": "Inget samtycke givet till publicering på FAQ",
 	"answerPlaceholder": "Skriv ditt svar på frågan här",
 	"submitAnswerButtonText": "Skicka svar",
 	"throwQuestionButtonText": "Släng fråga",
@@ -39,6 +42,7 @@
 	"crumbFAQ": "Vanliga frågor och svar",
 	"crumbCompareProgram": "Jämför program",
 	"crumbQuestions": "Quiz",
+	"crumbAdmin": "Admin",
 
 	"questionsTitle": "Svara på frågorna för att gå vidare!",
 	"questionsDescription": "Svara på frågorna nedan:",

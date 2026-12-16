@@ -55,7 +55,8 @@ const router = createRouter({
     {
       path: '/admin/',
       name: 'AdminView',
-      component: () => import('../views/AdminView.vue')
+      component: () => import('../views/AdminView.vue'),
+      meta:{title: 'crumbAdmin'}
       
     }, 
     {

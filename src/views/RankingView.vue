@@ -1,12 +1,4 @@
 <template>
-  <button class=langButton v-on:click="switchLanguage" >
-      {{ uiLabels.changeLanguage }}
-  </button>
-
-  <ResponsiveNav v-bind:hideNav="hideNav">
-  
-  </ResponsiveNav>
-
     <h1> {{uiLabels.yourProgramRanking}} </h1>
     <section id="ranking">
       <div class="tableHead">
@@ -30,23 +22,19 @@
 
 
 <script>
-  import ResponsiveNav from '@/components/ResponsiveNav.vue';
   import io from 'socket.io-client';
   const socket = io("localhost:3000");
     
     /*
    const favouriteSubjects=;
    const dislikeSubjects=; */
+   
    export default {
     name: 'RankingView',
-    components: {
-      ResponsiveNav
-    },
+    props: ['uiLabels'],
+
     data(){
       return {
-        uiLabels: {},
-      lang: localStorage.getItem( "lang") || "en",
-      hideNav: true,
     rankedPrograms:[{name: "Civilingenjör i datateknik", faq: "/faq"},
   {name: "Civilingenjör i maskinteknik", faq: "/faq"},
   {name: "Civilingenjör i elektroteknik", faq: "/faq"},
@@ -59,27 +47,9 @@
   {name: "Civilingenjör i bioteknik", faq: "/faq"}
    ]
       }
-    },
-    created: function () {
-    socket.on( "uiLabels", labels => this.uiLabels = labels );
-    socket.emit( "getUILabels", this.lang );
-  },
-  methods: {
-    switchLanguage: function() {
-      if (this.lang === "en") {
-        this.lang = "sv"
-      }
-      else {
-        this.lang = "en"
-      }
-      localStorage.setItem( "lang", this.lang );
-      socket.emit( "getUILabels", this.lang );
-    },
-   
     }
   }
-   
-  
+    
    /*computeRanking(favouriteSubjects, dislikeSubjects);*/
 
 </script>
@@ -119,17 +89,6 @@
 }
 .faqButton:hover {
   cursor: pointer;
-}
-.langButton {
-  position: absolute;
-  left: 0;
-  height: 6em;
-  width: 8em;
-
-}
-.langButton:hover {
-  cursor: pointer;
-  background-color: lightpink;
 }
 
 </style>
