@@ -9,8 +9,7 @@ function loadJSON (fileName) {
     return ans;
 }
 
-//resultatet av funktionen kan formateras om mha AI och 
-//bör då dubbelkollas med sameFile()
+
 //var lite försiktig med vilken fil som ska skrivas i, all annan text i 
 //filen försvinner och byts ut med den nya!
 function writeJSON (file, data){
@@ -26,13 +25,6 @@ function writeJSON (file, data){
 });
 }
 
-function sameFile(file_a, file_b){
-    const a = JSON.parse(file_a);
-    const b = JSON.parse(file_b);
-
-    console.log(JSON.stringify(a) === JSON.stringify(b));
-}
-
 //alla kurser som ges inom civilingenjörsprogram
 //varje element är ett objekt med attribut id och values
 //där values innehåller all information som ges i all_courses
@@ -46,6 +38,8 @@ let allEngSubjects = [];
 const allCourses = loadJSON("all_courses.json");
 const subjects = loadJSON("eng_data/course_classification.json");
 const sub_conversions = loadJSON("eng_data/subject_conversion.json");
+
+
 
 
 //programkoder för alla civilingenjörsprogram
