@@ -1,10 +1,5 @@
 <template>
   <div class="startPage">
-  <button class="langButton" v-on:click="switchLanguage">
-      {{ uiLabels.changeLanguage }}
-    </button>
-  <ResponsiveNav v-bind:hideNav="hideNav">
-  </ResponsiveNav>
   <header>
     <h1>{{ uiLabels.startPageTitle }}</h1>
     </header>
@@ -28,39 +23,13 @@
 <script>
 import StartQuizButton from '@/components/StartQuizButton.vue';
 import ChooseSelfButton from '@/components/ChooseSelfButton.vue';
-import ResponsiveNav from '@/components/ResponsiveNav.vue';
-import io from 'socket.io-client';
-const socket = io("localhost:3000");
 
 export default {
   name: 'StartView',
+  props: ['uiLabels'],
   components: {
-    ResponsiveNav,
     StartQuizButton,
     ChooseSelfButton
-  },
-  data: function () {
-    return {
-      uiLabels: {},
-      lang: localStorage.getItem( "lang") || "en",
-      hideNav: true
-    }
-  },
-  created: function () {
-    socket.on( "uiLabels", labels => this.uiLabels = labels );
-    socket.emit( "getUILabels", this.lang );
-  },
-  methods: {
-    switchLanguage: function() {
-      if (this.lang === "en") {
-        this.lang = "sv"
-      }
-      else {
-        this.lang = "en"
-      }
-      localStorage.setItem( "lang", this.lang );
-      socket.emit( "getUILabels", this.lang );
-    }
   }
 }
 </script>
@@ -68,29 +37,26 @@ export default {
 <style scoped>
 
 .startPage {
-    background-color: rgb(248, 250, 227);
     min-height: 100vh;  /*bakgrundsfärg till 100 procent av det synliga fönstret*/
   }
 
   header {
-    background-color: rgb(186, 50, 50);
     width: 100%;
     display: grid;
     text-align: center;
-    padding: 2em 0; 
+    padding: 1em 0; 
   }
 
   header h1 {
     font-size: 2em;
-    color: white;
-    text-shadow: 0.1em 0.1em 0.3em #000000;
+    color: black;
     font-family: 'Times New Roman', serif;
   }
   
   main {
     display: grid;
     grid-template-columns: auto auto;
-    margin: 2em 2em 0 2em;
+    margin: 1em 1em 0 1em;
   }
   
   #startQuiz, #chooseSelf {
@@ -105,18 +71,7 @@ export default {
     border-radius: 1em;
     box-shadow: 0.5em 0.5em 1em #000000;
   }
-  .langButton {
-    position: absolute;
-    top: 1.5em;
-    right: 0.5em;
-    background-color: white;
-    color: black;
-    border: none;
-    padding: 0.5em 1em;
-    cursor: pointer;
-    font-size: 1em;
-    border-radius: 0.5em;
-  }
+  
   
 @media screen and (max-width:60em) {
   main {

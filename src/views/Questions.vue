@@ -1,13 +1,5 @@
 
 <template>
-
-    <button class="langButton" v-on:click="switchLanguage" >
-      {{ uiLabels.changeLanguage }}
-    </button>
-
-    <ResponsiveNav v-bind:hideNav="hideNav">
-    </ResponsiveNav>
-
     <div>
         <h1>{{uiLabels.questionsTitle}}</h1>
         <p>{{uiLabels.questionsDescription}}</p>
@@ -25,42 +17,13 @@
 
 <script>
     import BoxQuestions from "../components/BoxQuestions.vue"
-    import ResponsiveNav from "@/components/ResponsiveNav.vue"
-    import io from "socket.io-client"
-
-    const socket = io("localhost:3000")
 
     export default {
         name: "Questions",
+        props:['uiLabels'],
 
         components: {
             BoxQuestions,
-            ResponsiveNav
-        },
-
-        data: function () {
-            return {
-                uiLabels: {},
-                lang: localStorage.getItem( "lang") || "en",
-                hideNav: true
-                }
-            },
-        created: function () {
-        socket.on( "uiLabels", labels => this.uiLabels = labels );
-        socket.emit( "getUILabels", this.lang );
-        },
-        methods: {
-            switchLanguage: function() {
-                if (this.lang === "en") {
-                    this.lang = "sv"
-                }         
-                else {
-                    this.lang = "en"
-                }
-                localStorage.setItem( "lang", this.lang );
-                socket.emit( "getUILabels", this.lang );
-            },
-   
         }
     }
 </script>
@@ -102,8 +65,4 @@
 
 }
 
-.langButton:hover {
-  cursor: pointer;
-  background-color: lightpink;
-}
 </style>
