@@ -1,4 +1,4 @@
-# Lite om all_eng_courses
+# Lite om eng_program_datas
 
 Filen innehåller ett object som har 11 attribut, varje attribut motsvarar ett av ingenjörsprogrammen och nyckeln är programkoden till programmet.
 
