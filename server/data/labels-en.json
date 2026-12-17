@@ -39,6 +39,8 @@
 	"crumbQuestions": "Questions",
 	"crumbAdmin": "Admin",
 
+	"minimumChoicesQuiz": "Please check at least one box to continue!",
+
 	"questionsTitle": "Please answer the questions to proceed!",
 	"questionsDescription": "Answer the questions below:",
 	"nextButton": "Next!",
@@ -58,4 +60,6 @@
     	"alternatives": ["Mathematics", "Chemistry", "Biology", "Electronics", "Technology", "Environmental", "Economics"]
 }
 	]
+
+	
 }

@@ -41,6 +41,8 @@
 	"crumbQuestions": "Quiz",
 	"crumbAdmin": "Admin",
 
+	"minimumChoicesQuiz": "Klicka i minst en box för att gå vidare!",
+
 	"questionsTitle": "Svara på frågorna för att gå vidare!",
 	"questionsDescription": "Svara på frågorna nedan:",
 	"nextButton": "Nästa!",

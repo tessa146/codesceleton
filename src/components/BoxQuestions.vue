@@ -5,15 +5,16 @@
 
         <p>{{maxChoices}} {{question.max}}</p>
 
-        <div v-for="alternative in question.alternatives" v-bind:key="alternative">
+        <div class="alternatives" v-for="alternative in question.alternatives" v-bind:key="alternative">
             <label> <!--Så man kan klicka på namnet och inte bara i boxen-->
                 <input type="checkbox" v-bind:value="alternative" 
-                v-model="selectedAlternatives" v-bind:disabled="selectedAlternatives.length >= question.max 
+                v-model="selectedAlternatives" v-on:change="quizAnswers" v-bind:disabled="selectedAlternatives.length >= question.max 
                 && !selectedAlternatives.includes(alternative)">
                 {{alternative}}
             </label>
         </div>
     </div>
+    
 </template>
 
 <script>
@@ -27,16 +28,26 @@
             return{
                 selectedAlternatives: []
             }
+        },
+
+        methods:{
+            quizAnswers: function(){
+                this.$emit('quiz-answers', this.question.id, this.selectedAlternatives)
+            }
         }
     }
 </script>
 
 <style scoped>
     .box{
-        border: 3px solid black;
+        border: 3px solid #B3E5F5;
         padding: 20px;
         border-radius: 20px;
-        
+        background: linear-gradient(135deg, #20B2AA, #FFFACD); 
+    }
+
+    .alternatives{
+        text-align: left;
     }
     
 </style>
