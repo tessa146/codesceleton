@@ -11,6 +11,9 @@
                 <p>{{ question.text}}</p>
             </section>
             <section class="questionInformation">
+                <p class="name">
+                    {{ uiLabels.name }}: {{ question.name }}
+                </p>
                 <p class="email"> 
                     {{ uiLabels.emailAddress }}: {{question.email}}</p>
                 <p class="accepted" v-if="question.consent === true">
@@ -26,7 +29,7 @@
                 <AnswerBox 
                     v-bind:questionID="question.id"
                     v-bind:answerPlaceholder="uiLabels.answerPlaceholder"
-                    v-bind:buttonText="uiLabels.submitAnswerButtonText"
+                    v-bind:buttonText="getButtonText(question)"
                     v-on:submitFaqAnswer="submitFaqAnswer" />
             </section>
             <section class="throwQuestionButton">
@@ -66,6 +69,15 @@ export default {
     socket.emit("getFaqQuestions");
   },
     methods: {
+        getButtonText(question) {
+            if (question.consent === true) {
+                return this.uiLabels.publishAndEmail;
+            }
+            else {
+                return this.uiLabels.onlyEmail;
+            }
+        },
+
         submitFaqAnswer({questionID, answer}) {
             socket.emit('submitFaqAnswer', {questionID, answer});
             
@@ -106,6 +118,11 @@ export default {
         box-shadow: 0.5em 0.5em 1em #000000;
         padding: 1em;
         margin: 1em;
+    }
+
+    .name {
+        font-size: 1em;
+        margin: 0.1em;
     }
 
     .email {
