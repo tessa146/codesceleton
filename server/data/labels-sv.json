@@ -7,8 +7,13 @@
 
 
 	"adminPageTitle": "Admin svarssida",
+	"name": "Namn",
+	"emailAddress": "E-postadress",
+	"publicationAccepted": "Samtycke givet till publicering på FAQ",
+	"publicationNotAccepted": "Inget samtycke givet till publicering på FAQ",
 	"answerPlaceholder": "Skriv ditt svar på frågan här",
-	"submitAnswerButtonText": "Skicka svar",
+	"publishAndEmail": "Publicera och mejla svar",
+	"onlyEmail": "Mejla svar",
 	"throwQuestionButtonText": "Släng fråga",
 
 	"yourProgramRanking": "Din programranking",

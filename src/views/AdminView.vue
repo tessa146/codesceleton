@@ -4,17 +4,32 @@
         <h1>{{uiLabels.adminPageTitle}}</h1>
     </header>
     <main>
-        <section class="adminQuestions"
+        <section class="box"
             v-for="question in questions"
             v-bind:key="question.id">
             <section class="questionFromFAQ">
                 <p>{{ question.text}}</p>
-                </section>
+            </section>
+            <section class="questionInformation">
+                <p class="name">
+                    {{ uiLabels.name }}: {{ question.name }}
+                </p>
+                <p class="email"> 
+                    {{ uiLabels.emailAddress }}: {{question.email}}</p>
+                <p class="accepted" v-if="question.consent === true">
+                    {{ uiLabels.publicationAccepted }}
+                </p>
+                <p class="unAccepted" v-else>
+                    {{ uiLabels.publicationNotAccepted }}
+                </p>
+                
+            </section>
+
             <section class="answerBox">
                 <AnswerBox 
                     v-bind:questionID="question.id"
                     v-bind:answerPlaceholder="uiLabels.answerPlaceholder"
-                    v-bind:buttonText="uiLabels.submitAnswerButtonText"
+                    v-bind:buttonText="getButtonText(question)"
                     v-on:submitFaqAnswer="submitFaqAnswer" />
             </section>
             <section class="throwQuestionButton">
@@ -54,6 +69,15 @@ export default {
     socket.emit("getFaqQuestions");
   },
     methods: {
+        getButtonText(question) {
+            if (question.consent === true) {
+                return this.uiLabels.publishAndEmail;
+            }
+            else {
+                return this.uiLabels.onlyEmail;
+            }
+        },
+
         submitFaqAnswer({questionID, answer}) {
             socket.emit('submitFaqAnswer', {questionID, answer});
             
@@ -87,21 +111,49 @@ export default {
         margin: 2em 2em 0 2em;
     }
     
-    .adminQuestions {
-        background-color: rgb(186, 50, 50);
-        color: white;
-        border-radius: 1em;
+    .box{
+        background-color: rgb(105, 205, 207);
+        color: black;
+        border-radius: 0.1em;
         box-shadow: 0.5em 0.5em 1em #000000;
         padding: 1em;
         margin: 1em;
     }
+
+    .name {
+        font-size: 1em;
+        margin: 0.1em;
+    }
+
+    .email {
+        font-size: 1em;
+        margin: 0.1em;
+    }
+
+    .accepted {
+        font-size: 1em;
+        color:rgb(33, 233, 33)
+    }
+
+    .unAccepted {
+        font-size: 1em;
+        color: rgb(148, 76, 76);
+    }
+
     .questionFromFAQ {
-        font-size: 1.2em;
+        font-size: 1.5em;
         font-family: 'Times New Roman', serif;
-        color: white;
-        padding: 0.3em;
-        margin: 0.3em;
+        color: black;
+        padding: 0.1em;
+        margin: 0.1em;
         overflow-wrap: break-word;
+    }
+
+    .questionInformation {
+        font-size: 1em;
+        font-family: 'Times New Roman', serif;
+        padding: 0.1em;
+        margin:0.1em;
     }
 
 </style>

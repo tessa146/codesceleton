@@ -6,8 +6,13 @@
 	"chooseSelfButtonText": "Choose yourself",
 
 	"adminPageTitle": "Admin response page",
+	"name":"Name",
+	"emailAddress": "Email Address",
+	"publicationAccepeted": "Consent given to publication on FAQ",
+	"publicationNotAccepted": "No consent given to publication on FAQ",
 	"answerPlaceholder": "Write your answer here",
-	"submitAnswerButtonText": "Submit answer",
+	"publishAndEmail": "Publish and email answer",
+	"onlyEmail": "Email answer",
 	"throwQuestionButtonText": "Discard question",
 	
 	"yourProgramRanking": "Your programme ranking",

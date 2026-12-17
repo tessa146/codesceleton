@@ -71,7 +71,7 @@
 }
 .tableHead {
   display: grid;
-  grid-template-columns: 15% 60% 25%;
+  grid-template-columns: 20% 55% 25%;
   padding: 0.5em;
   font-weight: bold;
   text-align:left;
@@ -79,7 +79,7 @@
 }
 .tableRow {
   display: grid;
-  grid-template-columns: 15% 60% 25%;
+  grid-template-columns: 20% 55% 25%;
   padding: 0.5em;
   text-align:left;
 }
@@ -91,4 +91,12 @@
   cursor: pointer;
 }
 
+#ranking {
+        border: 3px solid black;
+        width: 80%;
+        max-width: 700px;
+        margin: 1.5rem auto;
+        padding: 1.5rem;
+        border-radius: 20px;
+    }
 </style>

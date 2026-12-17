@@ -1,0 +1,50 @@
+{
+    "TKT2Y":{
+        "name":  "Master's Programme in Chemical Engineering",
+        "shortName": "Chemical Engineering"
+    },
+    "TMB2Y":{
+        "name": "Master's Programme in Molecular Biotechnology Engineering",
+        "shortName":"Molecular Biotechnology Engineering"
+    },
+    "TTM2Y": {
+        "name":"Master's Programme in Materials Engineering",
+        "shortName": "Materials Engineering"
+    },
+    "TMV2Y":{
+        "name":"Master's Programme in Environmental and Water Engineering",
+        "shortName":"Environmental and Water Engineering"
+    },
+    "TST2Y": {
+        "name":   "Master's Programme in Sociotechnical Systems Engineering",
+        "shortName": "Sociotechnical Systems Engineering"
+    }, 
+    "TTF2Y":{
+        "name": "Master's Programme in Engineering Physics",
+        "shortName": "Engineering Physics"
+    }, 
+    "TEL2Y":{
+        "name":"Master's Programme in Electrical Engineering",
+        "shortName":"Electrical Engineering"
+    },
+    "TES2Y":{
+        "name":"Master's Programme in Energy Systems Engineering",
+        "shortName": "Energy Systems Engineering"
+    },
+    "TIE2Y":{
+        "name":  "Master's Programme in Industrial Engineering and Management",
+        "shortName":"Industrial Engineering and Management"
+    }, 
+     "TIT2Y":{
+        "name":  "Master's Programme in Computer and Information Engineering",
+        "shortName": "Computer and Information Engineering"
+    },
+    "TMA2Y": {
+    "name": "Master's Programme in Engineering Mathematics",
+    "shortName": "Engineering Mathematics"
+}   
+}
+
+
+ 
+  

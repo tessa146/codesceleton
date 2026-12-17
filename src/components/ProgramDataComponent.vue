@@ -1,43 +1,43 @@
 <template>
 
-<div> 
-
-    <h2> Programnamn 
-         <button id="changeProgramButton"> Välj annat program </button> <!-- Fin knapp? se KTH:s hemsida -->
-    </h2> 
-
-
-    <div class="contained"> <!-- beskrivning av programmet -->
-        För att skapa ett hållbart samhälle krävs nya kunskaper, 
-        innovativa tekniska lösningar och effektiv resursanvändning. 
-        På Civilingenjörsprogrammet i miljö- och vattenteknik får du 
-        kunskaperna och färdigheterna du behöver för att lösa dagens 
-        och morgondagens utmaningar kring vatten och miljö. Programmet 
-        är ett samarbete mellan Uppsala universitet och SLU, Sveriges 
-        lantbruksuniversitet.
+<div v-if="programData"> 
+    <div class="headerBox">
+        <h2> {{programData.name }} </h2>  
+        <button id="changeProgramButton" @click="$emit('change-program')">
+            Compare with another program</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
+    
 
-    <button id="FAQbutton"> Fråga en student om programmet! </button>
+
+    <div class="description"> <!-- beskrivning av programmet -->
+       {{ programData.description }}
+    </div>
+     
+    <router-link :to="'/faq/'+programData.code" id="FAQbutton"> Ask about the program! </router-link>
 
     <div class="contained">
 
         <h3> Ämnesfördelning </h3>
 
         bla <br> bla <br> bla 
-
     </div>
 
-    <a href="https://www.uu.se/utbildning/studieplan?query=10070"> Se studieplan för programmet </a>
+    <a :href="programData.studyPlanLink" target="_blank"> Se studieplan för programmet </a>
 
     <div class="contained">
 
         bla <br> bla <br> bla 
 
     </div>
-
-    <a href="https://www.uu.se/utbildning/program/civilingenjorsprogrammet-miljo-och-vattenteknik"> 
+<!--"_blank" gör att länken öppnas i en ny flik-->
+    <a :href="programData.programLink" target="_blank"> 
         Läs mer på programhemsidan!</a>
 
+</div>
+
+<div v-else>
+    <p>Choose a program</p>
+    <button @click="$emit('change-program')">Choose program </button>
 </div>
     
 </template>
@@ -47,7 +47,7 @@
 export default{
     name: 'ProgramData',
     props: {
-        ProgramData: Object,
+        programData: Object,
         wideScreen: Boolean
     },
 
@@ -107,13 +107,40 @@ div{
     flex: 0 0 80%;
     scroll-snap-align: center;
 }
+.description{
+    padding: 0.75em;
+    min-height: 220px;
+}
 
+/* har FlexBox för att kunna justera vart rubirk och knapp ska vara i förhållande till varandra och så att de får samma höjd*/
+.headerBox{
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 170px;
+}
+.headerBox h2{
+   margin:2;
+}
+#changeProgramButton{
+    color:black;
+    background-color: palevioletred;
+}
 
 /* Stil på ID */
-
 #changeProgramButton{
+    padding:0.5rem;
+    font-size:1rem;
     vertical-align: middle;
     margin: 0 0 0 3%;
+    border-radius:9999px;
+      border:2px solid black;
 }
+#changeProgramButton:hover{
+    cursor: pointer;
+    background-color: khaki;
+}
+
 
 </style>
