@@ -1,33 +1,27 @@
 <template>
 
-<div> 
-
-    <h2> Programnamn 
-         <button id="changeProgramButton"> Välj annat program </button> <!-- Fin knapp? se KTH:s hemsida -->
+<div v-if="programData"> 
+    <h2> 
+        {{programData.name }} 
+         <button id="changeProgramButton" @click="$emit('change-program')">
+            Compare with another program</button> <!-- Fin knapp? se KTH:s hemsida -->
     </h2> 
 
 
     <div class="contained"> <!-- beskrivning av programmet -->
-        För att skapa ett hållbart samhälle krävs nya kunskaper, 
-        innovativa tekniska lösningar och effektiv resursanvändning. 
-        På Civilingenjörsprogrammet i miljö- och vattenteknik får du 
-        kunskaperna och färdigheterna du behöver för att lösa dagens 
-        och morgondagens utmaningar kring vatten och miljö. Programmet 
-        är ett samarbete mellan Uppsala universitet och SLU, Sveriges 
-        lantbruksuniversitet.
+       {{ programData.description }}
     </div>
-
-    <button id="FAQbutton"> Fråga en student om programmet! </button>
+     
+    <router-link :to="'/faq/'+programData.code" id="FAQbutton"> Ask about the program! </router-link>
 
     <div class="contained">
 
         <h3> Ämnesfördelning </h3>
 
         bla <br> bla <br> bla 
-
     </div>
 
-    <a href="https://www.uu.se/utbildning/studieplan?query=10070"> Se studieplan för programmet </a>
+    <a :href="programData.studyPlanLink" target=""_blank> Se studieplan för programmet </a>
 
     <div class="contained">
 
@@ -35,9 +29,14 @@
 
     </div>
 
-    <a href="https://www.uu.se/utbildning/program/civilingenjorsprogrammet-miljo-och-vattenteknik"> 
+    <a :href="programData.programLink" target="_blank"> 
         Läs mer på programhemsidan!</a>
 
+</div>
+
+<div v-else>
+    <p>Choose a program</p>
+    <button @click="$emit('change-program')">Choose program </button>
 </div>
     
 </template>
@@ -47,7 +46,7 @@
 export default{
     name: 'ProgramData',
     props: {
-        ProgramData: Object,
+        programData: Object,
         wideScreen: Boolean
     },
 

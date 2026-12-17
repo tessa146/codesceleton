@@ -1,0 +1,49 @@
+{
+    "TKT2Y": {
+        "name": "Civilingenjör i kemiteknik",
+        "shortName": "Kemiteknik"
+    },
+    "TMB2Y": {
+        "name": "Civilingenjörsprogrammet i molekylär bioteknik",
+        "shortName": "Molekylär bioteknik"
+    },
+    "TTF2Y": {
+        "name": "Civilingenjörsprogrammet i teknisk fysik",
+        "shortName": "Teknisk fysik"
+    },
+    "TMV2Y": {
+        "name": "Civilingenjörsprogrammet i miljö- och vattenteknik",
+        "shortName": "Miljö- och vattenteknik"
+    },
+    "TIT2Y": {
+        "name": "Civilingenjörsprogrammet i informationsteknologi",
+        "shortName": "Informationsteknologi"
+    },
+    "TMA2Y": {
+        "name": "Civilingenjörsprogrammet i teknisk matematik",
+        "shortName": "Teknisk matematik"
+
+    },
+    "TEL2Y": {
+        "name": "Civilingenjörsprogrammet i elektroteknik",
+        "shortName": "Elektroteknik"
+       
+    },
+    "TES2Y": {
+        "name": "Civilingenjörsprogrammet i energisystem",
+        "shortName": "Energisystem"
+      
+    },
+    "TST2Y": {
+        "name": "Civilingenjörsprogrammet i system i teknik och samhälle",
+        "shortName": "System i teknik och samhälle"
+    }, 
+    "TIE2Y": {
+        "name": "Civilingenjörsprogrammet i industriell ekonomi",
+        "shortName": "Industriell ekonomi"
+    },
+    "TTM2Y": {
+        "name": "Civilingenjörsprogrammet i teknisk fysik med materialvetenskap",
+        "shortName": "Teknisk fysik med materialvetenskap"
+    }
+}
