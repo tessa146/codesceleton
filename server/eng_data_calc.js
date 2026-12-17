@@ -136,7 +136,7 @@ for (let [programId, programData] of Object.entries(engPrograms)){
 //finns i attribut classifications, namnet är nyckel och mängden är värdet
 //loopa över alla ingenjörsprogram
 for (let program of Object.values(engPrograms)){
-    
+
     let mandatory_credits = 0;
 
     //skapar nytt attribut för alla ämnen
@@ -155,8 +155,8 @@ for (let program of Object.values(engPrograms)){
         for (let classification of course.classifications){
             let subject = subjects[classification]; //ändrar namnet
 
-            //relativ storlek av kursen, avrundar till 2 decimaler
-            let rel_credits = Math.round(100*(credits/no_class)/mandatory_credits)/100;
+            //relativ storlek av kursen
+            let rel_credits = (credits/no_class)/mandatory_credits;
 
                 if(subject in program.classifications){
                     program.classifications[subject] += rel_credits;
@@ -165,9 +165,12 @@ for (let program of Object.values(engPrograms)){
                 else{
                     program.classifications[subject] = rel_credits;
                 }
-            //ngt av ett problem att vissa ämnen totalt är < 1%, 
-            // kanske kan anpassas i grafiken
         }
+    }
+
+    for (let [subject, amount] of Object.entries(program.classifications)){
+        amount = Math.round(amount*100)/100;
+        program.classifications[subject] = amount;
     }
 }
 
@@ -194,7 +197,7 @@ for (let program of Object.values(engPrograms)){
 }
 
 
-//writeJSON("engPrograms.json", engPrograms);
+writeJSON("engPrograms.json", engPrograms);
 
 
 

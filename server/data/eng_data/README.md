@@ -1,6 +1,6 @@
-# Lite om all_eng_courses
+# Lite om eng_program_datas
 
-Filen innehåller ett object som har 11 attribut, varje attribut motsvarar ett av ingenjörsprogrammen och nyckeln är programkoden till programmet.
+Filen innehåller ett objekt som har 11 attribut, varje attribut motsvarar ett av ingenjörsprogrammen och nyckeln är programkoden till programmet.
 
 Varje program har sedan attributen courses, classifications, quiz_classifications, study_plan och course_website
 

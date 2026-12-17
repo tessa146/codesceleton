@@ -1,5 +1,6 @@
 {
   "TKT2Y": {
+    "nickname": "K",
     "courses": [
       {
         "id": "1KB103",
@@ -324,17 +325,17 @@
     ],
     "classifications": {
       "Kemi": 0.34,
-      "Teknik": 0.38000000000000006,
+      "Teknik": 0.4,
       "Datavetenskap": 0.02,
-      "Matematik": 0.22,
+      "Matematik": 0.21,
       "Fysik": 0.01,
       "Biologi": 0.01
     },
     "quiz_classifications": {
       "Kemi": 0.34,
-      "Teknik": 0.38000000000000006,
+      "Teknik": 0.4,
       "Datavetenskap": 0.02,
-      "Matematik": 0.22,
+      "Matematik": 0.21,
       "Fysik": 0.01,
       "Biologi": 0.01
     },
@@ -343,6 +344,7 @@
   },
 
   "TES2Y": {
+    "nickname": "ES",
     "courses": [
       {
         "id": "1TD433",
@@ -625,19 +627,19 @@
       }
     ],
     "classifications": {
-      "Datavetenskap": 0.05,
-      "Teknik": 0.39999999999999997,
-      "Matematik": 0.31000000000000005,
+      "Datavetenskap": 0.06,
+      "Teknik": 0.43,
+      "Matematik": 0.32,
       "System i teknik och samhälle": 0.04,
-      "Fysik": 0.12000000000000001,
+      "Fysik": 0.13,
       "Energiteknik": 0.02
     },
     "quiz_classifications": {
-      "Datavetenskap": 0.05,
-      "Teknik": 0.39999999999999997,
-      "Matematik": 0.31000000000000005,
+      "Datavetenskap": 0.06,
+      "Teknik": 0.43,
+      "Matematik": 0.32,
       "Samhällskunskap": 0.04,
-      "Fysik": 0.12000000000000001,
+      "Fysik": 0.13,
       "Ellära": 0.02
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10067",
@@ -645,6 +647,7 @@
   },
 
   "TIT2Y": {
+    "nickname": "IT",
     "courses": [
       {
         "id": "1TE743",
@@ -982,22 +985,23 @@
       }
     ],
     "classifications": {
-      "Industriell teknik": 0.02,
-      "Matematik": 0.16,
-      "Datavetenskap": 0.24000000000000005,
+     "Industriell teknik": 0.02,
+      "Matematik": 0.17,
+      "Datavetenskap": 0.24,
       "Teknik": 0.55,
       "Människa-datorinteraktion": 0.01
     },
     "quiz_classifications": {
-      "Teknik": 0.5700000000000001,
-      "Matematik": 0.16,
-      "Datavetenskap": 0.25000000000000006
+      "Teknik": 0.57,
+      "Matematik": 0.17,
+      "Datavetenskap": 0.25
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10068",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-informationsteknologi"
   },
 
   "TEL2Y": {
+    "nickname": "E",
     "courses": [
       {
         "id": "1TD433",
@@ -1420,17 +1424,17 @@
     ],
     "classifications": {
       "Datavetenskap": 0.02,
-      "Teknik": 0.6400000000000001,
+      "Teknik": 0.69,
       "Industriell teknik": 0.02,
-      "Matematik": 0.19,
-      "Fysik": 0.04,
+      "Matematik": 0.2,
+      "Fysik": 0.05,
       "System i teknik och samhälle": 0.01
     },
     "quiz_classifications": {
       "Datavetenskap": 0.02,
-      "Teknik": 0.6600000000000001,
-      "Matematik": 0.19,
-      "Fysik": 0.04,
+      "Teknik": 0.71,
+      "Matematik": 0.2,
+      "Fysik": 0.05,
       "Samhällskunskap": 0.01
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10066",
@@ -1438,6 +1442,7 @@
   },
 
   "TMB2Y": {
+    "nickname": "X",
     "courses": [
       {
         "id": "1MB205",
@@ -2130,16 +2135,13 @@
       }
     ],
     "classifications": {
-      "Biologi": 0.18000000000000002,
-      "Datavetenskap": 0.05,
-      "System i teknik och samhälle": 0,
-      "Teknik": 0.48,
+      "Biologi": 0.18,
+      "Datavetenskap": 0.06,
+      "Teknik": 0.45,
       "Bioinformatik": 0.02,
-      "Bildanalys och maskininlärning": 0,
-      "Dataanalys": 0,
-      "Matematik": 0.1,
+      "Matematik": 0.11,
       "Industriell teknik": 0.02,
-      "Fysik": 0.02,
+      "Fysik": 0.01,
       "Inbyggda system": 0.01,
       "Kemi": 0.11,
       "Materialteknik": 0.01,
@@ -2149,11 +2151,10 @@
     },
     "quiz_classifications": {
       "Biologi": 0.23,
-      "Datavetenskap": 0.060000000000000005,
-      "Samhällskunskap": 0,
-      "Teknik": 0.51,
-      "Matematik": 0.1,
-      "Fysik": 0.02,
+      "Datavetenskap": 0.07,
+      "Teknik": 0.48,
+      "Matematik": 0.11,
+      "Fysik": 0.01,
       "Kemi": 0.11,
       "Ekonomi": 0.01
     },
@@ -2162,6 +2163,7 @@
   },
 
   "TST2Y": {
+    "nickname": "STS",
     "courses": [
       {
         "id": "1TD352",
@@ -2521,11 +2523,11 @@
       }
     ],
     "classifications": {
-      "Datavetenskap": 0.05,
-      "Teknik": 0.30000000000000004,
-      "Matematik": 0.26,
+       "Datavetenskap": 0.05,
+      "Teknik": 0.32,
+      "Matematik": 0.25,
       "Fysik": 0.01,
-      "System i teknik och samhälle": 0.18000000000000002,
+      "System i teknik och samhälle": 0.2,
       "Idéhistoria": 0.05,
       "Företagsekonomi": 0.04,
       "Ekonomisk historia": 0.03,
@@ -2534,10 +2536,10 @@
     },
     "quiz_classifications": {
       "Datavetenskap": 0.05,
-      "Teknik": 0.30000000000000004,
-      "Matematik": 0.26,
+      "Teknik": 0.32,
+      "Matematik": 0.25,
       "Fysik": 0.01,
-      "Samhällskunskap": 0.27,
+      "Samhällskunskap": 0.29,
       "Ekonomi": 0.07
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10071",
@@ -2545,6 +2547,7 @@
   },
 
   "TTF2Y": {
+    "nickname": "F",
     "courses": [
       {
         "id": "1TD396",
@@ -3685,35 +3688,34 @@
     ],
     "classifications": {
       "Datavetenskap": 0.07,
-      "Teknik": 0.5600000000000003,
-      "Bildanalys och maskininlärning": 0,
-      "Dataanalys": 0,
-      "Matematik": 0.11,
+      "Teknik": 0.54,
+      "Dataanalys": 0.01,
+      "Matematik": 0.13,
       "Industriell teknik": 0.01,
-      "Tillämpad beräkningsvetenskap": 0,
-      "Elektroteknik": 0,
+      "Tillämpad beräkningsvetenskap": 0.01,
+      "Elektroteknik": 0.01,
       "Förnybar elproduktion": 0.03,
       "System i teknik och samhälle": 0.01,
-      "Fysik": 0.19,
+      "Fysik": 0.16,
       "Inbyggda system": 0.01,
       "Kvantteknologi": 0.02,
-      "Energiteknik": 0.01,
-      "Materialvetenskap": 0
+      "Energiteknik": 0.01
     },
     "quiz_classifications": {
-      "Datavetenskap": 0.08,
-      "Teknik": 0.5700000000000003,
-      "Matematik": 0.11,
-      "Ellära": 0.01,
+      "Datavetenskap": 0.09,
+      "Teknik": 0.55,
+      "Matematik": 0.14,
+      "Ellära": 0.02,
       "Hållbar utveckling": 0.03,
       "Samhällskunskap": 0.01,
-      "Fysik": 0.21
+      "Fysik": 0.18
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10072",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik"
   },
   
   "TMV2Y": {
+    "nickname": "W",
     "courses": [
       {
         "id": "1TD433",
@@ -4079,28 +4081,29 @@
     ],
     "classifications": {
       "Datavetenskap": 0.02,
-      "Teknik": 0.42999999999999994,
-      "Matematik": 0.21,
-      "System i teknik och samhälle": 0.02,
+      "Teknik": 0.45,
+      "Matematik": 0.2,
+      "System i teknik och samhälle": 0.03,
       "Fysik": 0.09,
-      "Geovetenskap": 0.08,
-      "Kemi": 0.09999999999999999,
+      "Geovetenskap": 0.07,
+      "Kemi": 0.11,
       "Biologi": 0.01
     },
     "quiz_classifications": {
       "Datavetenskap": 0.02,
-      "Teknik": 0.42999999999999994,
-      "Matematik": 0.21,
-      "Samhällskunskap": 0.02,
+      "Teknik": 0.45,
+      "Matematik": 0.2,
+      "Samhällskunskap": 0.03,
       "Fysik": 0.09,
-      "Biologi": 0.09,
-      "Kemi": 0.09999999999999999
+      "Biologi": 0.08,
+      "Kemi": 0.11
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10070",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-miljo-och-vattenteknik"
   },
   
   "TIE2Y": {
+    "nickname": "INDEK",
     "courses": [
       {
         "id": "1DL301",
@@ -4847,23 +4850,22 @@
       }
     ],
     "classifications": {
-      "Datavetenskap": 0.1,
-      "System i teknik och samhälle": 0.02,
-      "Teknik": 0.7100000000000001,
+      "Datavetenskap": 0.07,
+      "System i teknik och samhälle": 0.01,
+      "Teknik": 0.62,
       "Bioinformatik": 0.01,
-      "Industriell teknik": 0.15999999999999998,
+      "Industriell teknik": 0.12,
       "Dataanalys": 0.02,
-      "Bildanalys och maskininlärning": 0,
-      "Matematik": 0.16,
-      "Tillämpad beräkningsvetenskap": 0,
+      "Matematik": 0.13,
+      "Tillämpad beräkningsvetenskap": 0.01,
       "Fysik": 0.01
     },
     "quiz_classifications": {
-      "Datavetenskap": 0.12000000000000001,
-      "Samhällskunskap": 0.02,
-      "Teknik": 0.8700000000000001,
+      "Datavetenskap": 0.09,
+      "Samhällskunskap": 0.01,
+      "Teknik": 0.74,
       "Biologi": 0.01,
-      "Matematik": 0.16,
+      "Matematik": 0.14,
       "Fysik": 0.01
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=aec2f35d-04f4-4a33-9a54-44d67d940e26",
@@ -4871,6 +4873,7 @@
   },
   
   "TTM2Y": {
+    "nickname": "Q",
     "courses": [
       {
         "id": "1TD433",
@@ -5374,23 +5377,24 @@
     ],
     "classifications": {
       "Datavetenskap": 0.02,
-      "Teknik": 0.52,
-      "Matematik": 0.17,
-      "Fysik": 0.10999999999999999,
-      "Kemi": 0.13999999999999999
+      "Teknik": 0.53,
+      "Matematik": 0.18,
+      "Fysik": 0.12,
+      "Kemi": 0.15
     },
     "quiz_classifications": {
       "Datavetenskap": 0.02,
-      "Teknik": 0.52,
-      "Matematik": 0.17,
-      "Fysik": 0.10999999999999999,
-      "Kemi": 0.13999999999999999
+      "Teknik": 0.53,
+      "Matematik": 0.18,
+      "Fysik": 0.12,
+      "Kemi": 0.15
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10073",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik-med-materialvetenskap"
   },
   
   "TMA2Y": {
+    "nickname": "TM",
     "courses": [
       {
         "id": "1TD433",
@@ -5539,14 +5543,14 @@
     ],
     "classifications": {
       "Datavetenskap": 0.04,
-      "Teknik": 0.16,
-      "Matematik": 0.7000000000000001,
+      "Teknik": 0.17,
+      "Matematik": 0.71,
       "Fysik": 0.08
     },
     "quiz_classifications": {
       "Datavetenskap": 0.04,
-      "Teknik": 0.16,
-      "Matematik": 0.7000000000000001,
+      "Teknik": 0.17,
+      "Matematik": 0.71,
       "Fysik": 0.08
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=12fb1388-7c5c-4c8b-9b4f-ac17e43b31d6",
