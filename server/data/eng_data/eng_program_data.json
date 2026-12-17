@@ -1,0 +1,5555 @@
+{
+  "TKT2Y": {
+    "courses": [
+      {
+        "id": "1KB103",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA350",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS005",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA016",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA104",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA010",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB208",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB016",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB410",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB203",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB057",
+        "credits": 5,
+        "classifications": [
+          "Kemi A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB408",
+        "credits": 5,
+        "classifications": [
+          "Biologi G1F",
+          "Kemi G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB308",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB501",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB300",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB290",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB058",
+        "credits": 10,
+        "classifications": [
+          "Kemi A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB710",
+        "credits": 10,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Kemi": 0.34,
+      "Teknik": 0.38000000000000006,
+      "Datavetenskap": 0.02,
+      "Matematik": 0.22,
+      "Fysik": 0.01,
+      "Biologi": 0.01
+    },
+    "quiz_classifications": {
+      "Kemi": 0.34,
+      "Teknik": 0.38000000000000006,
+      "Datavetenskap": 0.02,
+      "Matematik": 0.22,
+      "Fysik": 0.01,
+      "Biologi": 0.01
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=f39d9938-4ed2-43b0-9c80-507764827e7f",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-kemiteknik"
+  },
+
+  "TES2Y": {
+    "courses": [
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD352",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA090",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA016",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT490",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA527",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA105",
+        "credits": 10,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA102",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA514",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL016",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL004",
+        "credits": 5,
+        "classifications": [
+          "Energiteknik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA540",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE655",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA311",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.05,
+      "Teknik": 0.39999999999999997,
+      "Matematik": 0.31000000000000005,
+      "System i teknik och samhälle": 0.04,
+      "Fysik": 0.12000000000000001,
+      "Energiteknik": 0.02
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.05,
+      "Teknik": 0.39999999999999997,
+      "Matematik": 0.31000000000000005,
+      "Samhällskunskap": 0.04,
+      "Fysik": 0.12000000000000001,
+      "Ellära": 0.02
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=10067",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-energisystem"
+  },
+
+  "TIT2Y": {
+    "courses": [
+      {
+        "id": "1TE743",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA348",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DT051",
+        "credits": 10,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA350",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL201",
+        "credits": 20,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DT093",
+        "credits": 10,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL221",
+        "credits": 20,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA017",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Mjukvaruutveckling"
+          }
+        ]
+      },
+      {
+        "id": "1MD034",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Människa-datorinteraktion G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS321",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD403",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Matematik G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL305",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL034",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT485",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE717",
+        "credits": 10,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DT003",
+        "credits": 20,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE746",
+        "credits": 10,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DT350",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DT960",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Industriell teknik": 0.02,
+      "Matematik": 0.16,
+      "Datavetenskap": 0.24000000000000005,
+      "Teknik": 0.55,
+      "Människa-datorinteraktion": 0.01
+    },
+    "quiz_classifications": {
+      "Teknik": 0.5700000000000001,
+      "Matematik": 0.16,
+      "Datavetenskap": 0.25000000000000006
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=10068",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-informationsteknologi"
+  },
+
+  "TEL2Y": {
+    "courses": [
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE743",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE705",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE704",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE667",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE668",
+        "credits": 15,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE669",
+        "credits": 10,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE770",
+        "credits": 10,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE771",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL995",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE791",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE301",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE689",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE300",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE670",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA090",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS005",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA016",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA104",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT490",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA527",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA522",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE708",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE706",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.02,
+      "Teknik": 0.6400000000000001,
+      "Industriell teknik": 0.02,
+      "Matematik": 0.19,
+      "Fysik": 0.04,
+      "System i teknik och samhälle": 0.01
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.02,
+      "Teknik": 0.6600000000000001,
+      "Matematik": 0.19,
+      "Fysik": 0.04,
+      "Samhällskunskap": 0.01
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=10066",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-elektroteknik"
+  },
+
+  "TMB2Y": {
+    "courses": [
+      {
+        "id": "1MB205",
+        "credits": 15,
+        "classifications": [
+          "Biologi G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB405",
+        "credits": 15,
+        "classifications": [
+          "Biologi A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL301",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB519",
+        "credits": 15,
+        "classifications": [
+          "Bioinformatik A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD722",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT700",
+        "credits": 5,
+        "classifications": [
+          "Bildanalys och maskininlärning A1N",
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Matematik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE743",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD352",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL481",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL034",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA090",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS005",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA016",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA104",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT495",
+        "credits": 5,
+        "classifications": [
+          "Inbyggda system A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE061",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB425",
+        "credits": 15,
+        "classifications": [
+          "Kemi A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE698",
+        "credits": 5,
+        "classifications": [
+          "Materialteknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB300",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB112",
+        "credits": 10,
+        "classifications": [
+          "Biologi G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB018",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB473",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB102",
+        "credits": 15,
+        "classifications": [
+          "Biologi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB426",
+        "credits": 5,
+        "classifications": [
+          "Biologi G1F",
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB203",
+        "credits": 5,
+        "classifications": [
+          "Biologi G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB204",
+        "credits": 5,
+        "classifications": [
+          "Biologi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB311",
+        "credits": 5,
+        "classifications": [
+          "Biologi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA533",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB335",
+        "credits": 10,
+        "classifications": [
+          "Biologi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB332",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB769",
+        "credits": 15,
+        "classifications": [
+          "Kemi A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB518",
+        "credits": 15,
+        "classifications": [
+          "Biofysik A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB930",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TV451",
+        "credits": 5,
+        "classifications": [
+          "Teknik A1N",
+          "Vattenteknik A1N Anmälningskod UU-18800"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT002",
+        "credits": 5,
+        "classifications": [
+          "Teknik A1N Anmälningskod UU-11817"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "2FE030",
+        "credits": 5,
+        "classifications": [
+          "Företagsekonomi GXX Anmälningskod UU-71091"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB773",
+        "credits": 10,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB774",
+        "credits": 15,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB775",
+        "credits": 20,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MB381",
+        "credits": 10,
+        "classifications": [
+          "Biologi A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Biologi": 0.18000000000000002,
+      "Datavetenskap": 0.05,
+      "System i teknik och samhälle": 0,
+      "Teknik": 0.48,
+      "Bioinformatik": 0.02,
+      "Bildanalys och maskininlärning": 0,
+      "Dataanalys": 0,
+      "Matematik": 0.1,
+      "Industriell teknik": 0.02,
+      "Fysik": 0.02,
+      "Inbyggda system": 0.01,
+      "Kemi": 0.11,
+      "Materialteknik": 0.01,
+      "Biofysik": 0.02,
+      "Vattenteknik": 0.01,
+      "Företagsekonomi": 0.01
+    },
+    "quiz_classifications": {
+      "Biologi": 0.23,
+      "Datavetenskap": 0.060000000000000005,
+      "Samhällskunskap": 0,
+      "Teknik": 0.51,
+      "Matematik": 0.1,
+      "Fysik": 0.02,
+      "Kemi": 0.11,
+      "Ekonomi": 0.01
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=4bfbfcf7-c6eb-40c5-9124-6730b6ede86c",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-molekylar-bioteknik"
+  },
+
+  "TST2Y": {
+    "courses": [
+      {
+        "id": "1TD352",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA350",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA017",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS005",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA104",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT490",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA010",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL042",
+        "credits": 10,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS926",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F",
+          "System i teknik och samhälle G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL781",
+        "credits": 10,
+        "classifications": [
+          "Idéhistoria G1N",
+          "System i teknik och samhälle G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "2FE021",
+        "credits": 15,
+        "classifications": [
+          "Företagsekonomi G1N",
+          "System i teknik och samhälle G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE702",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "2EH501",
+        "credits": 15,
+        "classifications": [
+          "Ekonomisk historia G1F",
+          "Samhällsgeografi G1F",
+          "System i teknik och samhälle G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT155",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "5FT056",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teoretisk filosofi G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "5LH650",
+        "credits": 10,
+        "classifications": [
+          "Idéhistoria G2F",
+          "System i teknik och samhälle G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT317",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE865",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.05,
+      "Teknik": 0.30000000000000004,
+      "Matematik": 0.26,
+      "Fysik": 0.01,
+      "System i teknik och samhälle": 0.18000000000000002,
+      "Idéhistoria": 0.05,
+      "Företagsekonomi": 0.04,
+      "Ekonomisk historia": 0.03,
+      "Samhällsgeografi": 0.03,
+      "Teoretisk filosofi": 0.01
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.05,
+      "Teknik": 0.30000000000000004,
+      "Matematik": 0.26,
+      "Fysik": 0.01,
+      "Samhällskunskap": 0.27,
+      "Ekonomi": 0.07
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=10071",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-system-teknik-och-samhalle"
+  },
+
+  "TTF2Y": {
+    "courses": [
+      {
+        "id": "1TD396",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Beräkningsteknik, profil Artificiell intelligens",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD722",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Artificiell intelligens",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT700",
+        "credits": 5,
+        "classifications": [
+          "Bildanalys och maskininlärning A1N",
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Matematik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS327",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Artificiell intelligens",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Inbyggda system, profil Hårdvara för inbyggda system",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Inbyggda system, profil Systemteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Tillämpad fysik, profil Fysik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Tillämpad fysik, profil Kvantteknologi",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Hållbar energiteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Elektrifiering",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT705",
+        "credits": 5,
+        "classifications": [
+          "Dataanalys A1F",
+          "Datavetenskap A1F",
+          "Matematik A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Artificiell intelligens",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD184",
+        "credits": 5,
+        "classifications": [
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Teknik A1N",
+          "Tillämpad beräkningsvetenskap A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Beräkningsteknik, profil Artificiell intelligens",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Inbyggda system, profil Systemteknik"
+          }
+        ]
+      },
+      {
+        "id": "1TD352",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE765",
+        "credits": 5,
+        "classifications": [
+          "Elektroteknik A1N",
+          "Förnybar elproduktion A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Elektrifiering",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE766",
+        "credits": 5,
+        "classifications": [
+          "Elektroteknik A1F",
+          "Förnybar elproduktion A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Elektrifiering",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA090",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT490",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA527",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA522",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE651",
+        "credits": 10,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Inbyggda system, profil Hårdvara för inbyggda system",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Inbyggda system, profil Hårdvara för inbyggda system",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Inbyggda system, profil Systemteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Inbyggda system, profil Systemteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT495",
+        "credits": 5,
+        "classifications": [
+          "Inbyggda system A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Inbyggda system, profil Hårdvara för inbyggda system",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Inbyggda system, profil Systemteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 8,
+            "period": 4,
+            "profile": "Hållbar energiteknik"
+          }
+        ]
+      },
+      {
+        "id": "1TE626",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL021",
+        "credits": 5,
+        "classifications": [
+          "Förnybar elproduktion A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Elektrifiering",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE039",
+        "credits": 5,
+        "classifications": [
+          "Kvantteknologi A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Inbyggda system, profil Hårdvara för inbyggda system",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Inbyggda system, profil Systemteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Tillämpad fysik, profil Kvantteknologi",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Hållbar energiteknik"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Elektrifiering"
+          }
+        ]
+      },
+      {
+        "id": "1FA105",
+        "credits": 10,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA514",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE028",
+        "credits": 10,
+        "classifications": [
+          "Energiteknik A1N",
+          "Förnybar elproduktion A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Hållbar energiteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Hållbar energiteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD354",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap A1N",
+          "Teknik A1N",
+          "Tillämpad beräkningsvetenskap A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE754",
+        "credits": 10,
+        "classifications": [
+          "Förnybar elproduktion A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Elektrifiering",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Elektrifiering",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS029",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA121",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA252",
+        "credits": 5,
+        "classifications": [
+          "Fysik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Tillämpad fysik, profil Fysik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA346",
+        "credits": 5,
+        "classifications": [
+          "Fysik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Tillämpad fysik, profil Fysik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA140",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Tillämpad fysik, profil Fysik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Tillämpad fysik, profil Kvantteknologi",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA404",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Hållbar energiteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA352",
+        "credits": 10,
+        "classifications": [
+          "Fysik A1N",
+          "Kvantteknologi A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Tillämpad fysik, profil Fysik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Tillämpad fysik, profil Fysik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Tillämpad fysik, profil Kvantteknologi",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Tillämpad fysik, profil Kvantteknologi",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD056",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap A1F",
+          "Teknik A1F",
+          "Tillämpad beräkningsvetenskap A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE721",
+        "credits": 15,
+        "classifications": [
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Inbyggda system, profil Hårdvara för inbyggda system",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Inbyggda system, profil Systemteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA026",
+        "credits": 5,
+        "classifications": [
+          "Fysik A1N",
+          "Materialvetenskap A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Tillämpad fysik, profil Kvantteknologi",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM013",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA360",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA361",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA356",
+        "credits": 5,
+        "classifications": [
+          "Matematik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL002",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE609",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE720",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM044",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE624",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD343",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE623",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA535",
+        "credits": 10,
+        "classifications": [
+          "Fysik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE661",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM035",
+        "credits": 5,
+        "classifications": [
+          "Fysik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM043",
+        "credits": 5,
+        "classifications": [
+          "Fysik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE664",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD452",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap A1N",
+          "Matematik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Artificiell intelligens",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 1,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM012",
+        "credits": 5,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Inbyggda system, profil Hårdvara för inbyggda system",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Inbyggda system, profil Systemteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1GV214",
+        "credits": 5,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "profile": "Hållbar energiteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD316",
+        "credits": 15,
+        "classifications": [
+          "Datavetenskap A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Beräkningsteknik, profil Artificiell intelligens",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Beräkningsteknik, profil Tillämpad beräkningsteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA495",
+        "credits": 15,
+        "classifications": [
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Tillämpad fysik, profil Fysik",
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Tillämpad fysik, profil Kvantteknologi",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA457",
+        "credits": 5,
+        "classifications": [
+          "Fysik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 1,
+            "profile": "Hållbar energiteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1GV350",
+        "credits": 15,
+        "classifications": [
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Hållbar energiteknik",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL996",
+        "credits": 15,
+        "classifications": [
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 2,
+            "profile": "Elektrifiering",
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE864",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.07,
+      "Teknik": 0.5600000000000003,
+      "Bildanalys och maskininlärning": 0,
+      "Dataanalys": 0,
+      "Matematik": 0.11,
+      "Industriell teknik": 0.01,
+      "Tillämpad beräkningsvetenskap": 0,
+      "Elektroteknik": 0,
+      "Förnybar elproduktion": 0.03,
+      "System i teknik och samhälle": 0.01,
+      "Fysik": 0.19,
+      "Inbyggda system": 0.01,
+      "Kvantteknologi": 0.02,
+      "Energiteknik": 0.01,
+      "Materialvetenskap": 0
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.08,
+      "Teknik": 0.5700000000000003,
+      "Matematik": 0.11,
+      "Ellära": 0.01,
+      "Hållbar utveckling": 0.03,
+      "Samhällskunskap": 0.01,
+      "Fysik": 0.21
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=10072",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik"
+  },
+  
+  "TMV2Y": {
+    "courses": [
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA017",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA090",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS005",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT490",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA105",
+        "credits": 10,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA102",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA514",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "2JS905",
+        "credits": 5,
+        "classifications": [],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TV024",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Geovetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB300",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT242",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB018",
+        "credits": 10,
+        "classifications": [
+          "Kemi G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TV000",
+        "credits": 10,
+        "classifications": [
+          "Geovetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TV021",
+        "credits": 5,
+        "classifications": [
+          "Biologi G1F",
+          "Geovetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB301",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB100",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TV015",
+        "credits": 15,
+        "classifications": [
+          "Fysik G2F",
+          "Geovetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TV017",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TV962",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.02,
+      "Teknik": 0.42999999999999994,
+      "Matematik": 0.21,
+      "System i teknik och samhälle": 0.02,
+      "Fysik": 0.09,
+      "Geovetenskap": 0.08,
+      "Kemi": 0.09999999999999999,
+      "Biologi": 0.01
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.02,
+      "Teknik": 0.42999999999999994,
+      "Matematik": 0.21,
+      "Samhällskunskap": 0.02,
+      "Fysik": 0.09,
+      "Biologi": 0.09,
+      "Kemi": 0.09999999999999999
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=10070",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-miljo-och-vattenteknik"
+  },
+  
+  "TIE2Y": {
+    "courses": [
+      {
+        "id": "1DL301",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL210",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS325",
+        "credits": 5,
+        "classifications": [
+          "Bioinformatik A1N",
+          "Industriell teknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL360",
+        "credits": 5,
+        "classifications": [
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT700",
+        "credits": 5,
+        "classifications": [
+          "Bildanalys och maskininlärning A1N",
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Matematik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL400",
+        "credits": 5,
+        "classifications": [
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD169",
+        "credits": 5,
+        "classifications": [
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Teknik A1N",
+          "Tillämpad beräkningsvetenskap A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD184",
+        "credits": 5,
+        "classifications": [
+          "Dataanalys A1N",
+          "Datavetenskap A1N",
+          "Teknik A1N",
+          "Tillämpad beräkningsvetenskap A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD352",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA350",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA017",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DT118",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS328",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS005",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA104",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1RT490",
+        "credits": 5,
+        "classifications": [
+          "System i teknik och samhälle G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA010",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS363",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS301",
+        "credits": 15,
+        "classifications": [
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS302",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS303",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1DL042",
+        "credits": 10,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS318",
+        "credits": 10,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1EL007",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE717",
+        "credits": 10,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS320",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS330",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS368",
+        "credits": 5,
+        "classifications": [
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS332",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS340",
+        "credits": 5,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS341",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE763",
+        "credits": 10,
+        "classifications": [
+          "Industriell teknik A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 7,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS321",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap A1N",
+          "Industriell teknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS342",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1F",
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS311",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE742",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE735",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE051",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS360",
+        "credits": 5,
+        "classifications": [
+          "Industriell teknik A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 8,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS364",
+        "credits": 10,
+        "classifications": [
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS352",
+        "credits": 10,
+        "classifications": [
+          "Teknik A1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 9,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 9,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS354",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TS355",
+        "credits": 5,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.1,
+      "System i teknik och samhälle": 0.02,
+      "Teknik": 0.7100000000000001,
+      "Bioinformatik": 0.01,
+      "Industriell teknik": 0.15999999999999998,
+      "Dataanalys": 0.02,
+      "Bildanalys och maskininlärning": 0,
+      "Matematik": 0.16,
+      "Tillämpad beräkningsvetenskap": 0,
+      "Fysik": 0.01
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.12000000000000001,
+      "Samhällskunskap": 0.02,
+      "Teknik": 0.8700000000000001,
+      "Biologi": 0.01,
+      "Matematik": 0.16,
+      "Fysik": 0.01
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=aec2f35d-04f4-4a33-9a54-44d67d940e26",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-industriell-ekonomi"
+  },
+  
+  "TTM2Y": {
+    "courses": [
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA013",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA017",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TD342",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1F",
+          "Matematik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA034",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA090",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MS005",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA522",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA105",
+        "credits": 10,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA102",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA514",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA121",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB211",
+        "credits": 5,
+        "classifications": [
+          "Kemi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB210",
+        "credits": 10,
+        "classifications": [
+          "Kemi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB501",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB300",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB502",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM143",
+        "credits": 5,
+        "classifications": [
+          "Kemi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM144",
+        "credits": 5,
+        "classifications": [
+          "Kemi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM146",
+        "credits": 5,
+        "classifications": [
+          "Kemi A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB260",
+        "credits": 5,
+        "classifications": [
+          "Fysik A1N",
+          "Kemi A1N",
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM006",
+        "credits": 5,
+        "classifications": [
+          "Teknik A1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 7,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TG300",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE610",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA513",
+        "credits": 5,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB201",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE635",
+        "credits": 10,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM141",
+        "credits": 5,
+        "classifications": [
+          "Kemi G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 3,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1KB282",
+        "credits": 5,
+        "classifications": [
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 4,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM142",
+        "credits": 5,
+        "classifications": [
+          "Fysik G2F",
+          "Kemi G2F",
+          "Teknik G2F"
+        ],
+        "semester_period": [
+          {
+            "semester": 5,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TM000",
+        "credits": 15,
+        "classifications": [
+          "Teknik G2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 6,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1TE860",
+        "credits": 30,
+        "classifications": [
+          "Teknik A2E"
+        ],
+        "semester_period": [
+          {
+            "semester": 10,
+            "period": 3.5,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.02,
+      "Teknik": 0.52,
+      "Matematik": 0.17,
+      "Fysik": 0.10999999999999999,
+      "Kemi": 0.13999999999999999
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.02,
+      "Teknik": 0.52,
+      "Matematik": 0.17,
+      "Fysik": 0.10999999999999999,
+      "Kemi": 0.13999999999999999
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=10073",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik-med-materialvetenskap"
+  },
+  
+  "TMA2Y": {
+    "courses": [
+      {
+        "id": "1TD433",
+        "credits": 5,
+        "classifications": [
+          "Datavetenskap G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA348",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA350",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA024",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA032",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA360",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 1,
+            "period": 2,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA361",
+        "credits": 10,
+        "classifications": [
+          "Matematik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1MA355",
+        "credits": 5,
+        "classifications": [
+          "Matematik G1N",
+          "Teknik G1N"
+        ],
+        "semester_period": [
+          {
+            "semester": 1,
+            "period": 1,
+            "courseType": "mandatory"
+          }
+        ]
+      },
+      {
+        "id": "1FA107",
+        "credits": 10,
+        "classifications": [
+          "Fysik G1F",
+          "Teknik G1F"
+        ],
+        "semester_period": [
+          {
+            "semester": 2,
+            "period": 3,
+            "courseType": "mandatory"
+          },
+          {
+            "semester": 2,
+            "period": 4,
+            "courseType": "mandatory"
+          }
+        ]
+      }
+    ],
+    "classifications": {
+      "Datavetenskap": 0.04,
+      "Teknik": 0.16,
+      "Matematik": 0.7000000000000001,
+      "Fysik": 0.08
+    },
+    "quiz_classifications": {
+      "Datavetenskap": 0.04,
+      "Teknik": 0.16,
+      "Matematik": 0.7000000000000001,
+      "Fysik": 0.08
+    },
+    "study_plan": "https://www.uu.se/utbildning/studieplan?query=12fb1388-7c5c-4c8b-9b4f-ac17e43b31d6",
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-matematik"
+  }
+}

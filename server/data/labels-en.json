@@ -6,6 +6,7 @@
 	"chooseSelfButtonText": "Choose yourself",
 
 	"adminPageTitle": "Admin response page",
+	"name":"Name",
 	"emailAddress": "Email Address",
 	"publicationAccepeted": "Consent given to publication on FAQ",
 	"publicationNotAccepted": "No consent given to publication on FAQ",

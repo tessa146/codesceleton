@@ -65,6 +65,7 @@ const router = createRouter({
       component: () => import('../views/RankingView.vue'),
       meta:{title: 'crumbRanking'}
     }
+
   ]
 
 })

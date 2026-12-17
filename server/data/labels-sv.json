@@ -7,6 +7,7 @@
 
 
 	"adminPageTitle": "Admin svarssida",
+	"name": "Namn",
 	"emailAddress": "E-postadress",
 	"publicationAccepted": "Samtycke givet till publicering på FAQ",
 	"publicationNotAccepted": "Inget samtycke givet till publicering på FAQ",
