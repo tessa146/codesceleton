@@ -98,13 +98,15 @@ Data.prototype.submitFaqAnswer = function(questionID, answer)
 {
   for (let i=0; i < this.faqQuestions.length; i++) {
     if (this.faqQuestions[i].id === questionID) {
+      if (this.faqQuestions[i].consent === true) {
       this.answeredFaqQuestions.push({
         id: questionID,
         question: this.faqQuestions[i].text,
         answer: answer
       });
-      this.faqQuestions.splice(i,1);
-      break;
+    }
+    this.faqQuestions.splice(i,1);
+    break;
     }
   }
 }

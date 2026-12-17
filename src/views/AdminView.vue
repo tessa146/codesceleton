@@ -26,7 +26,7 @@
                 <AnswerBox 
                     v-bind:questionID="question.id"
                     v-bind:answerPlaceholder="uiLabels.answerPlaceholder"
-                    v-bind:buttonText="uiLabels.submitAnswerButtonText"
+                    v-bind:buttonText="getButtonText(question)"
                     v-on:submitFaqAnswer="submitFaqAnswer" />
             </section>
             <section class="throwQuestionButton">
@@ -66,6 +66,15 @@ export default {
     socket.emit("getFaqQuestions");
   },
     methods: {
+        getButtonText(question) {
+            if (question.consent === true) {
+                return this.uiLabels.publishAndEmail;
+            }
+            else {
+                return this.uiLabels.onlyEmail;
+            }
+        },
+
         submitFaqAnswer({questionID, answer}) {
             socket.emit('submitFaqAnswer', {questionID, answer});
             
