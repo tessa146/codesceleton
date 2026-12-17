@@ -1,4 +1,5 @@
 'use strict';
+import {readFileSync} from "fs";
 
 // Store data in an object to keep the global namespace clean. In an actual implementation this would be interfacing a database...
 function Data() {
@@ -22,6 +23,14 @@ function Data() {
     currentQuestion: 0,
     participants: []
   }
+
+  //arrayren initieras tom, om en view importerar 
+  //denna och ser att den är tom vet vi att quizet inte har fyllts 
+  //i och användaren vill välja egna program/resultatdel ska visa ngt felmeddelande
+  //för att fylla arrayen måste funktionen match_programs(likes, dislikes) anropas
+  this.best_program_match = [];
+
+
 }
 
 /***********************************************
@@ -29,6 +38,69 @@ For performance reasons, methods are added to the
 prototype of the Data object/class
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 ***********************************************/
+
+Data.prototype.loadJSON = function(file){
+  const ans = JSON.parse(readFileSync(new URL(`./data/${fileName}`, import.meta.url), "utf8"));
+  console.log("file successfully loaded!");
+  return ans;
+}
+
+//specificerar hur arrayen ska sorteras 
+Data.prototype.compare = function(a, b){
+  
+  if (a.match < b.match) { return 1; }
+  
+  if (a.match > b.match) { return -1; }
+  
+  return 0;
+}
+
+Data.prototype.fill_best_match = function (program_data){
+
+  //fyller i best_match med id och startvärde 0
+  for (let program_id of Object.keys(program_data)){
+    let obj = {id: program_id,
+                match: 0};
+    this.best_program_match.push(obj);
+  }
+}
+
+Data.prototype.find_best_match = function (program_data, likes, dislikes){
+
+  for (let program of this.best_program_match){
+
+    for (let like of likes){
+
+        let amount = program_data[program.id].quiz_classifications[like];
+       
+        if(amount){
+            program.match += amount;
+        }
+        
+    }
+
+     for (let dislike of dislikes){
+
+        let amount = program_data[program.id].quiz_classifications[dislike];
+        if(amount){
+            program.match -= amount;
+        }
+    }
+  }
+
+  this.best_program_match.sort(this.compare);
+
+}
+
+//denna anropas utifrån för att fylla och sortera best_program_match
+//inget returvärde, best_program_match uppdateras och får importeras från data
+Data.prototype.match_programs = function(likes, dislikes){
+  const program_data = loadJSON("eng_data/eng_program_data.json");
+  this.fill_best_match(program_data);
+  this.find_best_match(program_data, likes, dislikes);
+}
+
+
 
 Data.prototype.pollExists = function (pollId) {
   return typeof this.polls[pollId] !== "undefined"
