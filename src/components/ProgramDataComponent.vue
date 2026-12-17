@@ -1,14 +1,15 @@
 <template>
 
 <div v-if="programData"> 
-    <h2> 
-        {{programData.name }} 
-         <button id="changeProgramButton" @click="$emit('change-program')">
+    <div class="headerBox">
+        <h2> {{programData.name }} </h2>  
+        <button id="changeProgramButton" @click="$emit('change-program')">
             Compare with another program</button> <!-- Fin knapp? se KTH:s hemsida -->
-    </h2> 
+    </div>
+    
 
 
-    <div class="contained"> <!-- beskrivning av programmet -->
+    <div class="description"> <!-- beskrivning av programmet -->
        {{ programData.description }}
     </div>
      
@@ -21,14 +22,14 @@
         bla <br> bla <br> bla 
     </div>
 
-    <a :href="programData.studyPlanLink" target=""_blank> Se studieplan för programmet </a>
+    <a :href="programData.studyPlanLink" target="_blank"> Se studieplan för programmet </a>
 
     <div class="contained">
 
         bla <br> bla <br> bla 
 
     </div>
-
+<!--"_blank" gör att länken öppnas i en ny flik-->
     <a :href="programData.programLink" target="_blank"> 
         Läs mer på programhemsidan!</a>
 
@@ -106,13 +107,40 @@ div{
     flex: 0 0 80%;
     scroll-snap-align: center;
 }
+.description{
+    padding: 0.75em;
+    min-height: 220px;
+}
 
+/* har FlexBox för att kunna justera vart rubirk och knapp ska vara i förhållande till varandra och så att de får samma höjd*/
+.headerBox{
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 170px;
+}
+.headerBox h2{
+   margin:2;
+}
+#changeProgramButton{
+    color:black;
+    background-color: palevioletred;
+}
 
 /* Stil på ID */
-
 #changeProgramButton{
+    padding:0.5rem;
+    font-size:1rem;
     vertical-align: middle;
     margin: 0 0 0 3%;
+    border-radius:9999px;
+      border:2px solid black;
 }
+#changeProgramButton:hover{
+    cursor: pointer;
+    background-color: khaki;
+}
+
 
 </style>

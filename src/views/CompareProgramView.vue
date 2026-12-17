@@ -124,12 +124,11 @@
                     name: this.currentNameinfo[programCode].name,
                     description: this.currentDescription[programCode],
                     studyPlanLink:engProgramData[programCode].study_plan,
-                    programLink: engProgramData[programCode].program_link 
+                    programLink: engProgramData[programCode].course_website
                 }
             },
             replaceProgram(newCode){
                 this.selectedProgramcode[this.activeProgram]=newCode;
-                this.activeProgram=null;
             },
             toggleWideScreen: function () {
                 this.wideScreen = !this.wideScreen;
@@ -165,13 +164,12 @@ header, nav, footer{
 .wideView{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    
+
 }
 
 .skinnyView{
     width: 96%;
     display: flex;
-    
     overflow-x: scroll;
     scroll-snap-type: x mandatory;
 }
