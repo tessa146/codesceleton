@@ -340,7 +340,8 @@
       "Biologi": 0.01
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=f39d9938-4ed2-43b0-9c80-507764827e7f",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-kemiteknik"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-kemiteknik",
+    "masters":["k_pharmaceut","k__mateial"]
   },
 
   "TES2Y": {
@@ -643,7 +644,8 @@
       "Ellära": 0.02
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10067",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-energisystem"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-energisystem",
+    "masters":["es_options"]
   },
 
   "TIT2Y": {
@@ -997,7 +999,8 @@
       "Datavetenskap": 0.25
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10068",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-informationsteknologi"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-informationsteknologi",
+    "masters":["it_dataanalysis","it_computersystems","it_embeddedsystems","it_human","it_software"]
   },
 
   "TEL2Y": {
@@ -1438,7 +1441,8 @@
       "Samhällskunskap": 0.01
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10066",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-elektroteknik"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-elektroteknik",
+    "masters":["e_options"]
   },
 
   "TMB2Y": {
@@ -2159,7 +2163,8 @@
       "Ekonomi": 0.01
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=4bfbfcf7-c6eb-40c5-9124-6730b6ede86c",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-molekylar-bioteknik"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-molekylar-bioteknik",
+    "masters": ["x_biotech","x_bioinformatics","x_biophysics"]
   },
 
   "TST2Y": {
@@ -2543,7 +2548,8 @@
       "Ekonomi": 0.07
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10071",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-system-teknik-och-samhalle"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-system-teknik-och-samhalle",
+    "masters":["sts_es","sts_it"]
   },
 
   "TTF2Y": {
@@ -3711,7 +3717,8 @@
       "Fysik": 0.18
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10072",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik",
+    "masters":["f_computation","f_electrification","f_sustainable","f_embeddedsystems","f_appliedphysics"]
   },
   
   "TMV2Y": {
@@ -4099,7 +4106,9 @@
       "Kemi": 0.11
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10070",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-miljo-och-vattenteknik"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-miljo-och-vattenteknik",
+    "masters":["w_resources","w_geotechnic","w_wastewater","w_air","w_business","w_modelling"
+  ]
   },
   
   "TIE2Y": {
@@ -4869,7 +4878,8 @@
       "Fysik": 0.01
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=aec2f35d-04f4-4a33-9a54-44d67d940e26",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-industriell-ekonomi"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-industriell-ekonomi",
+    "masters":["indek_innovation","indek_digitalisation"]
   },
   
   "TTM2Y": {
@@ -5390,7 +5400,8 @@
       "Kemi": 0.15
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10073",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik-med-materialvetenskap"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik-med-materialvetenskap",
+    "masters":["q_options"]
   },
   
   "TMA2Y": {
@@ -5554,6 +5565,7 @@
       "Fysik": 0.08
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=12fb1388-7c5c-4c8b-9b4f-ac17e43b31d6",
-    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-matematik"
+    "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-matematik",
+    "masters":["tm_datanalysis","tm_modelling"]
   }
 }

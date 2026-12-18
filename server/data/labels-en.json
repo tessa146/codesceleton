@@ -208,7 +208,42 @@
 "studyplanLink":"Study plan",
 "programLink":"Read more on program page!",
 "masterHeader":"Master specialisations", 
-"subjectOverviewHeader":"Subject overview"
+"subjectOverviewHeader":"Subject overview",
+
+"masterLabels":{
+	"k_pharmaceut":"Pharmaceuticals",
+	"k_material":"Material",
+	"es_options":"During years four and five, you will have the opportunity to specialise in elective energy technologies such as wind, wave, nuclear, and hydropower, as well as bioenergy, solar energy, power grids, and energy efficiency.",
+	"it_dataanalysis":"Data analysys (machine learning & AI",
+	"it_computersystems":"Computer systems",
+	"it_embeddedsysstems":"Embedded systems",
+	"it_human":"Human, machine and society",
+	"it_software":"Software development",
+	"e_options":"The last two years you can choose between further broadening your expertise or specialising in a narrower field within electrical engineering. You have the opportunity to focus on either renewable power generation or electrical control systems, while deepening your knowledge of physics and electronics.",
+	"x_biotech":"Molecular biotechnology for production",
+	"x_bioinformatics":"Applied bioinformatics",
+	"x_biophysics":"Applied molecular biophysics",
+	"sts_es":"Energy and power distribution",
+	"sts_it":"Information technology and artificial intelligence", 
+	"f_computational":"Scientific computing",
+	"f_electrification":"Electrification",
+	"f_sustainable":"Sustainable energy technology",
+	"f_embeddedsystrems":"Embedded systems",
+	"f_appliedphysics":"Applied Physics",
+	"w_resources":"Water resources",
+	"w_geotechnic":"Contaminated land and geotechnical engineering",
+	"w_wastewater":"Water and wastewater systems",
+	"w_air":"Air quality and climate",
+	"w_business":"Sustainable business",
+	"w_modelling":"Modelling of natural and societally relevant water systems",
+	"indek_innovation":"Business development and innovation",
+	"indek_digitalisation":"Industrial analytics and digitalisation",
+	"q_options":"At the end of the programme, you can specialise in areas such as micro- and nanotechnology, energy storage, biomaterials, 3D printing, or computational materials modelling.",
+	"tm_dataanalysis":"Data analysis and AI",
+	"tm_modelling":"Modelling, simulation and control"
+  
+
+}
 
 
 
