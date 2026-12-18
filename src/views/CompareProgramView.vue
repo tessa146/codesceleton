@@ -1,11 +1,4 @@
 <template>
-<header>
-    <h1> konstant header </h1>
-</header>
-
-<nav> 
-    <h2> Nav för menyrad </h2>
-</nav>
 
 <h1> Jämför utbildningar </h1>
 
@@ -59,10 +52,6 @@
 <button v-on:click=toggleWideScreen> Toggle wideScreen </button>
 <p> wideScreen: {{ this.wideScreen }} </p>
 
-<footer>
-    <h3> konstant footer </h3>
-</footer>
-
 </template>
 
 <script>
@@ -109,7 +98,7 @@
         created(){
             socket.on( "uiLabels", labels => this.uiLabels = labels );
             socket.emit( "getUILabels", this.lang );
-            if(this.rankedPrograms && this.rankedPrograms.length >0){//Vet inte än om ranked programs arrayen är tom eller null om quiz ej körs
+            if(this.rankedPrograms.length > 0){
                 this.selectedProgramcode = this.rankedPrograms.slice(0,3);
             }
         },
