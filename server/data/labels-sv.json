@@ -58,17 +58,38 @@
 	"maxChoices": "Välj max",
 
 	"questions": [
-		{
+	{
 		"id": 1,
     	"question": "Välj de ämnen du gillar",
     	"max": 3,
-    	"alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
+    	"alternatives": {
+  			"Ellära": "Ellära",
+  			"Datavetenskap": "Datavetenskap",
+  			"Biologi": "Biologi",
+ 			"Ekonomi": "Ekonomi",
+  			"Kemi": "Kemi",
+  			"Fysik": "Fysik",
+  			"Hållbar utveckling": "Hållbar utveckling",
+  			"Samhällskunskap": "Samhällskunskap",
+  			"Teknik": "Teknik",
+  			"Matematik": "Matematik"
+	}
 		},
-		{
+	{
 		"id": 2,
     	"question": "Välj de ämnen du ogillar",
    		"max": 3,
-    	"alternatives": ["Matematik", "Kemi", "Biologi", "Elektronik", "Teknik", "Miljö", "Ekonomi"]
-}
-	]
+    	"alternatives": {
+  			"Ellära": "Ellära",
+  			"Datavetenskap": "Datavetenskap",
+  			"Biologi": "Biologi",
+  			"Ekonomi": "Ekonomi",
+  			"Kemi": "Kemi",
+  			"Fysik": "Fysik",
+  			"Hållbar utveckling": "Hållbar utveckling",
+  			"Samhällskunskap": "Samhällskunskap",
+  			"Teknik": "Teknik",
+  			"Matematik": "Matematik"
+		}
+	}]
 }
