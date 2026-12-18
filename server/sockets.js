@@ -68,6 +68,15 @@ function sockets(io, socket, data, staticData) {
     io.to(d.pollId).emit('submittedAnswersUpdate', data.getSubmittedAnswers(d.pollId));
   }); 
 
+  socket.on('quizAnswered', function(d, done) {
+    data.match_programs(d.likedSubjects, d.dislikedSubjects);
+    done(data.best_program_match)
+  });
+
+  socket.on('rankingViewOpened', function(){
+    socket.emit('rankedPrograms', data.best_program_match);
+  })
+
 }
 
 

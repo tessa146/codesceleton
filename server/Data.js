@@ -40,7 +40,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 ***********************************************/
 
 Data.prototype.loadJSON = function(file){
-  const ans = JSON.parse(readFileSync(new URL(`./data/${fileName}`, import.meta.url), "utf8"));
+  const ans = JSON.parse(readFileSync(new URL(`./data/${file}`, import.meta.url), "utf8"));
   console.log("file successfully loaded!");
   return ans;
 }
@@ -95,7 +95,8 @@ Data.prototype.find_best_match = function (program_data, likes, dislikes){
 //denna anropas utifrån för att fylla och sortera best_program_match
 //inget returvärde, best_program_match uppdateras och får importeras från data
 Data.prototype.match_programs = function(likes, dislikes){
-  const program_data = loadJSON("eng_data/eng_program_data.json");
+  const program_data = this.loadJSON("eng_data/eng_program_data.json");
+  this.best_program_match = []; //återställer arrayen ifall den inte är tom
   this.fill_best_match(program_data);
   this.find_best_match(program_data, likes, dislikes);
 }

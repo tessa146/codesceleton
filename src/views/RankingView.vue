@@ -9,11 +9,12 @@
 
       <div class="tableRow" v-for="(program, index) in rankedPrograms" :key="index">
         <span>{{ index + 1 }}</span>
-        <span>{{ program.name }}</span>
+        <span>{{ program.id }}</span>
         <router-link :to="program.faq" class="faqButton">
           FAQ
         </router-link> 
       </div>
+
     </section>
       <router-link to="/compare/" class="compareButton">
       {{uiLabels.comparePrograms}}
@@ -35,19 +36,15 @@
 
     data(){
       return {
-    rankedPrograms:[{name: "Civilingenjör i datateknik", faq: "/faq"},
-  {name: "Civilingenjör i maskinteknik", faq: "/faq"},
-  {name: "Civilingenjör i elektroteknik", faq: "/faq"},
-  {name: "Civilingenjör i kemiteknik", faq: "/faq"},
-  {name: "Civilingenjör i byggteknik", faq: "/faq"},
-  {name: "Civilingenjör i miljöteknik", faq: "/faq"},
-  {name: "Civilingenjör i teknisk fysik", faq: "/faq"},
-  {name: "Civilingenjör i teknisk kemi", faq: "/faq"},
-  {name: "Civilingenjör i industriell ekonomi", faq: "/faq"},
-  {name: "Civilingenjör i bioteknik", faq: "/faq"}
-   ]
-      }
-    }
+      rankedPrograms: []}
+    },
+    created: function (){
+      socket.on('rankedPrograms', d => {
+        this.rankedPrograms = d; 
+      });
+      
+      socket.emit('rankingViewOpened');}
+    
   }
     
    /*computeRanking(favouriteSubjects, dislikeSubjects);*/
