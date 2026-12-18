@@ -39,8 +39,11 @@
 
 	"answersOnQuestions": "Have your questions answered by current students in the program!",
 	"othersQuestions": "See answers on others questions below",
-	"concentText": "It is okay to anonymously show my question for others",
+	"concentText": "Please, do not anonymously show my question for others",
 	"questionText": "Write your questions here",
+	"nameInput":"Name",
+	"emailInput":"E-mail",
+
 	"crumbStart": "Start",
 	"crumbQuiz": "Quiz",
 	"crumbRanking": "Ranking",

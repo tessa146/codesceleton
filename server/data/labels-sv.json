@@ -39,8 +39,10 @@
 
 	"answersOnQuestions": "Få svar på dina frågor från studenter på programmet!",
 	"othersQuestions": "Se svaren på frågor som andra har ställt",
-	"concentText": "Kan vi anonymt visa din fråga för andra på denna sida?",
+	"concentText": "Jag vill inte att ni anonymt visar min fråga på denna sida",
 	"questionText": "Skriv din fråga här",
+	"nameInput":"Namn",
+	"emailInput":"E-postadress",
 
 	"crumbStart": "Start",
 	"crumbQuiz": "Quiz",
