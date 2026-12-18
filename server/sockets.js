@@ -20,7 +20,7 @@ function sockets(io, socket, data, staticData) {
   });
 
   socket.on('addFaqQuestion', function(d) {
-    data.addFaqQuestion(d.question);
+    data.addFaqQuestion(d);
     socket.emit("faqQuestionReceived", d.question);
     io.emit("faqQuestionsUpdate", data.faqQuestions);
   });

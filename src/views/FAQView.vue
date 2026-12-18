@@ -41,7 +41,7 @@
                 </button>
             </div>
             <div class="consent">
-              <input type="checkbox" id="showquestion" v-model="sq">
+              <input type="checkbox" id="showquestion" v-model="qc">
               <label for="showquestion">{{uiLabels.concentText}}</label>
             </div>
         </form>
@@ -58,11 +58,7 @@
 
     export default {
         name: 'FAQView',
-        props: { programid: {
-                    type: String,
-                    required: true
-                    }
-        },
+        props: ['uiLabels'],
         components: {
         FAQ
         },
@@ -73,13 +69,11 @@
             nq: '',
             n:'',
             em:'',
-            sq: false,
-            uiLabels: {},
+            qc: false,
             wideScreen: true,
             
             }
         },
-        props: ['uiLabels'],
         computed: {
             /*programId() {
                 return Object.keys(this.programs)
@@ -91,8 +85,8 @@
             
         },
         created: function () {
-            socket.on("faqQuestionReceived", function (questionText) {
-                console.log("Fråga mottagen av klienten:", questionText);
+            socket.on("faqQuestionReceived", function (d) {
+                console.log("Fråga mottagen av klienten:", d);
             });
              socket.on("answeredFaqQuestionsUpdate", questions => {
                 this.questions = [...faqData, ...questions];
@@ -101,9 +95,9 @@
         },
         methods: {
             submitQuestion: function () {
-            socket.emit("addFaqQuestion", { question: this.nq })
+            socket.emit("addFaqQuestion", { question: this.nq, name: this.n, email: this.em, consent: this.qc})
             this.nq = '';
-            this.sq = false;
+            this.qc = false;
             },
             toggleWideScreen: function () {
                 this.wideScreen = !this.wideScreen;
