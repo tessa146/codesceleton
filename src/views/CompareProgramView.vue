@@ -59,6 +59,7 @@
     import ProgramData from '/src/components/ProgramDataComponent.vue'
     import ProgramSelector from '/src/components/ProgramSelector.vue'
     import engProgramData from '../../server/data/eng_data/eng_program_data.json'
+   
     import descriptionDataSV from '../../server/data/program_description_sv.json'
     import descriptionDataEN from '../../server/data/program_description_en.json'
     import programNameInfoSV from '../../server/data/program_nameinfo_sv.json'
@@ -71,6 +72,7 @@
             ProgramData,
             ProgramSelector
         },
+      
         
         data: function () {
             return {
@@ -118,9 +120,6 @@
 
             //berättar att ngn vill ha rankningsinfo
             socket.emit('rankingViewOpened');
-
-
-           
 
             console.log(this.rankedPrograms);
         },

@@ -7,7 +7,7 @@
                 <h3>{{lang==='en'?'Compare with another program':'Jämför med ett annat program'}}</h3>
                 <button class="closeButton" @click="$emit('close')">X</button>
             </div>
-        <!--Disabled är en inbyggd funktion som gör den ocklickbar-->
+        <!--Disabled är en inbyggd funktion som gör de valda programmen ocklickbara-->
             <div class="programGrid">
                 <button v-for="code in availablePrograms"
             :key="code"
