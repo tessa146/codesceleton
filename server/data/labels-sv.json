@@ -84,5 +84,122 @@
   			"Teknik": "Teknik",
   			"Matematik": "Matematik"
 		}
-	}]
+	}],
+
+	"program_nameinfo": {
+    	"TKT2Y": {
+        	"name": "Civilingenjör i kemiteknik",
+        	"shortName": "Kemiteknik"
+    	},
+    	"TMB2Y": {
+    	    "name": "Civilingenjörsprogrammet i molekylär bioteknik",
+        	"shortName": "Molekylär bioteknik"
+	    },
+    	"TTF2Y": {
+        	"name": "Civilingenjörsprogrammet i teknisk fysik",
+        	"shortName": "Teknisk fysik"
+    	},
+    	"TMV2Y": {
+    	    "name": "Civilingenjörsprogrammet i miljö- och vattenteknik",
+    	    "shortName": "Miljö- och vattenteknik"
+    	},
+    	"TIT2Y": {
+    	    "name": "Civilingenjörsprogrammet i informationsteknologi",
+    	    "shortName": "Informationsteknologi"
+    	},
+    	"TMA2Y": {
+    	    "name": "Civilingenjörsprogrammet i teknisk matematik",
+    	    "shortName": "Teknisk matematik"
+
+    	},
+    	"TEL2Y": {
+    	    "name": "Civilingenjörsprogrammet i elektroteknik",
+    	    "shortName": "Elektroteknik"
+			
+    	},
+    	"TES2Y": {
+    	    "name": "Civilingenjörsprogrammet i energisystem",
+    	    "shortName": "Energisystem"
+			
+    	},
+    	"TST2Y": {
+    	    "name": "Civilingenjörsprogrammet i system i teknik och samhälle",
+    	    "shortName": "System i teknik och samhälle"
+    	}, 
+    	"TIE2Y": {
+    	    "name": "Civilingenjörsprogrammet i industriell ekonomi",
+    	    "shortName": "Industriell ekonomi"
+    	},
+    	"TTM2Y": {
+    	    "name": "Civilingenjörsprogrammet i teknisk fysik med materialvetenskap",
+    	    "shortName": "Teknisk fysik med materialvetenskap"
+    	}
+	},
+
+	"program_description": {
+  		"TKT2Y": "Civilingenjörsprogrammet i kemiteknik vid Uppsala universitet är en utbildning för dig som gillar kemi och teknik. Utbildningens två inriktningar, läkemedel och material, ger dig möjlighet till en karriär inom utveckling och/eller tillverkning av dessa. Båda områdena är viktiga för människors hälsa, miljön och samhällets utveckling.",
+  
+  		"TES2Y": "Vill du vara med och utveckla framtidens energilösningar? Civilingenjörsprogrammet i energisystem ger dig breda kunskaper om energi-, klimat- och miljöfrågor och färdigheter för att bidra till en hållbar utveckling inom energisektorn. De stora och viktiga förändringar som behöver genomföras inom energisystemet gör att du blir mycket attraktiv på arbetsmarknaden. Programmet är ett samarbete mellan Uppsala universitet och SLU, Sveriges lantbruksuniversitet.",
+  
+  		"TIT2Y": "IT finns överallt i samhället. Som civilingenjör i informationsteknologi lär du dig bygga system som styr vår omgivning. I en värld där AI blir ett allt kraftfullare verktyg behövs IT-ingenjörer som förstår tekniken, hur den kan användas och utformas på ett ansvarsfullt sätt. Utbildningen öppnar dörrar till en arbetsmarknad med stor efterfrågan och många möjligheter att röra dig dit framtiden pekar.",
+  
+  		"TEL2Y": "Vill du designa framtidens teknik, från smarta elbilar till nya sätt att producera förnybar el? På Civilingenjörsprogrammet i elektroteknik får du en utbildning som öppnar dörrar till innovativa och samhällsbärande teknikområden. Du lär dig hur elnätet moderniseras, hur avancerad elektronik fungerar samt hur ny teknik kan driva omställningen till hållbar elproduktion och energieffektiva system. Samtidigt öppnas dörrar mot en bransch med snabbt växande ingenjörsbehov.",
+
+  		"TMB2Y": "Vill du utveckla banbrytande teknik som förbättrar människors liv? Civilingenjörsprogrammet i molekylär bioteknik ger dig kunskaper om hur biologiska system och analys av biologiska data kan användas för att skapa innovativa lösningar för utveckling av läkemedel, livsmedel och bränslen. Kombinationen av ingenjörskunskaper och biologi gör dig eftertraktad på arbetsmarknaden. Som bioteknikingenjör löser du problem inom exempelvis miljö, hälsa och hållbar produktion.",
+
+  		"TST2Y": "Vill du vara med och påverka den snabba teknologiska förändringen i en positiv riktning för hela samhället? Vill du kunna förstå, förklara och nyttja samspelet mellan teknik och samhällsutveckling, samt se var människan och miljön står i detta, i en värld som ställer helt nya krav på vårt framtida samhällssystem? Välkommen till ett unikt framtidsinriktat civilingenjörsprogram med blicken riktad mot de stora frågorna!",
+  
+  		"TTF2Y": "Vill du ha stor frihet i din framtida yrkesroll, välj då Civilingenjörsprogrammet i teknisk fysik! Programmet ger dig både breda och djupa kunskaper i matematik, fysik och teknik och passar dig som tycker om att utmanas av komplexa problem. Den stora friheten i val av kurser ger dig möjlighet till specialisering för att ta dig an framtidens teknik- och samhällsutmaningar. Som teknisk fysiker har du möjlighet att få jobb inom många olika branscher och myndigheter.",
+  
+  		"TMV2Y": "För att skapa ett hållbart samhälle krävs nya kunskaper, innovativa tekniska lösningar och effektiv resursanvändning. På Civilingenjörsprogrammet i miljö- och vattenteknik får du kunskaperna och färdigheterna du behöver för att lösa dagens och morgondagens utmaningar kring vatten och miljö. Programmet är ett samarbete mellan Uppsala universitet och SLU, Sveriges lantbruksuniversitet.",
+  
+  		"TIE2Y": "Vill du vara med och skapa framtidens industri med smart teknik, hållbara produkter och tjänster, och effektiva lösningar? Vill du utveckla nya innovativa koncept, ha världen som arbetsmarknad och samtidigt få en framtidssäker yrkesexamen? Ta första steget till en mångsidig och spännande karriär genom att läsa Civilingenjörsprogrammet i industriell ekonomi.",
+  
+  		"TTM2Y": "Material behövs överallt och sätter de yttersta gränserna för all teknik. Kunskap om material behövs för att utveckla allt ifrån flygplan, medicinska implantat och mikroelektroteknik till helt nya material som behövs för omställningen till ett hållbart samhälle. Eftersom nästan alla teknikföretag behöver materialvetare är arbetsmarknaden efter examen mycket god.",
+  
+  		"TMA2Y": "Vill du kombinera ditt intresse för matematik med teknik för att lösa framtidens utmaningar? På civilingenjörsprogrammet i teknisk matematik i Uppsala får du djupa kunskaper i matematik och teknisk bredd. Efter examen är du redo för kvalificerade roller där systemtänk och avancerad matematisk problemlösningsförmåga står i fokus. Spännande jobb väntar dig inom allt från AI och robotik till finans, life science och hållbar samhällsplanering."
+	},
+
+	"classification_labels": {
+  		"Batteriteknik": "Batteriteknik",
+  		"Bildanalys och maskininlärning": "Bildanalys och maskininlärning",
+  		"Biofysik": "Biofysik",
+  		"Bioinformatik": "Bioinformatik",
+  		"Biologi": "Biologi",
+  		"Dataanalys": "Dataanalys",
+  		"Datavetenskap": "Datavetenskap",
+  		"Ekonomisk historia": "Ekonomisk historia",
+  		"Elektroteknik": "Elektroteknik",
+  		"Energiteknik": "Energiteknik",
+  		"Farmaceutisk kemi": "Farmaceutisk kemi",
+  		"Farmaceutisk vetenskap": "Farmaceutisk vetenskap",
+  		"Finansiell matematik": "Finansiell matematik",
+  		"Fysik": "Fysik",
+  		"Företagsekonomi": "Företagsekonomi",
+  		"Förnybar elproduktion": "Förnybar elproduktion",
+  		"Geovetenskap": "Geovetenskap",
+  		"Hållbar utveckling": "Hållbar utveckling",
+  		"Idéhistoria": "Idéhistoria",
+  		"Inbyggda system": "Inbyggda system",
+  		"Industriell teknik": "Industriell teknik",
+  		"Kemi": "Kemi",
+  		"Kulturgeografi": "Kulturgeografi",
+  		"Kvantteknologi": "Kvantteknologi",
+  		"Läkemedelsanvändning": "Läkemedelsanvändning",
+  		"Läkemedelsutveckling": "Läkemedelsutveckling",
+  		"Matematik": "Matematik",
+  		"Materialteknik": "Materialteknik",
+  		"Materialvetenskap": "Materialvetenskap",
+  		"Miljövetenskap": "Miljövetenskap",
+  		"Molekylär bioteknik": "Molekylär bioteknik",
+  		"Människa-datorinteraktion": "Människa-datorinteraktion",
+  		"Samhällsgeografi": "Samhällsgeografi",
+  		"System i teknik och samhälle": "System i teknik och samhälle",
+  		"Teknik": "Teknik",
+  		"Teoretisk filosofi": "Teoretisk filosofi",
+  		"Tillämpad beräkningsvetenskap": "Tillämpad beräkningsvetenskap",
+  		"Tillämpad bioteknik": "Tillämpad bioteknik",
+  		"Vattenteknik": "Vattenteknik"
+	}
+
 }
