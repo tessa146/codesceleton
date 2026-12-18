@@ -22,14 +22,14 @@ export default {
 p {
     font-size: 1.2em;
     font-family: 'Times New Roman', serif;
-    color: white;
+    color: black;
     padding: 1em;
     margin: 1em;
 }
 
 button {
-    background-color: rgb(14, 109, 7);
-    color: white;
+    background-color: rgb(182, 241, 241);
+    color: black;
     border: none;
     padding: 1em;
     font-family: 'Times New Roman', serif;
@@ -40,7 +40,7 @@ button {
 }
 
 button:hover {
-    background-color: rgb(62, 237, 62);
+    background-color: lightpink;
 }
 
 

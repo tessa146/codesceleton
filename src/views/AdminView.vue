@@ -79,9 +79,26 @@ export default {
         },
 
         submitFaqAnswer({questionID, answer}) {
-            socket.emit('submitFaqAnswer', {questionID, answer});
-            
+            const question = this.questions.find (
+                question => question.id === questionID
+            );
+            if (question && question.email) {
+                socket.emit('submitFaqAnswer', {questionID, answer});
+                this.sendEmail(question,answer);
+            }   
         },
+
+        sendEmail(question, answer){
+            const subject = this.uiLabels.emailSubject;
+            const body = this.uiLabels.emailGreeting + " " + question.name + "!"
+            + "\n\n"  + this.uiLabels.emailQuestion + " " + question.text
+            + "\n\n" + this.uiLabels.emailAnswer + " " + answer;
+
+            window.location.href = "mailto:" + question.email
+            + '?subject=' + encodeURIComponent(subject)
+            + '&body=' + encodeURIComponent(body);
+        },
+
         throwQuestion(questionID) {
             socket.emit('throwQuestion', questionID);
             

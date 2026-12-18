@@ -78,7 +78,7 @@ header h1 {
   position: absolute;
   top: 1em;
   right: 1em;
-  background-color: white;
+  background-color: rgb(182, 241, 241);
   color: black;
   border: none;
   padding: 0.3em 0.3em;

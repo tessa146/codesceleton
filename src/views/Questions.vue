@@ -101,12 +101,4 @@
     opacity: 0.5;
 }
 
-.langButton {
-  position: absolute;
-  left: 0;
-  height: 6em;
-  width: 8em;
-
-}
-
 </style>

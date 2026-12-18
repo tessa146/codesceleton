@@ -14,6 +14,11 @@
 	"publishAndEmail": "Publish and email answer",
 	"onlyEmail": "Email answer",
 	"throwQuestionButtonText": "Discard question",
+
+	"emailSubject": "Answer to your question about program",
+	"emailGreeting": "Hello",
+	"emailQuestion": "Question:",
+	"emailAnswer": "Answer:",
 	
 	"yourProgramRanking": "Your programme ranking",
 	"rankingColumn": "Ranking",

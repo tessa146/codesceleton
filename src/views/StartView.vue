@@ -66,8 +66,7 @@ export default {
     text-align: center;
     padding: 2em;
     margin: 2em;
-    background-color: rgb(186, 50, 50);
-    color: white;
+    background-color: rgb(85, 223, 221);
     border-radius: 1em;
     box-shadow: 0.5em 0.5em 1em #000000;
   }

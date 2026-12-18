@@ -5,7 +5,6 @@
 	"chooseSelfDescription": "Välj själv bland våra utbildningar och hitta den som passar dig bäst",
 	"chooseSelfButtonText": "Välj själv",
 
-
 	"adminPageTitle": "Admin svarssida",
 	"name": "Namn",
 	"emailAddress": "E-postadress",
@@ -16,7 +15,12 @@
 	"onlyEmail": "Mejla svar",
 	"throwQuestionButtonText": "Släng fråga",
 
-	"yourProgramRanking": "Din programranking",
+	"emailSubject": "Svar på fråga om utbildningsprogram",
+	"emailGreeting": "Hej",
+	"emailQuestion": "Fråga:",
+	"emailAnswer": "Svar:",
+
+	"yourProgramRanking": "Din prograsmranking",
 	"rankingColumn": "Ranking",
 	"programColumn": "Program",
 	"faqColumn": "Vanliga frågor och svar",
