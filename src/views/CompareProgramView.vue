@@ -122,15 +122,7 @@
             toggleWideScreen: function () {
                 this.wideScreen = !this.wideScreen;
             },
-            switchLanguage: function() {
-                if (this.lang === "en") {
-                this.lang = "sv";
-                } else {
-                this.lang = "en";
-                }
-                localStorage.setItem("lang", this.lang);
-                socket.emit("getUILabels", this.lang);
-            },
+            
         }
     }
 

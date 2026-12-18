@@ -150,10 +150,13 @@ Data.prototype.addQuestion = function(pollId, q) {
   }
 }
 
-Data.prototype.addFaqQuestion = function(questiontext) {
+Data.prototype.addFaqQuestion = function(d) {
   const faqItem = {
     id:this.nextFaqId++,
-    text: questiontext,
+    text: d.question ?? "",
+    name: d. name ?? "",
+    email: d.email ?? "",
+    consent: d.consent ?? ""
   }
   this.faqQuestions.push(faqItem);
   console.log(faqItem);
@@ -171,7 +174,7 @@ Data.prototype.submitFaqAnswer = function(questionID, answer)
 {
   for (let i=0; i < this.faqQuestions.length; i++) {
     if (this.faqQuestions[i].id === questionID) {
-      if (this.faqQuestions[i].consent === true) {
+      if (this.faqQuestions[i].consent === false) {
       this.answeredFaqQuestions.push({
         id: questionID,
         question: this.faqQuestions[i].text,

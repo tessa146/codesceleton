@@ -20,13 +20,13 @@ export default {
 
 <style scoped>
     .faq_card {
-        background-color: rgb(240, 196, 240);
+        background-color: #FAF8F5;
         border-radius: 0.5em;
         overflow: hidden;
     }
     .question {
         padding: 0.6em 0.6em;
-        background-color: plum;
+        background-color: #faefde;
     }
 
 

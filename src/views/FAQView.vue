@@ -1,57 +1,56 @@
 <template>
-    <ResponsiveNav v-bind:hideNav="hideNav">
-    <button v-on:click="switchLanguage">
-      {{ uiLabels.changeLanguage }}
-    </button>
     <button v-on:click=toggleWideScreen> Toggle wideScreen </button>
-    <p> wideScreen: {{ this.wideScreen }} </p>
-  </ResponsiveNav>
+        <p> wideScreen: {{ this.wideScreen }} </p>
+<div class="page">
     <header>
         <h1>FAQ</h1>
         <!-- <h2> programName </h2> -->
         <h2> {{uiLabels.answersOnQuestions}} </h2>
     </header>
-    <div :class="{
-    compareContainer: true,
-    wideView: wideScreen,
-    skinnyView: !wideScreen
-    }">
-        <section>
-            <h3>{{uiLabels.othersQuestions}}</h3>
-            <!-- Här lägger vi in alla frågor och svar med hjälp av Answercomponent -->
-             <div class="faq">
-              <FAQ
+        <div :class="{
+        compareContainer: true,
+        wideView: wideScreen,
+        skinnyView: !wideScreen
+        }">
+    <section>
+        <h3>{{uiLabels.othersQuestions}}</h3>
+        <!-- Här lägger vi in alla frågor och svar med hjälp av Answercomponent -->
+        <div class="faq">
+            <FAQ
                 v-for="item in questions"
-                  v-bind:key="item.id"
-                  v-bind:faq="item"
-                  :class="{
+                    v-bind:key="item.id"
+                    v-bind:faq="item"
+                    :class="{
                     wideView: wideScreen,
                     skinnyView: !wideScreen
-                  }"
+                    }"
               />
-            </div>
-        </section>
-        <footer>
-            <form>
-              <!--<label for="newquestion">Fullständigt namn</label><br>-->
-              <div class="chat">
-                <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
+        </div>
+    </section>
+        <form>
+            <div class="chatbox">
+                <div class="chat">
+                    <div v-if="nq.trim().length>0" class="contactdetails">
+                        <input type="text" id="name" v-model="n" required="required" :placeholder="uiLabels.nameInput">
+                        <input type="email" id="e-mail" v-model="em" required="required" :placeholder="uiLabels.emailInput">
+                    </div>
+                    <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
+                </div>
                 <button type="submit" id="sendquestion" v-on:click.prevent="submitQuestion">
                 ↑
                 </button>
-              </div>
-              <div class="consent">
-              <input type="checkbox" id="showquestion" v-model="sq">
+            </div>
+            <div class="consent">
+              <input type="checkbox" id="showquestion" v-model="qc">
               <label for="showquestion">{{uiLabels.concentText}}</label>
-              </div>
-            </form>
-        </footer>
+            </div>
+        </form>
     </div>
+</div>
 </template>
 
 <script>
     import FAQ from '../components/OneFAQ.vue'
-    import ResponsiveNav from '../components/ResponsiveNav.vue';
     import faqData from '../../server/data/faq_questions_and_answers.json'
     import programs from '../../server/data/program_names_sv.json'
     import io from 'socket.io-client';
@@ -59,24 +58,18 @@
 
     export default {
         name: 'FAQView',
-        props: { programid: {
-                    type: String,
-                    required: true
-                    }
-        },
+        props: ['uiLabels'],
         components: {
-        FAQ,
-        ResponsiveNav
+        FAQ
         },
 
         data: function () {
         return {
             questions:faqData,
             nq: '',
-            sq: false,
-            lang: localStorage.getItem( "lang") || "en",
-            hideNav: true,
-            uiLabels: {},
+            n:'',
+            em:'',
+            qc: false,
             wideScreen: true,
             
             }
@@ -92,10 +85,8 @@
             
         },
         created: function () {
-            socket.on( "uiLabels", labels => this.uiLabels = labels );
-            socket.emit( "getUILabels", this.lang );
-            socket.on("faqQuestionReceived", function (questionText) {
-                console.log("Fråga mottagen av klienten:", questionText);
+            socket.on("faqQuestionReceived", function (d) {
+                console.log("Fråga mottagen av klienten:", d);
             });
              socket.on("answeredFaqQuestionsUpdate", questions => {
                 this.questions = [...faqData, ...questions];
@@ -103,18 +94,10 @@
             socket.emit("getAnsweredFaqQuestions")
         },
         methods: {
-            switchLanguage: function() {
-            if (this.lang === "en") {
-            this.lang = "sv"
-            }
-            else {
-            this.lang = "en"
-            }
-            localStorage.setItem( "lang", this.lang );
-            socket.emit( "getUILabels", this.lang );
-            },
             submitQuestion: function () {
-            socket.emit("addFaqQuestion", { question: this.nq })
+            socket.emit("addFaqQuestion", { question: this.nq, name: this.n, email: this.em, consent: this.qc})
+            this.nq = '';
+            this.qc = false;
             },
             toggleWideScreen: function () {
                 this.wideScreen = !this.wideScreen;
@@ -124,6 +107,10 @@
 </script>
 
 <style scoped>
+    .page{
+        background: linear-gradient(135deg, #20B2AA, #FFFACD);
+        color: #1E242B
+    }
     .faq {
         padding: 1em 2em 6em;
         gap: 1rem;
@@ -138,41 +125,50 @@
         grid-template-columns: repeat(3, minmax(0, 1fr));
             }
 
-    footer { 
+    form { /* chattruta + knapp + concent*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
         position: fixed;
         padding: 1em 2em;
         bottom:0;
         left: 0;
         right: 0;
         background-color: beige;
-            }
-    form { /* chattruta + knapp + concent*/
-        display: flex;
-        justify-content: center;
-        align-items: center;
         gap: 1em;
             }
-   
-    .chat { /* chattruta + knapp*/
+    .chatbox { /* chattruta + knapp*/
         display: flex;
         flex:1;
         align-items: center;
         max-width: 48em;
         border: 0.1em solid;
-    }
+        }
+    .chat {
+        display: flex;
+        flex:1;
+        flex-direction: column;
+        }
+
+    input[type="text"], input[type="email"]{
+        box-sizing: border-box;
+        width:100%;
+        padding: 1em;
+        font-size: 1em;
+        border: none;
+        outline: none;
+        }
+    .contactdetails {
+        display: flex;
+        flex-direction: column;
+        width:100%;
+        }
     
     .consent {
         width: 10em;
         font-size: 0.8em;
         }
 
-    #newquestion { /*frågerutan*/
-        flex:1;
-        padding: 1em; /*Gör att rutan blir större*/
-        font-size: 1em;
-        border: none;
-        outline: none;
-    }
     #sendquestion {
         align-items: center;
         justify-content: center;
@@ -182,8 +178,5 @@
         border: none;
         margin-left: 0.5em;
         margin-right: 0.5em;
-    }
-    #sendquestion:hover {
-        background-color: green;
     }
 </style>
