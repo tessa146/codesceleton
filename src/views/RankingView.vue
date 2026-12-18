@@ -9,7 +9,7 @@
 
       <div class="tableRow" v-for="(program, index) in rankedPrograms" :key="index">
         <span>{{ index + 1 }}</span>
-        <span>{{ program.id }}</span>
+        <span>{{ uiLabels.program_nameinfo[program.id].shortName }}</span>
         <router-link :to="program.faq" class="faqButton">
           FAQ
         </router-link> 
