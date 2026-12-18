@@ -4,7 +4,7 @@
     <div class="modalOverlay" @click.self="$emit('close')">
         <div class=selectBox>
             <div class="selectBoxHeader">
-                <h3>{{lang==='en'?'Compare with another program':'Jämför med ett annat program'}}</h3>
+                <h3>{{uiLabels.selectorHeader}}</h3>
                 <button class="closeButton" @click="$emit('close')">X</button>
             </div>
         <!--Disabled är en inbyggd funktion som gör de valda programmen ocklickbara-->
@@ -16,7 +16,7 @@
             :disabled="selectedPrograms.includes(code)" 
             @click="$emit('select-program',code)"
                  > 
-            <h4>{{ currentNameinfo[code].shortName }}</h4>
+            <h4>{{ uiLabels.program_nameinfo[code].shortName }}</h4>
                 </button>
             </div>
         </div>
@@ -26,8 +26,6 @@
 </template>
 
 <script>
-    import programNameInfoSV from '../../server/data/program_nameinfo_sv.json';
-    import programNameInfoEN from  '../../server/data/program_nameinfo_en.json';
 
     export default{
         name: 'ProgramSelector',
@@ -40,15 +38,9 @@
                 type:Array,
                 required:true
             },
-            lang:{
-                type:String,
-                default:'en'
-            }
-
-        }, 
-        computed:{
-            currentNameinfo(){
-                return this.lang==='en' ? programNameInfoEN: programNameInfoSV
+            uiLabels:{
+                type:Object,
+                required:true
             }
         }
     }

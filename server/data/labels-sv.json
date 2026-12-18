@@ -25,6 +25,7 @@
 	"programColumn": "Program",
 	"faqColumn": "Vanliga frågor och svar",
 	"comparePrograms": "Jämför program",
+	"faqLink":"Frågor & Svar",
 
 	"changeLanguage": "Change to English",
 
@@ -200,6 +201,12 @@
   		"Tillämpad beräkningsvetenskap": "Tillämpad beräkningsvetenskap",
   		"Tillämpad bioteknik": "Tillämpad bioteknik",
   		"Vattenteknik": "Vattenteknik"
-	}
-
+	},
+"selectorHeader":"Välj ett annat program",
+"compareViewButton": "Jämför med annat program",
+"compareViewHeader":"Jämför utbildningar",
+"studyplanLink":"Studieplan",
+"programLink":"Läs mer på programsidan!",
+"masterHeader":"Masterinriktningar",
+"subjectOverviewHeader":"Ämnesöversikt"
 }

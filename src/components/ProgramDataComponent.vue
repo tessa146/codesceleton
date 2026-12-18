@@ -1,10 +1,10 @@
 <template>
 
-<div v-if="programData"> 
+<div v-if="programData" class="programColumn"> 
     <div class="headerBox">
         <h2> {{programData.name }} </h2>  
         <button id="changeProgramButton" @click="$emit('change-program')">
-            Compare with another program</button> <!-- Fin knapp? se KTH:s hemsida -->
+            {{uiLabels.compareViewButton}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
     
 
@@ -13,16 +13,21 @@
        {{ programData.description }}
     </div>
      
-    <router-link :to="'/faq/'+programData.code" id="FAQbutton"> Ask about the program! </router-link>
+    <router-link :to="'/faq/'+programData.code" id="FAQbutton"> {{uiLabels.faqLink}}</router-link>
+
+    <div class="masters">
+        <h3>{{uiLabels.masterHeader}}</h3>
+    </div>
 
     <div class="contained">
 
-        <h3> Ämnesfördelning </h3>
+        <h3> {{uiLabels.subjectOverviewHeader}} </h3>
 
         bla <br> bla <br> bla 
     </div>
 
-    <a :href="programData.studyPlanLink" target="_blank"> Se studieplan för programmet </a>
+    <a :href="programData.studyPlanLink" target="_blank"> 
+        {{uiLabels.studyplanLink}} </a>
 
     <div class="contained">
 
@@ -31,7 +36,7 @@
     </div>
 <!--"_blank" gör att länken öppnas i en ny flik-->
     <a :href="programData.programLink" target="_blank"> 
-        Läs mer på programhemsidan!</a>
+       {{uiLabels.programLink}}</a>
 
 </div>
 
@@ -48,7 +53,8 @@ export default{
     name: 'ProgramData',
     props: {
         programData: Object,
-        wideScreen: Boolean
+        wideScreen: Boolean, 
+        uiLabels:Object
     },
 
     data: function () {
@@ -109,16 +115,21 @@ div{
 }
 .description{
     padding: 0.75em;
-    min-height: 220px;
+    flex-grow:1; /* fyller ut tomrum hos de kortaste beskrivningstexterna*/
 }
 
-/* har FlexBox för att kunna justera vart rubirk och knapp ska vara i förhållande till varandra och så att de får samma höjd*/
+/* har FlexBox för att kunna justera så att rubriker, beskrivningar tar upp lika mycket plats*/
+.programColumn{
+    display: flex;
+    flex-direction: column;
+
+}
 .headerBox{
     display:flex;
     flex-direction:column;
     justify-content: space-between;
     align-items: center;
-    min-height: 170px;
+    min-height: 200px;
 }
 .headerBox h2{
    margin:2;
@@ -133,9 +144,9 @@ div{
     padding:0.5rem;
     font-size:1rem;
     vertical-align: middle;
-    margin: 0 0 0 3%;
+    margin-top: auto;
     border-radius:9999px;
-      border:2px solid black;
+    border:2px solid black;
 }
 #changeProgramButton:hover{
     cursor: pointer;

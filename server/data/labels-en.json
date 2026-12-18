@@ -25,6 +25,7 @@
 	"programColumn": "Programme",
 	"faqColumn": "Frequently asked questions",
 	"comparePrograms": "Compare programs",
+	"faqLink":"Q&A",
 
 	"changeLanguage": "Byt till svenska",
 
@@ -200,8 +201,14 @@
   		"Tillämpad beräkningsvetenskap": "Computational Science",
   		"Tillämpad bioteknik": "Applied Biotechnology",
   		"Vattenteknik": "Water Engineering"
-	}
-	
+	},
+"selectorHeader":"Choose another program", 
+"compareViewButton":"Compare with another program",
+"compareViewHeader": "Compare programs",
+"studyplanLink":"Study plan",
+"programLink":"Read more on program page!",
+"masterHeader":"Master specialisations", 
+"subjectOverviewHeader":"Subject overview"
 
 
 

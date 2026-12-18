@@ -1,6 +1,6 @@
 <template>
 
-<h1> Jämför utbildningar </h1>
+<h1> {{uiLabels.compareViewHeader}} </h1>
 
 <div :class="{
     compareContainer: true,
@@ -13,6 +13,7 @@
     men vet ej hur man gör-->
     <ProgramData 
         :programData="buildProgramData(selectedProgramcode[0])"
+        :uiLabels="uiLabels"
         :class="{ 
         aClass: true,
         wideComponent : wideScreen,
@@ -23,6 +24,7 @@
     <!--@ betyder v-on och lyssnar på när någon klickar jämför med annat program på kolumn 0-->
     <ProgramData 
     :programData="buildProgramData(selectedProgramcode[1])"
+    :uiLabels="uiLabels"
     :class="{
         aClass: true,
         wideComponent : wideScreen,
@@ -31,6 +33,7 @@
     @change-program="activeProgram=1"/>
     <ProgramData 
         :programData="buildProgramData(selectedProgramcode[2])"
+        :uiLabels="uiLabels"
         :class="{
         aClass: true,
         wideComponent : wideScreen,
@@ -44,7 +47,7 @@
 <ProgramSelector v-if="activeProgram !==null"
 :availablePrograms="allPrograms"
 :selectedPrograms="selectedProgramcode"
-:lang="lang"
+:uiLabels="uiLabels"
 @select-program="replaceProgram" 
 @close="activeProgram=null" 
 />
@@ -60,11 +63,6 @@
     import ProgramSelector from '/src/components/ProgramSelector.vue'
     import engProgramData from '../../server/data/eng_data/eng_program_data.json'
    
-    import descriptionDataSV from '../../server/data/program_description_sv.json'
-    import descriptionDataEN from '../../server/data/program_description_en.json'
-    import programNameInfoSV from '../../server/data/program_nameinfo_sv.json'
-    import programNameInfoEN from '../../server/data/program_nameinfo_en.json'
-
     const socket=io("localhost:3000");
 
     export default{
@@ -72,12 +70,10 @@
             ProgramData,
             ProgramSelector
         },
-      
+        props:['uiLabels'],
         
         data: function () {
             return {
-                lang: localStorage.getItem( "lang") || "en",
-                uiLabels: {},
                 activeProgram: null, //håller koll på vilket program som ska bytas ut och om selectorn ska vara öppen
                 
                 //behåller denna tillfälligt för jag tror sidan kommer att krascha om det inte
@@ -88,22 +84,12 @@
             }
         },
         computed:{
-            currentDescription(){//returnerar beskrivning på valt program beroende på språk
-                return this.lang === "en" ? descriptionDataEN : descriptionDataSV;
-            },
-            currentNameinfo(){
-                return this.lang=== "en" ? programNameInfoEN: programNameInfoSV
-            },
             allPrograms(){//returnerar alla program 
-                return Object.keys(this.currentNameinfo)
+                return Object.keys(this.uiLabels.program_nameinfo)
             }
-        
         },
       
         created(){
-            socket.on( "uiLabels", labels => this.uiLabels = labels );
-            socket.emit( "getUILabels", this.lang );
-
             //tar emot array och sparar om den är inte är tom
             socket.on('rankedPrograms', d => {
                 if (d.length > 0){
@@ -131,14 +117,14 @@
                 }
                 return {
                     code: programCode,
-                    name: this.currentNameinfo[programCode].name,
-                    description: this.currentDescription[programCode],
+                    name: this.uiLabels.program_nameinfo[programCode].name,
+                    description: this.uiLabels.program_description[programCode],
                     studyPlanLink:engProgramData[programCode].study_plan,
                     programLink: engProgramData[programCode].course_website
                 }
             },
-            replaceProgram(newCode){
-                this.selectedProgramcode[this.activeProgram]=newCode;
+            replaceProgram(newCode){//tar emot det program man klickat på i ProgramSelector och 
+                this.selectedProgramcode[this.activeProgram]=newCode;//this.activeProgram håller koll på vilken kolumn
             },
             toggleWideScreen: function () {
                 this.wideScreen = !this.wideScreen;
