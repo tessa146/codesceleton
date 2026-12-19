@@ -78,7 +78,7 @@
                 
                 //behåller denna tillfälligt för jag tror sidan kommer att krascha om det inte
                 //finns ngn data, men om man gör quizet borde de inte laddas in i denna ordning
-                rankedPrograms:['TIE2Y', 'TTM2Y', 'TKT2Y', 'TTF2Y', 'TST2Y', 'TES2Y', 'TMB2Y', 'TMA2Y'],
+                rankedPrograms: [],
                 selectedProgramcode: [null, null,null], //håller koll på vilka program som är valda
                 wideScreen: true
             }
@@ -93,14 +93,9 @@
             //tar emot array och sparar om den är inte är tom
             socket.on('rankedPrograms', d => {
                 if (d.length > 0){
-                    this.rankedPrograms = []; //kan tas bort senare
                     for (let i = 0; i < 3; i++){
                         this.selectedProgramcode[i] = d[i].id;
                     }
-                }
-                else{ //denna får nog tas bort/bytas ut beroende på hur vi löser att 
-                    //man vill jämföra själv
-                    this.selectedProgramcode = this.rankedPrograms.slice(0,3);
                 }
             });
 

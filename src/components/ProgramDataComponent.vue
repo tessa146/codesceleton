@@ -6,25 +6,27 @@
         <button id="changeProgramButton" @click="$emit('change-program')">
             {{uiLabels.compareViewButton}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
-    
 
-
-    <div class="description"> <!-- beskrivning av programmet -->
+    <div class="contained" id="description"> <!-- beskrivning av programmet -->
        {{ programData.description }}
     </div>
      
     <router-link :to="'/faq/'+programData.code" id="FAQbutton"> {{uiLabels.faqLink}}</router-link>
 
-    <div class="masters">
-        <h3>{{uiLabels.masterHeader}}</h3>
-    </div>
-
+    
     <div class="contained">
 
         <h3> {{uiLabels.subjectOverviewHeader}} </h3>
 
-        bla <br> bla <br> bla 
     </div>
+
+
+    <div> hej </div>
+
+    <div class="contained" id="masters">
+        <h3>{{uiLabels.masterHeader}}</h3>
+    </div>
+
 
     <a :href="programData.studyPlanLink" target="_blank"> 
         {{uiLabels.studyplanLink}} </a>
@@ -58,7 +60,8 @@ export default{
     },
 
     data: function () {
-        return {}
+        return {
+        }
     }
 }
 
@@ -113,10 +116,7 @@ div{
     flex: 0 0 80%;
     scroll-snap-align: center;
 }
-.description{
-    padding: 0.75em;
-    flex-grow:1; /* fyller ut tomrum hos de kortaste beskrivningstexterna*/
-}
+
 
 /* har FlexBox för att kunna justera så att rubriker, beskrivningar tar upp lika mycket plats*/
 .programColumn{
@@ -134,10 +134,7 @@ div{
 .headerBox h2{
    margin:2;
 }
-#changeProgramButton{
-    color:black;
-    background-color: palevioletred;
-}
+
 
 /* Stil på ID */
 #changeProgramButton{
@@ -147,7 +144,15 @@ div{
     margin-top: auto;
     border-radius:9999px;
     border:2px solid black;
+    color:black;
+    background-color: palevioletred;
 }
+
+#description{
+    padding: 0.75em;
+    flex-grow:1; /* fyller ut tomrum hos de kortaste beskrivningstexterna*/
+}
+
 #changeProgramButton:hover{
     cursor: pointer;
     background-color: khaki;
