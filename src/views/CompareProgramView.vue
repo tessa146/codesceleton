@@ -111,11 +111,11 @@
                     return null
                 }
                 return {
-                   
+                    data: engProgramData[programCode],
+                    nameinfo: this.uiLabels.program_nameinfo[programCode],
+                    description: this.uiLabels.program_description[programCode],
 
                     code: programCode,
-                    name: this.uiLabels.program_nameinfo[programCode].name,
-                    description: this.uiLabels.program_description[programCode],
                     studyPlanLink:engProgramData[programCode].study_plan,
                     programLink: engProgramData[programCode].course_website
                 }

@@ -2,7 +2,7 @@
 
 <div v-if="programData" class="programColumn"> 
     <div class="headerBox">
-        <h2> {{programData.name }} </h2>  
+        <h2> {{programData.nameinfo.name }} </h2>  
         <button id="changeProgramButton" @click="$emit('change-program')">
             {{uiLabels.compareViewButton}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
@@ -14,37 +14,55 @@
     <router-link :to="'/faq/'+programData.code" id="FAQbutton"> {{uiLabels.faqLink}}</router-link>
 
     
-    <div class="contained">
+    <div class="contained" id="subjectContainer">
 
         <h3> {{uiLabels.subjectOverviewHeader}} </h3>
 
+        <div class="oneSubject"
+         v-for="[subject, amount] of Object.entries(programData.data.classifications)">
+                
+            <div v-if="amount*100 > 4" class="coloredBox" :style="{height: amount*this.subjectBoxSize + 'px', margin: 5 + 'pt'}"></div>
+
+            <div v-else class="coloredBox" :style="{height: 0.04*subjectBoxSize + 'px', margin: 5 + 'pt'}"></div>
+
+            <div class="subjectText">
+                {{ uiLabels.classification_labels[subject] }} {{ Math.round(amount*100) }}%
+            </div>
+        </div> 
+
+        <br>
+
     </div>
 
-
-    <div> hej </div>
-
-    <div class="contained" id="masters">
-        <h3>{{uiLabels.masterHeader}}</h3>
-    </div>
-
-
-    <a :href="programData.studyPlanLink" target="_blank"> 
+    <a :href="programData.data.study_plan" target="_blank"> 
         {{uiLabels.studyplanLink}} </a>
 
-    <div class="contained">
+    <div class="contained" id="masters">
 
-        bla <br> bla <br> bla 
+        <h3>{{uiLabels.masterHeader}}</h3>
+
+        <ul>
+            <li v-for="master of programData.data.masters">
+                {{ uiLabels.masterLabels[master] }}
+            </li>
+
+        </ul>
+        
 
     </div>
+
 <!--"_blank" gör att länken öppnas i en ny flik-->
-    <a :href="programData.programLink" target="_blank"> 
+    <a :href="programData.data.course_website" target="_blank"> 
        {{uiLabels.programLink}}</a>
 
 </div>
 
 <div v-else>
-    <p>Choose a program</p>
-    <button @click="$emit('change-program')">Choose program </button>
+    <div class="headerBox">
+        <h2> {{uiLabels.noProgramHeader}} </h2>  
+        <button id="changeProgramButton" @click="$emit('change-program')">
+            {{uiLabels.noProgramButtonText}}</button> <!-- Fin knapp? se KTH:s hemsida -->
+    </div>
 </div>
     
 </template>
@@ -61,7 +79,7 @@ export default{
 
     data: function () {
         return {
-
+            subjectBoxSize: 500
         }
     }
 }
@@ -100,8 +118,6 @@ export default{
 div{
     text-align: center;
 }
-
-
  
 /* Stil på klasser */
 
@@ -137,7 +153,27 @@ div{
 }
 
 
+.oneSubject{
+    display: grid;
+    grid-auto-columns: 1fr 1fr;
+}
+
+.coloredBox{
+    grid-column: 1/span 1;
+    background-color: hotpink;
+}
+
+.subjectText{
+    font-size: 0.8em;
+    grid-column: 2/span 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
 /* Stil på ID */
+
 #changeProgramButton{
     padding:0.5rem;
     font-size:1rem;
@@ -158,6 +194,7 @@ div{
     cursor: pointer;
     background-color: khaki;
 }
+
 
 
 </style>

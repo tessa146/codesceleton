@@ -341,7 +341,7 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=f39d9938-4ed2-43b0-9c80-507764827e7f",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-kemiteknik",
-    "masters":["k_pharmaceut","k__material"]
+    "masters":["k_pharmaceut","k_material"]
   },
 
   "TES2Y": {
@@ -3718,7 +3718,7 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10072",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik",
-    "masters":["f_computation","f_electrification","f_sustainable","f_embeddedsystems","f_appliedphysics"]
+    "masters":["f_computational","f_electrification","f_sustainable","f_embeddedsystems","f_appliedphysics"]
   },
   
   "TMV2Y": {
@@ -5566,6 +5566,6 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=12fb1388-7c5c-4c8b-9b4f-ac17e43b31d6",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-matematik",
-    "masters":["tm_datanalysis","tm_modelling"]
+    "masters":["tm_dataanalysis","tm_modelling"]
   }
 }
