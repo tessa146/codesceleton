@@ -88,64 +88,76 @@
 }
 	],
 
-	"program_info": {
+	"program_nameinfo": {
     	"TKT2Y":{
-			"description": "The Master of Science in Engineering programme in Chemical Engineering at Uppsala University is designed for those with an interest in chemistry and technology. The programme offers two specialisations—pharmaceuticals and materials—opening doors to a career in the development and/or manufacturing of these products. Both fields are vital to human health, the environment, and the development of society.",
        		"name":  "Master's Programme in Chemical Engineering",
         	"shortName": "Chemical Engineering"
     	},
     	"TMB2Y":{
-			"description": "Do you want to develop groundbreaking technology that improves people's lives? The Master of Science in Engineering programme in Molecular Biotechnology provides you with the knowledge of how biological systems and the analysis of biological data can be used to create innovative solutions for the development of pharmaceuticals, food products, and fuels. This combination of engineering expertise and biology makes you highly sought after in the job market. As a biotechnology engineer, you will solve problems in areas such as the environment, health, and sustainable production.",
         	"name": "Master's Programme in Molecular Biotechnology Engineering",
         	"shortName":"Molecular Biotechnology Engineering"
     	},
     	"TTM2Y": {
-			"description": "Materials are needed everywhere and define the ultimate limits of all technology. Knowledge of materials is essential for developing everything from aircraft, medical implants, and microelectronics to entirely new materials required for the transition to a sustainable society. Since almost all technology companies need materials scientists, the job market for graduates is excellent.",
         	"name":"Master's Programme in Materials Engineering",
         	"shortName": "Materials Engineering"
     	},
     	"TMV2Y":{
-			"description": "Creating a sustainable society requires new knowledge, innovative technical solutions, and the efficient use of resources. The Master of Science in Engineering programme in Environmental and Water Engineering equips you with the knowledge and skills needed to address current and future challenges related to water and the environment. The programme is a collaboration between Uppsala University and SLU (the Swedish University of Agricultural Sciences).",
         	"name":"Master's Programme in Environmental and Water Engineering",
         	"shortName":"Environmental and Water Engineering"
     	},
     	"TST2Y": {
-			"description": "Do you want to help steer rapid technological change in a positive direction for society as a whole? Do you want to understand, explain, and leverage the interplay between technology and societal development—while considering the roles of humans and the environment—in a world that places entirely new demands on our future societal systems? Welcome to a unique, future-oriented Master of Science in Engineering programme that focuses on the big questions!",
         	"name":   "Master's Programme in Sociotechnical Systems Engineering",
         	"shortName": "Sociotechnical Systems Engineering"
     	}, 
     	"TTF2Y":{
-			"description": "If you desire great freedom in your future professional role, choose the Master's Programme in Engineering Physics! The programme provides both broad and in-depth knowledge in mathematics, physics, and technology, and is well-suited for those who enjoy the challenge of complex problems. The significant flexibility in course selection allows for specialisation, enabling you to tackle the technological and societal challenges of the future. As an engineering physicist, you have the opportunity to work across a wide range of industries and public authorities.",
         	"name": "Master's Programme in Engineering Physics",
         	"shortName": "Engineering Physics"
     	}, 
     	"TEL2Y":{
-			"description": "Do you want to design the technology of the future—from smart electric vehicles to new methods for generating renewable electricity? The Master of Science program in Electrical Engineering provides an education that opens doors to innovative, essential fields of technology. You will learn how power grids are modernized, how advanced electronics function, and how new technology can drive the transition toward sustainable electricity generation and energy-efficient systems. At the same time, it opens doors to an industry with a rapidly growing demand for engineers.",
         	"name":"Master's Programme in Electrical Engineering",
         	"shortName":"Electrical Engineering"
     	},
     	"TES2Y":{
-			"description": "Do you want to help develop the energy solutions of the future? The Master of Science in Engineering programme in Energy Systems provides you with a broad understanding of energy, climate, and environmental issues, as well as the skills to contribute to sustainable development within the energy sector. The significant and essential transformations required within energy systems make graduates highly sought after in the job market. The programme is a collaboration between Uppsala University and SLU (the Swedish University of Agricultural Sciences).",
         	"name":"Master's Programme in Energy Systems Engineering",
         	"shortName": "Energy Systems Engineering"
     	},
     	"TIE2Y":{
-			"description": "Do you want to help shape the industry of the future through smart technology, sustainable products and services, and efficient solutions? Do you wish to develop innovative new concepts, work on a global stage, and earn a future-proof professional degree? Take the first step toward a versatile and exciting career by enrolling in the Master of Science in Engineering programme in Industrial Engineering and Management.",
         	"name":  "Master's Programme in Industrial Engineering and Management",
         	"shortName":"Industrial Engineering and Management"
     	}, 
      	"TIT2Y":{
-			"description": "IT is present everywhere in society. As a Master of Science in Information Technology, you will learn to build the systems that shape the world around us. In a world where AI is becoming an increasingly powerful tool, there is a need for IT engineers who understand the technology—and how it can be used and designed in a responsible manner. This program opens doors to a job market with high demand and numerous opportunities to move in the direction of the future.",
        		"name":  "Master's Programme in Computer and Information Engineering",
         	"shortName": "Computer and Information Engineering"
     	},
     	"TMA2Y": {
-			"description": "Do you want to combine your interest in mathematics with technology to solve the challenges of the future? The Master's Programme in Engineering Mathematics at Uppsala provides you with deep mathematical knowledge and a broad technical foundation. Upon graduation, you will be prepared for high-level roles that focus on systems thinking and advanced mathematical problem-solving. Exciting career opportunities await you in fields ranging from AI and robotics to finance, life science, and sustainable urban planning.",
-    		"name": "Master's Programme in Engineering Mathematics",
-    		"shortName": "Engineering Mathematics"
+    	"name": "Master's Programme in Engineering Mathematics",
+    	"shortName": "Engineering Mathematics"
 		}
 	},
-
+	
+	"program_description": {
+		"TKT2Y": "The Master of Science in Engineering programme in Chemical Engineering at Uppsala University is designed for those with an interest in chemistry and technology. The programme offers two specialisations—pharmaceuticals and materials—opening doors to a career in the development and/or manufacturing of these products. Both fields are vital to human health, the environment, and the development of society.",
+  
+ 		"TES2Y": "Do you want to help develop the energy solutions of the future? The Master of Science in Engineering programme in Energy Systems provides you with a broad understanding of energy, climate, and environmental issues, as well as the skills to contribute to sustainable development within the energy sector. The significant and essential transformations required within energy systems make graduates highly sought after in the job market. The programme is a collaboration between Uppsala University and SLU (the Swedish University of Agricultural Sciences).",
+  		
+		"TIT2Y": "IT is present everywhere in society. As a Master of Science in Information Technology, you will learn to build the systems that shape the world around us. In a world where AI is becoming an increasingly powerful tool, there is a need for IT engineers who understand the technology—and how it can be used and designed in a responsible manner. This program opens doors to a job market with high demand and numerous opportunities to move in the direction of the future.",
+  
+  		"TEL2Y": "Do you want to design the technology of the future—from smart electric vehicles to new methods for generating renewable electricity? The Master of Science program in Electrical Engineering provides an education that opens doors to innovative, essential fields of technology. You will learn how power grids are modernized, how advanced electronics function, and how new technology can drive the transition toward sustainable electricity generation and energy-efficient systems. At the same time, it opens doors to an industry with a rapidly growing demand for engineers.",
+  
+		"TMB2Y": "Do you want to develop groundbreaking technology that improves people's lives? The Master of Science in Engineering programme in Molecular Biotechnology provides you with the knowledge of how biological systems and the analysis of biological data can be used to create innovative solutions for the development of pharmaceuticals, food products, and fuels. This combination of engineering expertise and biology makes you highly sought after in the job market. As a biotechnology engineer, you will solve problems in areas such as the environment, health, and sustainable production.",
+  
+  		"TST2Y": "Do you want to help steer rapid technological change in a positive direction for society as a whole? Do you want to understand, explain, and leverage the interplay between technology and societal development—while considering the roles of humans and the environment—in a world that places entirely new demands on our future societal systems? Welcome to a unique, future-oriented Master of Science in Engineering programme that focuses on the big questions!",
+  
+  		"TTF2Y": "If you desire great freedom in your future professional role, choose the Master of Science in Engineering programme in Engineering Physics! The programme provides both broad and in-depth knowledge in mathematics, physics, and technology, and is well-suited for those who enjoy the challenge of complex problems. The significant flexibility in course selection allows for specialisation, enabling you to tackle the technological and societal challenges of the future. As an engineering physicist, you have the opportunity to work across a wide range of industries and public authorities.",
+  
+  		"TMV2Y": "Creating a sustainable society requires new knowledge, innovative technical solutions, and the efficient use of resources. The Master of Science in Engineering programme in Environmental and Water Engineering equips you with the knowledge and skills needed to address current and future challenges related to water and the environment. The programme is a collaboration between Uppsala University and SLU (the Swedish University of Agricultural Sciences).",
+  
+  		"TIE2Y": "Do you want to help shape the industry of the future through smart technology, sustainable products and services, and efficient solutions? Do you wish to develop innovative new concepts, work on a global stage, and earn a future-proof professional degree? Take the first step toward a versatile and exciting career by enrolling in the Master of Science in Engineering programme in Industrial Engineering and Management.",
+  
+  		"TTM2Y": "Materials are needed everywhere and define the ultimate limits of all technology. Knowledge of materials is essential for developing everything from aircraft, medical implants, and microelectronics to entirely new materials required for the transition to a sustainable society. Since almost all technology companies need materials scientists, the job market for graduates is excellent.",
+  
+  		"TMA2Y": "Do you want to combine your interest in mathematics with technology to solve the challenges of the future? The Master of Science in Engineering programme in Engineering Mathematics at Uppsala provides you with deep mathematical knowledge and a broad technical foundation. Upon graduation, you will be prepared for high-level roles that focus on systems thinking and advanced mathematical problem-solving. Exciting career opportunities await you in fields ranging from AI and robotics to finance, life science, and sustainable urban planning."
+	},
 
 	"classification_labels": {
   		"Batteriteknik": "Battery Technology",
