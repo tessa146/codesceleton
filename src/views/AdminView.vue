@@ -35,6 +35,8 @@
                     v-bind:questionID="question.id"
                     v-bind:answerPlaceholder="uiLabels.answerPlaceholder"
                     v-bind:buttonText="getButtonText(question)"
+                    v-bind:consent="question.consent"
+                    v-bind:publishToAllText="uiLabels.publishToAll"
                     v-on:submitFaqAnswer="submitFaqAnswer" />
             </section>
             <section class="throwQuestionButton">

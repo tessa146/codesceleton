@@ -13,8 +13,9 @@
 	"publicationAccepted": "Samtycke givet till publicering på FAQ",
 	"publicationNotAccepted": "Inget samtycke givet till publicering på FAQ",
 	"answerPlaceholder": "Skriv ditt svar på frågan här",
-	"publishAndEmail": "Publicera och mejla svar",
+	"publishAndEmail": "Publicera på aktuellt program och mejla svar",
 	"onlyEmail": "Mejla svar",
+	"publishToAll": "Publicera på alla program och mejla",
 	"throwQuestionButtonText": "Släng fråga",
 
 	"emailSubject": "Svar på fråga om utbildningsprogram",

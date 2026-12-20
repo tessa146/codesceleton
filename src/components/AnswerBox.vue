@@ -5,21 +5,31 @@
             v-bind:placeholder="answerPlaceholder">  
         </textarea>
         <button v-on:click="submitFaqAnswer">{{ buttonText }}</button>
+        <button v-if="consent === false"
+            v-on:click="submitFaqAnswer('all')">{{ publishToAllText }}</button>
     </div>
 </template>
 
 
 <script>
 export default {
-    props: ['questionID', 'buttonText', 'answerPlaceholder'],
+    props: ['questionID',
+            'buttonText',
+            'answerPlaceholder',
+            'consent',
+            'publishToAllText'
+            ],
     data: function() {
         return {
             answer: ""
         }
     },
     methods: {
-        submitFaqAnswer() {
-            this.$emit('submitFaqAnswer', { questionID: this.questionID, answer: this.answer });
+        submitFaqAnswer(programID) {
+            this.$emit('submitFaqAnswer', {
+                questionID: this.questionID, 
+                answer: this.answer,
+                programID: programID });
             this.answer = ""; 
         }
     }
@@ -45,7 +55,7 @@ button {
     background-color: rgb(14, 109, 7);
     color: white;
     border: none;
-    margin: 0 0 0 auto;
+    margin: 0.7em 0 0.7em auto;
     padding: 0.5em;
     font-family: 'Times New Roman', serif;
     font-size: 1em;
