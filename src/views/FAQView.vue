@@ -81,7 +81,6 @@
         },
         methods: {
             submitQuestion: function (d) {
-                d.programID = this.$route.params.programid; //hämtar progrmid från webbadress för att kunna skcika till admin
             socket.emit("addFaqQuestion", d)
             },
             toggleWideScreen: function () {
