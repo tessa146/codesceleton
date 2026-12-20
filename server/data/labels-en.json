@@ -6,9 +6,11 @@
 	"chooseSelfButtonText": "Choose yourself",
 
 	"adminPageTitle": "Admin response page",
+	"filterProgram": "Filter by programme:",
+	"allPrograms": "All programs",
 	"name":"Name",
 	"emailAddress": "Email Address",
-	"publicationAccepeted": "Consent given to publication on FAQ",
+	"publicationAccepted": "Consent given to publication on FAQ",
 	"publicationNotAccepted": "No consent given to publication on FAQ",
 	"answerPlaceholder": "Write your answer here",
 	"publishAndEmail": "Publish and email answer",
