@@ -53,7 +53,7 @@
 </script>
 
 
-<style>
+<style scoped>
 .tableHead {
   display: grid;
   grid-template-columns: 20% 55% 25%;

@@ -47,12 +47,34 @@
 
 <style scoped>
     .box{
-        border: 3px ;
+        border: 3px solid black;
         padding: 20px;
     }
 
     .alternatives{
         text-align: left;
     }
+    /*Behövde lägga till så att den ritar upp egna checkboxar istället för att*/
+    /*bara använda inbyggda checkboxfunktionen, för att kunna lägga till en ram runt boxarna*/
+    .alternatives input[type="checkbox"]{
+    appearance:none;
+    -webkit-appearance: none;
+    width: 1.1rem;
+    height: 1.1rem;
+    border: 2px solid black;
+    border-radius: 4px;
+    cursor: pointer;
+    vertical-align: middle;
+    margin-right: 0.4rem;
+    display: inline-grid;
+    place-content: center;
+  
+    }
+.alternatives input[type=checkbox]:checked::after {
+    content: "✓";
+    color: black;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
     
 </style>

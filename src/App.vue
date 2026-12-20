@@ -76,9 +76,9 @@ header h1 {
   position: absolute;
   top: 1em;
   right: 1em;
-  background-color: rgb(182, 241, 241);
+  background-color:ivory;
   color: black;
-  border: none;
+  border: 1px solid black;
   padding: 0.3em 0.3em;
   cursor: pointer;
   font-size: 1em;
@@ -86,7 +86,7 @@ header h1 {
 }
 .langButton:hover {
   cursor: pointer;
-  background-color: lightpink;
+  background-color: hotpink;
 }
 .breadcrumbs {
   text-align: left;
@@ -112,11 +112,13 @@ header h1 {
   display: inline-block;
   Background-color: ivory;
   border-radius:9999px;
+  border:none;
   font-size: 1.5em;
-  padding:1em 2em;
+  padding:0.8em 1.5em;
   margin:1em;
   color: black;
   cursor:pointer;
+  font-weight: bold;
   }
   .primaryButton:hover{
     background-color: hotpink;

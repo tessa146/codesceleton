@@ -3,7 +3,7 @@
 <div v-if="programData" class="programColumn"> 
     <div class="headerBox">
         <h2> {{programData.nameinfo.name }} </h2>  
-        <button id="changeProgramButton" @click="$emit('change-program')">
+        <button id="changeProgramButton" class="primaryButton"    @click="$emit('change-program')">
             {{uiLabels.compareViewButton}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
 
@@ -87,7 +87,7 @@ export default{
 
 </script>
 
-<style>
+<style scoped>
 
 /* Tillfällig styling */
 
@@ -182,12 +182,11 @@ h3{
 #changeProgramButton{
     padding:0.5rem;
     font-size:1rem;
-    vertical-align: middle;
+    align-self: center;
     margin-top: 0.5rem;
     border-radius:9999px;
-    border:2px solid black;
-    color:black;
-    background-color: palevioletred;
+    border:2px solid black; 
+    box-shadow: 3px 3px 0px black;
 }
 
 #description{

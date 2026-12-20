@@ -133,7 +133,7 @@
 
 </script>
 
-<style>
+<style scoped>
 
 header, nav, footer{
      background-color: darksalmon;

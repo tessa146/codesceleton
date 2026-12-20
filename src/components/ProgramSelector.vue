@@ -2,7 +2,7 @@
     <!--När man klcikar på att välja ett annat program så dyker rutan upp och bakgrunden blir lite blurrig-->
     <!--cliuck.self=$emit('close') gör att klickar man på bakgrunden så stängs rutan ned-->
     <div class="modalOverlay" @click.self="$emit('close')">
-        <div class=selectBox>
+        <div class="selectBox roundedBox">
             <div class="selectBoxHeader">
                 <h3>{{uiLabels.selectorHeader}}</h3>
                 <button class="closeButton" @click="$emit('close')">X</button>
@@ -48,7 +48,7 @@
 
     </script>
 
-    <style>
+    <style scoped>
 
         .modalOverlay{
             position: fixed;
@@ -64,7 +64,6 @@
         }
         .selectBox{
             position:relative;
-            background-color:linen ;
             padding: 1rem;
             border-radius: 10px;
             width:90%;
@@ -82,7 +81,7 @@
         .programBox{
             color:black;
             border:2px;
-            background-color: indianred;
+            background-color: hotpink;
             border-radius: 7px;
             cursor:pointer;
             margin:1rem; 
@@ -98,7 +97,7 @@
         }
         .closeButton:hover{
             cursor:pointer;
-            background-color:indianred
+            background-color:hotpink;
         }
         .selectedBox{
             border:3px solid black;
