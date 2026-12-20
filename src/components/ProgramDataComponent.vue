@@ -1,43 +1,68 @@
 <template>
 
-<div v-if="programData"> 
+<div v-if="programData" class="programColumn"> 
     <div class="headerBox">
-        <h2> {{programData.name }} </h2>  
+        <h2> {{programData.nameinfo.name }} </h2>  
         <button id="changeProgramButton" @click="$emit('change-program')">
-            Compare with another program</button> <!-- Fin knapp? se KTH:s hemsida -->
+            {{uiLabels.compareViewButton}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
-    
 
-
-    <div class="description"> <!-- beskrivning av programmet -->
+    <div class="contained" id="description"> <!-- beskrivning av programmet -->
        {{ programData.description }}
     </div>
      
-    <router-link :to="'/faq/'+programData.code" id="FAQbutton"> Ask about the program! </router-link>
+    <router-link :to="'/faq/'+programData.code" id="FAQbutton"> {{uiLabels.faqLink}}</router-link>
 
-    <div class="contained">
+    
+    <div class="contained" id="subjectContainer">
 
-        <h3> Ämnesfördelning </h3>
+        <h3> {{uiLabels.subjectOverviewHeader}} </h3>
 
-        bla <br> bla <br> bla 
+        <div class="oneSubject"
+         v-for="[subject, amount] of Object.entries(programData.data.classifications)">
+                
+            <div v-if="amount*100 > 4" class="coloredBox" :style="{height: amount*this.subjectBoxSize + 'px', margin: 5 + 'pt'}"></div>
+
+            <div v-else class="coloredBox" :style="{height: 0.04*subjectBoxSize + 'px', margin: 5 + 'pt'}"></div>
+
+            <div class="subjectText">
+                {{ uiLabels.classification_labels[subject] }} {{ Math.round(amount*100) }}%
+            </div>
+        </div> 
+
+        <br>
+
     </div>
 
-    <a :href="programData.studyPlanLink" target="_blank"> Se studieplan för programmet </a>
+    <a :href="programData.data.study_plan" target="_blank"> 
+        {{uiLabels.studyplanLink}} </a>
 
-    <div class="contained">
+    <div class="contained" id="masters">
 
-        bla <br> bla <br> bla 
+        <h3>{{uiLabels.masterHeader}}</h3>
+
+        <ul>
+            <li v-for="master of programData.data.masters">
+                {{ uiLabels.masterLabels[master] }}
+            </li>
+
+        </ul>
+        
 
     </div>
+
 <!--"_blank" gör att länken öppnas i en ny flik-->
-    <a :href="programData.programLink" target="_blank"> 
-        Läs mer på programhemsidan!</a>
+    <a :href="programData.data.course_website" target="_blank"> 
+       {{uiLabels.programLink}}</a>
 
 </div>
 
 <div v-else>
-    <p>Choose a program</p>
-    <button @click="$emit('change-program')">Choose program </button>
+    <div class="headerBox">
+        <h2> {{uiLabels.noProgramHeader}} </h2>  
+        <button id="changeProgramButton" @click="$emit('change-program')">
+            {{uiLabels.noProgramButtonText}}</button> <!-- Fin knapp? se KTH:s hemsida -->
+    </div>
 </div>
     
 </template>
@@ -48,11 +73,14 @@ export default{
     name: 'ProgramData',
     props: {
         programData: Object,
-        wideScreen: Boolean
+        wideScreen: Boolean, 
+        uiLabels:Object
     },
 
     data: function () {
-        return {}
+        return {
+            subjectBoxSize: 500
+        }
     }
 }
 
@@ -90,8 +118,6 @@ export default{
 div{
     text-align: center;
 }
-
-
  
 /* Stil på klasser */
 
@@ -107,40 +133,68 @@ div{
     flex: 0 0 80%;
     scroll-snap-align: center;
 }
-.description{
-    padding: 0.75em;
-    min-height: 220px;
-}
 
-/* har FlexBox för att kunna justera vart rubirk och knapp ska vara i förhållande till varandra och så att de får samma höjd*/
+
+/* har FlexBox för att kunna justera så att rubriker, beskrivningar tar upp lika mycket plats*/
+.programColumn{
+    display: flex;
+    flex-direction: column;
+
+}
 .headerBox{
     display:flex;
     flex-direction:column;
     justify-content: space-between;
     align-items: center;
-    min-height: 170px;
+    min-height: 200px;
 }
 .headerBox h2{
    margin:2;
 }
-#changeProgramButton{
-    color:black;
-    background-color: palevioletred;
+
+
+.oneSubject{
+    display: grid;
+    grid-auto-columns: 1fr 1fr;
 }
 
+.coloredBox{
+    grid-column: 1/span 1;
+    background-color: hotpink;
+}
+
+.subjectText{
+    font-size: 0.8em;
+    grid-column: 2/span 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
 /* Stil på ID */
+
 #changeProgramButton{
     padding:0.5rem;
     font-size:1rem;
     vertical-align: middle;
-    margin: 0 0 0 3%;
+    margin-top: auto;
     border-radius:9999px;
-      border:2px solid black;
+    border:2px solid black;
+    color:black;
+    background-color: palevioletred;
 }
+
+#description{
+    padding: 0.75em;
+    flex-grow:1; /* fyller ut tomrum hos de kortaste beskrivningstexterna*/
+}
+
 #changeProgramButton:hover{
     cursor: pointer;
     background-color: khaki;
 }
+
 
 
 </style>

@@ -22,11 +22,13 @@
 
     </div>
 
-    <p> {{  }}</p>
+   
 </template>
 
 <script>
     import BoxQuestions from "../components/BoxQuestions.vue"
+    import io from 'socket.io-client';
+    const socket = io("localhost:3000");
 
     export default {
         name: "Questions",
@@ -52,9 +54,13 @@
             },
             
             sendAnswers: function(){
-                console.log(this.likedSubjects)
-                console.log(this.dislikedSubjects)
-                this.$router.push("/ranking")
+                //vet inte om man bara kan skicka med this.data, detta är exakt samma
+                socket.emit("quizAnswered", {
+                    likedSubjects: this.likedSubjects, 
+                    dislikedSubjects: this.dislikedSubjects
+                }, () => {
+                        this.$router.push("/ranking");
+                    });
 
             }
         }

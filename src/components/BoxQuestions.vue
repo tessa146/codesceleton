@@ -5,12 +5,19 @@
 
         <p>{{maxChoices}} {{question.max}}</p>
 
-        <div class="alternatives" v-for="alternative in question.alternatives" v-bind:key="alternative">
+        <div class="alternatives" v-for="[value, alternative] of Object.entries(question.alternatives)" v-bind:key="alternative">
             <label> <!--Så man kan klicka på namnet och inte bara i boxen-->
-                <input type="checkbox" v-bind:value="alternative" 
-                v-model="selectedAlternatives" v-on:change="quizAnswers" v-bind:disabled="selectedAlternatives.length >= question.max 
-                && !selectedAlternatives.includes(alternative)">
+
+                <input 
+                type="checkbox" 
+                v-bind:value="value" 
+                v-model="selectedAlternatives" 
+                v-on:change="quizAnswers" 
+                v-bind:disabled="selectedAlternatives.length >= question.max 
+                && !selectedAlternatives.includes(value)">
+                
                 {{alternative}}
+
             </label>
         </div>
     </div>
