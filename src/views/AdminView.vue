@@ -4,8 +4,13 @@
         <h1>{{uiLabels.adminPageTitle}}</h1>
     </header>
     <main>
+        <AdminFilter
+            v-bind:programs="programs"
+            v-bind:filterText="uiLabels.filterProgram"
+            v-bind:allProgramsText="uiLabels.allPrograms"
+            v-on:selectProgram="selectProgram" />
         <section class="box"
-            v-for="question in questions"
+            v-for="question in filtering()"
             v-bind:key="question.id">
             <section class="questionFromFAQ">
                 <p>{{ question.text}}</p>
@@ -46,6 +51,7 @@
 <script>
 import io from 'socket.io-client';
 const socket = io("localhost:3000");
+import AdminFilter from '../components/AdminFilter.vue';
 import AnswerBox from '@/components/AnswerBox.vue';
 import ThrowQuestionButton from '@/components/ThrowQuestionButton.vue';
 
@@ -54,13 +60,16 @@ export default {
     name: 'AdminView',
     props: ['uiLabels'],
     components: {
+        AdminFilter,
         AnswerBox,
         ThrowQuestionButton,
     
     },
     data: function () {
         return {
-            questions: []
+            questions: [],
+            programs: {},
+            selectedProgram: "all"
         }
     },
     created: function () {
@@ -69,6 +78,20 @@ export default {
     socket.emit("getFaqQuestions");
   },
     methods: {
+        selectProgram(programID) {
+            this.selectedProgram = programID;
+        },
+
+        filtering() {
+            if (this.selectedProgram === "all") {
+                return this.questions;
+            }
+            else {
+                return this.questions.filter(
+                    question => question.programID === this.selectedProgram);
+            }
+        },
+
         getButtonText(question) {
             if (question.consent === false) {
                 return this.uiLabels.publishAndEmail;
@@ -149,7 +172,7 @@ export default {
 
     .accepted {
         font-size: 1em;
-        color:rgb(33, 233, 33)
+        color:rgb(2, 92, 2)
     }
 
     .unAccepted {

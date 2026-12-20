@@ -6,6 +6,8 @@
 	"chooseSelfButtonText": "Välj själv",
 
 	"adminPageTitle": "Admin svarssida",
+	"filterProgram": "Filtrera efter program:",
+	"allPrograms": "Alla program",
 	"name": "Namn",
 	"emailAddress": "E-postadress",
 	"publicationAccepted": "Samtycke givet till publicering på FAQ",
@@ -33,7 +35,7 @@
 
 	"answersOnQuestions": "Få svar på dina frågor från studenter på programmet!",
 	"othersQuestions": "Se svaren på frågor som andra har ställt",
-	"concentText": "Jag vill inte att ni anonymt visar min fråga på denna sida",
+	"consentText": "Jag vill inte att ni anonymt visar min fråga på denna sida",
 	"questionText": "Skriv din fråga här",
 	"nameInput":"Namn",
 	"emailInput":"E-postadress",

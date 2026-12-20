@@ -1,5 +1,6 @@
 <script>
 import { RouterView } from 'vue-router'
+import Logo from './components/Logo.vue'
 import Breadcrumbs from './components/Breadcrumbs.vue'
 import io from 'socket.io-client';
 const socket = io("localhost:3000");
@@ -8,7 +9,8 @@ export default {
     name: 'App',
     components: {
         RouterView,
-        Breadcrumbs
+        Breadcrumbs,
+        Logo
     },
 
     data: function () {
@@ -18,8 +20,8 @@ export default {
         }
     },
     created: function () {
-    socket.on( "uiLabels", labels => this.uiLabels = labels );
-    socket.emit( "getUILabels", this.lang );
+      socket.on( "uiLabels", labels => this.uiLabels = labels );
+      socket.emit( "getUILabels", this.lang );
     },
 
     methods: {
@@ -39,7 +41,7 @@ export default {
 
 <template>
   <header>
-    <!--logga-->
+    <Logo class="logoPosition"/>
     <h1>CivilKompassen</h1>
     <button class="langButton" v-on:click="switchLanguage">
       {{ uiLabels.changeLanguage }}
@@ -61,6 +63,13 @@ header {
   margin: 0.2em 0;
   padding: 0.5em 0;
 }
+
+.logoPosition {
+  position: absolute;
+  top: 25%;
+  left: 0.5em;
+}
+
 header h1 {
   font-size: 3em;
   color: black;
