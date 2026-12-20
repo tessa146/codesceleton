@@ -27,30 +27,19 @@
               />
         </div>
     </section>
-        <form>
-            <div class="chatbox">
-                <div class="chat">
-                    <div v-if="nq.trim().length>0" class="contactdetails">
-                        <input type="text" id="name" v-model="n" required="required" :placeholder="uiLabels.nameInput">
-                        <input type="email" id="e-mail" v-model="em" required="required" :placeholder="uiLabels.emailInput">
-                    </div>
-                    <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
-                </div>
-                <button type="submit" id="sendquestion" v-on:click.prevent="submitQuestion">
-                ↑
-                </button>
-            </div>
-            <div class="consent">
-              <input type="checkbox" id="showquestion" v-model="qc">
-              <label for="showquestion">{{uiLabels.concentText}}</label>
-            </div>
-        </form>
+    <section class="chat">
+    <Chat 
+        v-bind:uiLabels="uiLabels"
+        v-on:submitQuestion="submitQuestion"
+        />
+    </section>
     </div>
 </div>
 </template>
 
 <script>
     import FAQ from '../components/OneFAQ.vue'
+    import Chat from '../components/ChatComponent.vue'
     import faqData from '../../server/data/faq_questions_and_answers.json'
     import programs from '../../server/data/program_names_sv.json'
     import io from 'socket.io-client';
@@ -60,16 +49,13 @@
         name: 'FAQView',
         props: ['uiLabels'],
         components: {
-        FAQ
+        FAQ,
+        Chat
         },
 
         data: function () {
         return {
             questions:faqData,
-            nq: '',
-            n:'',
-            em:'',
-            qc: false,
             wideScreen: true,
             
             }
@@ -94,10 +80,8 @@
             socket.emit("getAnsweredFaqQuestions")
         },
         methods: {
-            submitQuestion: function () {
-            socket.emit("addFaqQuestion", { question: this.nq, name: this.n, email: this.em, consent: this.qc})
-            this.nq = '';
-            this.qc = false;
+            submitQuestion: function (d) {
+            socket.emit("addFaqQuestion", d)
             },
             toggleWideScreen: function () {
                 this.wideScreen = !this.wideScreen;
@@ -125,58 +109,11 @@
         grid-template-columns: repeat(3, minmax(0, 1fr));
             }
 
-    form { /* chattruta + knapp + concent*/
-        display: flex;
-        justify-content: center;
-        align-items: center;
+    .chat{ /* chattruta + knapp + concent*/
+        
         position: fixed;
-        padding: 1em 2em;
         bottom:0;
         left: 0;
         right: 0;
-        background-color: beige;
-        gap: 1em;
             }
-    .chatbox { /* chattruta + knapp*/
-        display: flex;
-        flex:1;
-        align-items: center;
-        max-width: 48em;
-        border: 0.1em solid;
-        }
-    .chat {
-        display: flex;
-        flex:1;
-        flex-direction: column;
-        }
-
-    input[type="text"], input[type="email"]{
-        box-sizing: border-box;
-        width:100%;
-        padding: 1em;
-        font-size: 1em;
-        border: none;
-        outline: none;
-        }
-    .contactdetails {
-        display: flex;
-        flex-direction: column;
-        width:100%;
-        }
-    
-    .consent {
-        width: 10em;
-        font-size: 0.8em;
-        }
-
-    #sendquestion {
-        align-items: center;
-        justify-content: center;
-        width: 2.4em;
-        height: 2.4em;
-        border-radius: 50%;
-        border: none;
-        margin-left: 0.5em;
-        margin-right: 0.5em;
-    }
 </style>

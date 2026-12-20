@@ -33,7 +33,7 @@
 
 	"answersOnQuestions": "Have your questions answered by current students in the program!",
 	"othersQuestions": "See answers on others questions below",
-	"concentText": "Please, do not anonymously show my question for others",
+	"consentText": "Please, do not anonymously show my question for others",
 	"questionText": "Write your questions here",
 	"nameInput":"Name",
 	"emailInput":"E-mail",

@@ -1,0 +1,99 @@
+<template>
+        <form>
+            <div class="chatbox">
+                <div class="chat">
+                    <div v-if="nq.trim().length>0" class="contactdetails">
+                        <input type="text" id="name" v-model="n" required="required" :placeholder="uiLabels.nameInput">
+                        <input type="email" id="e-mail" v-model="em" required="required" :placeholder="uiLabels.emailInput">
+                    </div>
+                    <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
+                </div>
+                <button type="submit" id="sendquestion" v-on:click.prevent="sendQuestion">
+                ↑
+                </button>
+            </div>
+            <div class="consent">
+              <input type="checkbox" id="showquestion" v-model="qc">
+              <label for="showquestion">{{uiLabels.consentText}}</label>
+            </div>
+        </form>
+</template>
+<script>
+    export default {
+        name:'Chat',
+        props: ['uiLabels'],
+    
+    data () {
+        return{
+            nq: '',
+            n:'',
+            em:'',
+            qc: false
+        }
+    },
+    methods: {
+        sendQuestion: function() {
+            this.$emit('submitQuestion', {
+                question: this.nq,
+                name: this.n,
+                email: this.em,
+                consent: this.qc
+                });
+            this.nq = '';
+            this.qc = false;
+        }
+    }
+}
+</script>
+<style scoped>
+    form { /* chattruta + knapp + concent*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: beige;
+        padding: 1em 2em;
+        gap: 1em;
+            }
+    .chatbox { /* chattruta + knapp*/
+        display: flex;
+        flex:1;
+        align-items: center;
+        max-width: 48em;
+        border: 0.1em solid;
+        }
+    .chat {
+        display: flex;
+        flex:1;
+        flex-direction: column;
+        }
+
+    input[type="text"], input[type="email"]{
+        box-sizing: border-box;
+        width:100%;
+        padding: 1em;
+        font-size: 1em;
+        border: none;
+        outline: none;
+        }
+    .contactdetails {
+        display: flex;
+        flex-direction: column;
+        width:100%;
+        }
+    
+    .consent {
+        width: 10em;
+        font-size: 0.8em;
+        }
+
+    #sendquestion {
+        align-items: center;
+        justify-content: center;
+        width: 2.4em;
+        height: 2.4em;
+        border-radius: 50%;
+        border: none;
+        margin-left: 0.5em;
+        margin-right: 0.5em;
+    }
+</style>
