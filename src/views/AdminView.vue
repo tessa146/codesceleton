@@ -5,7 +5,7 @@
     </header>
     <main>
         <AdminFilter
-            v-bind:programs="programs"
+            v-bind:programs="uiLabels.program_nameinfo"
             v-bind:filterText="uiLabels.filterProgram"
             v-bind:allProgramsText="uiLabels.allPrograms"
             v-on:selectProgram="selectProgram" />
@@ -68,7 +68,6 @@ export default {
     data: function () {
         return {
             questions: [],
-            programs: {},
             selectedProgram: "all"
         }
     },

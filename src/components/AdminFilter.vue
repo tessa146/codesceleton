@@ -9,7 +9,7 @@
             v-for="(program, programID) in programs"
             v-bind:key="programID"
             v-bind:value="programID">
-            {{ program.shortName }}
+            {{ program.name}}
             </option>
         </select>
     </section>

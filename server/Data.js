@@ -156,7 +156,8 @@ Data.prototype.addFaqQuestion = function(d) {
     text: d.question ?? "",
     name: d. name ?? "",
     email: d.email ?? "",
-    consent: d.consent ?? ""
+    consent: d.consent ?? "",
+    programID: d.programID ?? ""
   }
   this.faqQuestions.push(faqItem);
   console.log(faqItem);
