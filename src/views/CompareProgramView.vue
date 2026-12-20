@@ -1,4 +1,5 @@
 <template>
+    
 
 <h1> {{uiLabels.compareViewHeader}} </h1>
 
@@ -149,6 +150,7 @@ header, nav, footer{
 .wideView{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+
 
 }
 

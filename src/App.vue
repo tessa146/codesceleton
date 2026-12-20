@@ -55,7 +55,7 @@ export default {
 
 header {
   position: relative;
-  background-color: rgb(40, 207, 230);
+  background-color: ivory;
   width: 100%;
   text-align: center;
   margin: 0.2em 0;
@@ -64,8 +64,6 @@ header {
 header h1 {
   font-size: 3em;
   color: black;
-  font-family: 'Times New Roman', serif;
-
 }
 @media screen and (max-width: 50em) {
   header h1 {
@@ -95,5 +93,33 @@ header h1 {
   padding: 0.2em 0.7em;
 }
 
+
+</style>
+
+<style> 
+ @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+   /**/
+  body{
+        background: linear-gradient(90deg, #B3E5F5, #97E6B3, #F0EEC2);
+        font-family: "Work Sans", sans-serif;
+    }
+  .roundedBox{
+    border-radius: 17px;
+    background-color: ivory;
+  }
+  .primaryButton{
+  text-decoration: none; /*tar bort understrykning*/
+  display: inline-block;
+  Background-color: ivory;
+  border-radius:9999px;
+  font-size: 1.5em;
+  padding:1em 2em;
+  margin:1em;
+  color: black;
+  cursor:pointer;
+  }
+  .primaryButton:hover{
+    background-color: hotpink;
+  }
 
 </style>

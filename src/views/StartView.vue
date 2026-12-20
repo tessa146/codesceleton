@@ -4,13 +4,13 @@
     <h1>{{ uiLabels.startPageTitle }}</h1>
     </header>
     <main>
-      <section class="box">
+      <section class="box roundedBox">
         <StartQuizButton
           v-bind:description="uiLabels.startQuizDescription"
           v-bind:buttonText="uiLabels.startQuizButtonText"
           v-bind:link="'/questions/'"/> 
       </section>
-      <section class="box">
+      <section class="box roundedBox" >
         <ChooseSelfButton
           v-bind:description="uiLabels.chooseSelfDescription"
           v-bind:buttonText="uiLabels.chooseSelfButtonText"
@@ -66,8 +66,6 @@ export default {
     text-align: center;
     padding: 2em;
     margin: 2em;
-    background-color: rgb(85, 223, 221);
-    border-radius: 1em;
     box-shadow: 0.5em 0.5em 1em #000000;
   }
   

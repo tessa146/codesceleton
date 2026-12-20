@@ -1,6 +1,6 @@
 
 <template>
-    <div class="box">
+    <div class="box roundedBox">
         <h3>{{question.question}}</h3>
 
         <p>{{maxChoices}} {{question.max}}</p>
@@ -47,10 +47,8 @@
 
 <style scoped>
     .box{
-        border: 3px solid #B3E5F5;
+        border: 3px ;
         padding: 20px;
-        border-radius: 20px;
-        background: linear-gradient(135deg, #20B2AA, #FFFACD); 
     }
 
     .alternatives{

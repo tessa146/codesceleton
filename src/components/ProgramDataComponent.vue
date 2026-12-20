@@ -92,16 +92,14 @@ export default{
 /* Tillfällig styling */
 
 #FAQbutton{
-    font-size: 0.9em;
+    font-size: 1.1rem;
     padding: 2%;
     margin: 5%;
-
-    background-color: #a7b1f7;
     text-decoration: underline;
 }
 
 .aClass{
-    background-color: #a7b1f7;
+    background-color: ivory;
      color: #000000;
      border-radius: 5px;
      padding: 5%;
@@ -118,6 +116,11 @@ export default{
 div{
     text-align: center;
 }
+
+h3{
+    text-align: center;
+}
+
  
 /* Stil på klasser */
 
@@ -133,25 +136,27 @@ div{
     flex: 0 0 80%;
     scroll-snap-align: center;
 }
-
-
+/*Gör så att den längsta beskrivningen, stapeldiagrammet bestämmer höjden på alla saktioner*/
+.wideComponent.programColumn{
+    display:grid;
+    grid-row:span 7;/*7 är antalet barn i komponenten dvs antal rader*/
+    grid-template-rows: subgrid;
+}
 /* har FlexBox för att kunna justera så att rubriker, beskrivningar tar upp lika mycket plats*/
 .programColumn{
     display: flex;
     flex-direction: column;
-
+    height:100%
 }
 .headerBox{
     display:flex;
     flex-direction:column;
     justify-content: space-between;
     align-items: center;
-    min-height: 200px;
 }
 .headerBox h2{
-   margin:2;
+   margin:7px;
 }
-
 
 .oneSubject{
     display: grid;
@@ -178,7 +183,7 @@ div{
     padding:0.5rem;
     font-size:1rem;
     vertical-align: middle;
-    margin-top: auto;
+    margin-top: 0.5rem;
     border-radius:9999px;
     border:2px solid black;
     color:black;
@@ -187,14 +192,14 @@ div{
 
 #description{
     padding: 0.75em;
-    flex-grow:1; /* fyller ut tomrum hos de kortaste beskrivningstexterna*/
 }
-
 #changeProgramButton:hover{
     cursor: pointer;
-    background-color: khaki;
+    background-color: hotpink;
 }
-
+#masters{
+    flex-grow:1;
+}
 
 
 </style>

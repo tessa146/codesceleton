@@ -11,7 +11,7 @@
         </div>
 
 
-        <button class="compareButton" v-on:click="sendAnswers"
+        <button class="primaryButton" v-on:click="sendAnswers"
             v-bind:disabled="likedSubjects.length + dislikedSubjects.length === 0">
             {{uiLabels.nextButton}}
         </button>
@@ -88,22 +88,7 @@
     }
     }
 
-
-.compareButton {
-  text-decoration: none; /*tar bort understrykning*/
-  display: inline-block;
-  Background-color: lightblue;
-  border-radius:9999px;
-  font-size: 1.5em;
-  padding:1em 1em;
-  color: black;
-  }
-.compareButton:hover {
-  cursor: pointer;
-  background-color: lightpink;
-}
-
-.compareButton:disabled{
+.primaryButton:disabled{
     background-color: lightgray;
     cursor: not-allowed;
     opacity: 0.5;
