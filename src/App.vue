@@ -66,8 +66,9 @@ header {
 
 .logoPosition {
   position: absolute;
-  top: 25%;
+  top: 50%;
   left: 0.5em;
+  transform: translateY(-50%);
 }
 
 header h1 {
@@ -92,6 +93,13 @@ header h1 {
   cursor: pointer;
   font-size: 1em;
   border-radius: 0.5em;
+}
+
+@media screen and (max-width: 50em) {
+  .langButton {
+    font-size: 0.7em;
+    padding: 0.2em 0.3em;
+  }
 }
 .langButton:hover {
   cursor: pointer;

@@ -13,14 +13,14 @@ export default {
 <style scoped>
 
 .logo {
-    width: 8em;
+    width: 10em;
     height: auto;
 
 }
 
 @media screen and (max-width: 50em)  {
     .logo {
-        width: 5em;
+        width: 8em;
     }
 }
 </style>
