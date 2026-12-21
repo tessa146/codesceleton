@@ -119,7 +119,7 @@ header h1 {
   .primaryButton{
   text-decoration: none; /*tar bort understrykning*/
   display: inline-block;
-  Background-color: ivory;
+  background-color: ivory;
   border-radius:9999px;
   border:none;
   font-size: 1.5em;
@@ -131,6 +131,28 @@ header h1 {
   }
   .primaryButton:hover{
     background-color: hotpink;
+  }
+  .linksButtons{
+    text-decoration: none;
+    display: inline-block;
+    background-color: ivory;
+    color: black;
+    border-radius:9999px;
+    padding: 0.6em 1.5em;;
+    margin:1em auto;
+    font-weight: bold;
+    width: fit-content;
+    align-self: center;
+    justify-self: center;
+  }
+
+  .linksButtons:hover{
+    background-color: hotpink;
+  }
+
+  .linksButtons::after{
+    content: "→";
+    padding-left: 0.5em;
   }
 
 </style>

@@ -7,14 +7,14 @@
             {{uiLabels.compareViewButton}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
 
-    <div class="contained" id="description"> <!-- beskrivning av programmet -->
+    <div class="contained roundedBox" id="description"> <!-- beskrivning av programmet -->
        {{ programData.description }}
     </div>
      
-    <router-link :to="'/faq/'+programData.code" id="FAQbutton"> {{uiLabels.faqLink}}</router-link>
+    <router-link :to="'/faq/'+programData.code" id="FAQbutton" class="linksButtons"> {{uiLabels.faqLink}}</router-link>
 
     
-    <div class="contained" id="subjectContainer">
+    <div class="contained roundedBox" id="subjectContainer">
 
         <h3> {{uiLabels.subjectOverviewHeader}} </h3>
 
@@ -34,10 +34,10 @@
 
     </div>
 
-    <a :href="programData.data.study_plan" target="_blank"> 
+    <a :href="programData.data.study_plan" target="_blank" class="linksButtons"> 
         {{uiLabels.studyplanLink}} </a>
 
-    <div class="contained" id="masters">
+    <div class="contained roundedBox" id="masters">
 
         <h3>{{uiLabels.masterHeader}}</h3>
 
@@ -52,7 +52,7 @@
     </div>
 
 <!--"_blank" gör att länken öppnas i en ny flik-->
-    <a :href="programData.data.course_website" target="_blank"> 
+    <a :href="programData.data.course_website" target="_blank" class="linksButtons"> 
        {{uiLabels.programLink}}</a>
 
 </div>
@@ -91,22 +91,6 @@ export default{
 
 /* Tillfällig styling */
 
-#FAQbutton{
-    font-size: 1.1rem;
-    padding: 2%;
-    margin: 5%;
-    text-decoration: underline;
-}
-
-.aClass{
-    background-color: ivory;
-     color: #000000;
-     border-radius: 5px;
-     padding: 5%;
-     margin: 5%;
-     font-size: 110%;
-     border: 3pt, dotted, yellowgreen;
-}
 
 
 /* semi-permanent styling */
@@ -130,6 +114,7 @@ h3{
     Anledning är att jag inte lyckades ta bort formateringen 
     för titel och FAQ-knapp */
     text-align: start;
+    margin: 1em;
 }
 
 .skinnyComponent{
