@@ -91,18 +91,19 @@
         },
       
         created(){
+            if (this.$route.query.chooseYourself !== "true"){
             //tar emot array och sparar om den är inte är tom
-            socket.on('rankedPrograms', d => {
-                if (d.length > 0){
-                    for (let i = 0; i < 3; i++){
-                        this.selectedProgramcode[i] = d[i].id;
+                socket.on('rankedPrograms', d => {
+                    if (d.length > 0){
+                        for (let i = 0; i < 3; i++){
+                            this.selectedProgramcode[i] = d[i].id;
+                        }
                     }
-                }
-            });
+                });
 
             //berättar att ngn vill ha rankningsinfo
             socket.emit('rankingViewOpened');
-
+            }
             console.log(this.rankedPrograms);
         },
     

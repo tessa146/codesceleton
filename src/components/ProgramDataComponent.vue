@@ -61,6 +61,7 @@
     <div class="headerBox">
         <h2> {{uiLabels.noProgramHeader}} </h2>  
         <button id="changeProgramButton" @click="$emit('change-program')">
+            <span class="pinkPlus">+</span>
             {{uiLabels.noProgramButtonText}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
 </div>
@@ -184,6 +185,14 @@ h3{
 #masters{
     flex-grow:1;
 }
-
+.pinkPlus{
+    color: hotpink;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-right: 0.3em;
+}
+#changeProgramButton:hover .pinkPlus{
+    color: ivory;
+}
 
 </style>
