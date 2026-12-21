@@ -3,8 +3,8 @@
         <p> wideScreen: {{ this.wideScreen }} </p>
     <header>
         <h1>FAQ</h1>
-        <!-- <h2> programName </h2> -->
-        <h2> {{uiLabels.answersOnQuestions}} </h2>
+        <h2> {{ uiLabels.program_nameinfo?.[currentProgramId]?.name }} </h2>
+        <h3> {{uiLabels.answersOnQuestions}} </h3>
     </header>
         <div :class="{
         compareContainer: true,
@@ -12,7 +12,7 @@
         skinnyView: !wideScreen
         }">
     <section>
-        <h3>{{uiLabels.othersQuestions}}</h3>
+        <h4>{{uiLabels.othersQuestions}}</h4>
         <!-- Här lägger vi in alla frågor och svar med hjälp av Answercomponent -->
         <div class="faq">
             <FAQ
