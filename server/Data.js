@@ -5,7 +5,7 @@ import {readFileSync} from "fs";
 function Data() {
   this.faqQuestions = [];
   this.answeredFaqQuestions = [];
-  this.nextFaqId = 1;
+  this.nextFaqId = this.answeredFaqQuestions.length;
   
   
   this.polls = {};
@@ -156,7 +156,8 @@ Data.prototype.addFaqQuestion = function(d) {
     text: d.question ?? "",
     name: d. name ?? "",
     email: d.email ?? "",
-    consent: d.consent ?? ""
+    consent: d.consent ?? false,
+    programId: d.programId ?? ""
   }
   this.faqQuestions.push(faqItem);
   console.log(faqItem);
@@ -178,7 +179,8 @@ Data.prototype.submitFaqAnswer = function(questionID, answer)
       this.answeredFaqQuestions.push({
         id: questionID,
         question: this.faqQuestions[i].text,
-        answer: answer
+        answer: answer,
+        programId: this.faqQuestions[i].programId
       });
     }
     this.faqQuestions.splice(i,1);

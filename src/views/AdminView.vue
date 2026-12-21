@@ -14,6 +14,8 @@
             v-bind:key="question.id">
             <section class="questionFromFAQ">
                 <p>{{ question.text}}</p>
+
+                <p> {{question.programId}}</p>
             </section>
             <section class="questionInformation">
                 <p class="name">
@@ -89,7 +91,7 @@ export default {
             }
             else {
                 return this.questions.filter(
-                    question => question.programID === this.selectedProgram);
+                    question => question.programId === this.selectedProgram);
             }
         },
 
