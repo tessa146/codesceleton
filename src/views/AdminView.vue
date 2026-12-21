@@ -9,7 +9,7 @@
             v-bind:filterText="uiLabels.filterProgram"
             v-bind:allProgramsText="uiLabels.allPrograms"
             v-on:selectProgram="selectProgram" />
-        <section class="box"
+        <section class="box roundedBox"
             v-for="question in filtering()"
             v-bind:key="question.id">
             <section class="questionFromFAQ">
@@ -149,7 +149,6 @@ export default {
     header h1 {
         font-size: 2em;
         color: rgb(6, 1, 1);
-        font-family: 'Times New Roman', serif;
     }
     main {
         display: grid;
@@ -158,10 +157,6 @@ export default {
     }
     
     .box{
-        background-color: rgb(105, 205, 207);
-        color: black;
-        border-radius: 0.1em;
-        box-shadow: 0.5em 0.5em 1em #000000;
         padding: 1em;
         margin: 1em;
     }
@@ -193,7 +188,6 @@ export default {
 
     .questionFromFAQ {
         font-size: 1.5em;
-        font-family: 'Times New Roman', serif;
         color: black;
         padding: 0.1em;
         margin: 0.1em;
@@ -202,7 +196,6 @@ export default {
 
     .questionInformation {
         font-size: 1em;
-        font-family: 'Times New Roman', serif;
         padding: 0.1em;
         margin:0.1em;
     }

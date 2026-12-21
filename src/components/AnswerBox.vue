@@ -4,9 +4,10 @@
             maxlength="500"
             v-bind:placeholder="answerPlaceholder">  
         </textarea>
-        <button v-on:click="submitFaqAnswer">{{ buttonText }}</button>
-        <button v-if="consent === false"
-            v-on:click="submitFaqAnswer('all')">{{ publishToAllText }}</button>
+        <button class="primaryButton" v-on:click="submitFaqAnswer">{{ buttonText }}</button>
+        <button class="primaryButton" v-if="consent === false"
+            v-on:click="submitFaqAnswer('all')">{{ publishToAllText }}
+        </button>
     </div>
 </template>
 
@@ -43,31 +44,27 @@ textarea {
     width: 96%;
     height: 5em;
     font-size: 1em;
-    font-family: 'Times New Roman', serif;
+    font-family: inherit;
     padding: 0.5em;
-    margin: 0.5em 0;
+    margin: 0.3em 0;
     border-radius: 0.5em;
-    border: none;
+    border: 2px solid black;
     field-sizing: content;
 }
 
-button {
-    background-color: rgb(14, 109, 7);
-    color: white;
-    border: none;
-    margin: 0.7em 0 0.7em auto;
+.primaryButton {
+    font-size: 0.8em;
     padding: 0.5em;
-    font-family: 'Times New Roman', serif;
-    font-size: 1em;
-    cursor: pointer;
-    border-radius: 0.5em;
-    box-shadow: 0.2em 0.2em 0.5em #000000;
-    display: block; 
- 
-}
+    margin: 0.5em;
+    border: 2px solid black;
+    box-shadow: 3px 3px 0px black;
+    font-family: inherit;
+    max-width: 100%;
+    display: block;
+    margin-right: 0;
+    margin-left: auto;
+    
 
-button:hover {
-  background-color: rgb(62, 237, 62);
 }
 
 </style>

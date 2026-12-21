@@ -21,14 +21,13 @@
         </p>
 
     </div>
-
-   
 </template>
 
 <script>
     import BoxQuestions from "../components/BoxQuestions.vue"
     import io from 'socket.io-client';
     const socket = io("localhost:3000");
+
 
     export default {
         name: "Questions",
@@ -61,7 +60,6 @@
                 }, () => {
                         this.$router.push("/ranking");
                     });
-
             }
         }
     }
@@ -87,6 +85,7 @@
         grid-template-columns: auto;
     }
     }
+
 
 .primaryButton:disabled{
     background-color: lightgray;

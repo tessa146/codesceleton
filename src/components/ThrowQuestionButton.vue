@@ -1,6 +1,6 @@
 <template>
     <div>
-        <button v-on:click="throwQuestion">{{ buttonText }}</button>    
+        <button class="primaryButton" v-on:click="throwQuestion">{{ buttonText }}</button>    
     </div>
 </template>
 
@@ -17,23 +17,17 @@ export default {
 
 <style scoped>
 
-button {
-    background-color: rgb(14, 109, 7);
-    color: white;
-    border: none;
-    margin: 0 auto 0 0;
+.primaryButton {
+    font-size: 0.8em;
     padding: 0.5em;
-    font-family: 'Times New Roman', serif;
-    font-size: 1em;
-    cursor: pointer;
-    border-radius: 0.5em;
-    box-shadow: 0.2em 0.2em 0.5em #000000;  
+    margin: 0.5em;
+    border: 2px solid black;
+    box-shadow: 3px 3px 0px black;
+    font-family: inherit;
+    max-width: 100%;
     display: block;
+    margin-right: auto;
+    margin-left: 0;
 }
-
-button:hover {
-  background-color: rgb(62, 237, 62);
-}
-
 
 </style>
