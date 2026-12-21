@@ -50,7 +50,6 @@ export default {
   header h1 {
     font-size: 2em;
     color: black;
-    font-family: 'Times New Roman', serif;
   }
   
   main {
