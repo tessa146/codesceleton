@@ -34,9 +34,10 @@
 
 	"changeLanguage": "Change to English",
 
-	"answersOnQuestions": "Få svar på dina frågor från studenter på programmet!",
+	"questionsAndAnswers": "Frågor & svar",
+	"answersOnQuestions": "Få svar på dina frågor från studenter på Civilingenjörsprogrammet i ",
 	"othersQuestions": "Se svaren på frågor som andra har ställt",
-	"consentText": "Jag vill inte att ni anonymt visar min fråga på denna sida",
+	"consentText": "Visa inte min fråga anonymt",
 	"questionText": "Skriv din fråga här",
 	"nameInput":"Namn",
 	"emailInput":"E-postadress",

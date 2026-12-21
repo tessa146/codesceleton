@@ -1,7 +1,7 @@
 <template>
-    <div class="faq_card">
+    <div class="roundedBox">
         <div class="question">
-            <h3> {{faq.question}} </h3>
+            <h4> {{faq.question}} </h4>
         </div>
         <div class="answer">
             <p> {{faq.answer}} </p>
@@ -19,14 +19,17 @@ export default {
 </script>
 
 <style scoped>
-    .faq_card {
-        background-color: #FAF8F5;
-        border-radius: 0.5em;
+    .roundedBox {
         overflow: hidden;
+        text-align: left;
+        box-shadow: 0 4px 12px rgba(15, 39, 71, 0.14);
     }
     .question {
         padding: 0.6em 0.6em;
-        background-color: #faefde;
+        background: linear-gradient(90deg, #B3E5F5, rgb(255, 212, 133), #F0EEC2);
+    }
+    .answer{
+        padding: 0.2em 0.6em;
     }
 
 

@@ -34,9 +34,10 @@
 
 	"changeLanguage": "Byt till svenska",
 
-	"answersOnQuestions": "Have your questions answered by current students in the program!",
+	"questionsAndAnswers": "Questions & Answers",
+	"answersOnQuestions": "Have your questions answered by current students in the Master's Programme in ",
 	"othersQuestions": "See answers on others questions below",
-	"consentText": "Please, do not anonymously show my question for others",
+	"consentText": "Do not show my question anonymously",
 	"questionText": "Write your questions here",
 	"nameInput":"Name",
 	"emailInput":"E-mail",

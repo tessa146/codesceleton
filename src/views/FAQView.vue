@@ -1,19 +1,12 @@
 <template>
-    <button v-on:click=toggleWideScreen> Toggle wideScreen </button>
-        <p> wideScreen: {{ this.wideScreen }} </p>
+    <div class="page">
     <header>
-        <h1>FAQ</h1>
-        <!-- <h2> programName </h2> -->
-        <h2> {{uiLabels.answersOnQuestions}} </h2>
+        <h1>{{uiLabels.questionsAndAnswers}}</h1>
+        <h3> {{uiLabels.answersOnQuestions}}
+            {{ uiLabels.program_nameinfo?.[currentProgramId]?.shortName}} !</h3>
     </header>
-        <div :class="{
-        compareContainer: true,
-        wideView: wideScreen,
-        skinnyView: !wideScreen
-        }">
     <section>
-        <h3>{{uiLabels.othersQuestions}}</h3>
-        <!-- Här lägger vi in alla frågor och svar med hjälp av Answercomponent -->
+        <p>{{uiLabels.othersQuestions}}</p>
         <div class="faq">
             <FAQ
                 v-for="item in filteredQuestions"
@@ -32,14 +25,13 @@
         v-on:submitQuestion="submitQuestion"
         />
     </section>
-    </div>
+</div>
 </template>
 
 <script>
     import FAQ from '../components/OneFAQ.vue'
     import Chat from '../components/ChatComponent.vue'
     import faqData from '../../server/data/faq_questions_and_answers.json'
-    import programs from '../../server/data/program_names_sv.json'
     import io from 'socket.io-client';
     const socket = io("localhost:3000");
 
@@ -54,7 +46,6 @@
         data: function () {
         return {
             questions:faqData,
-            wideScreen: true,
             
             }
         },
@@ -96,20 +87,23 @@
 </script>
 
 <style scoped>
+    .page{ 
+        min-height: 100vh;
+        background: rgb(255, 255, 244);
+    }
     .faq {
-        padding: 1em 2em 6em;
-        gap: 1rem;
-    }   
-    .skinnyView .faq { /* delen med endast frågerutor*/
-        display: flex;
-        flex-direction: column;
-        overflow-y: auto;
-            }
-    .wideView .faq { /* delen med endast frågerutor*/
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
+        padding: 1em 2em 7em;
+        gap: 1rem;
+    }   
+    @media screen and (max-width:60em){
+        .faq { /* delen med endast frågerutor*/
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+                }
             }
-
     .chat{ /* chattruta + knapp + concent*/
         
         position: fixed;

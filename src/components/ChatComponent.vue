@@ -51,7 +51,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        background-color: beige;
+        /*background-color: beige;*/
         padding: 1em 2em;
         gap: 1em;
             }
@@ -84,9 +84,9 @@
     
     .consent {
         width: 10em;
-        font-size: 0.8em;
+        font-size: 0.8em
         }
-
+    
     #sendquestion {
         align-items: center;
         justify-content: center;
