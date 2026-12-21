@@ -171,7 +171,7 @@ Data.prototype.throwQuestion=function(questionID) {
   }
 }
 
-Data.prototype.submitFaqAnswer = function(questionID, answer)
+Data.prototype.submitFaqAnswer = function(questionID, answer, programID)
 {
   for (let i=0; i < this.faqQuestions.length; i++) {
     if (this.faqQuestions[i].id === questionID) {
@@ -180,7 +180,9 @@ Data.prototype.submitFaqAnswer = function(questionID, answer)
         id: questionID,
         question: this.faqQuestions[i].text,
         answer: answer,
-        programId: this.faqQuestions[i].programId
+        programId: programID === "all"
+        ? "all"
+        : this.faqQuestions[i].programId
       });
     }
     this.faqQuestions.splice(i,1);

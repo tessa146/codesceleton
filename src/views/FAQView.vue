@@ -56,6 +56,8 @@
             filteredQuestions() {
                 return this.questions.filter(
                 item => item.programId === this.currentProgramId
+                || item.programId === "all"
+
     );
   }
             

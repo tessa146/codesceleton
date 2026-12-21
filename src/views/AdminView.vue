@@ -14,10 +14,10 @@
             v-bind:key="question.id">
             <section class="questionFromFAQ">
                 <p>{{ question.text}}</p>
-
-                <p> {{question.programId}}</p>
             </section>
             <section class="questionInformation">
+                <p class ="programname"> 
+                    {{uiLabels.program_nameinfo?.[question.programId]?.name}}</p>
                 <p class="name">
                     {{ uiLabels.name }}: {{ question.name }}
                 </p>
@@ -104,12 +104,15 @@ export default {
             }
         },
 
-        submitFaqAnswer({questionID, answer}) {
+        submitFaqAnswer({questionID, answer, programID}) {
             const question = this.questions.find (
                 question => question.id === questionID
             );
             if (question && question.email) {
-                socket.emit('submitFaqAnswer', {questionID, answer});
+                socket.emit('submitFaqAnswer', {
+                    questionID, 
+                    answer,
+                    programID});
                 this.sendEmail(question,answer);
             }   
         },
@@ -161,6 +164,11 @@ export default {
         box-shadow: 0.5em 0.5em 1em #000000;
         padding: 1em;
         margin: 1em;
+    }
+
+    .programname {
+        font-size: 1em;
+        margin: 0.1em;
     }
 
     .name {

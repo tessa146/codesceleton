@@ -1,7 +1,7 @@
 <template>
     <section class="filter">
         <label>{{ filterText }}</label>
-        <select v-on:change="selectProgram">
+        <select class="primaryButton" v-on:change="selectProgram">
             <option value="all">
                 {{ allProgramsText }}
             </option>
@@ -32,3 +32,20 @@ export default {
 
 
 </script>
+
+<style scoped>
+
+.filter {
+    text-align: center;
+}
+
+.primaryButton {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 2px solid black;
+    box-shadow: 3px 3px 0px black;
+    font-family: inherit;
+    max-width: 100%;
+}
+
+</style>
