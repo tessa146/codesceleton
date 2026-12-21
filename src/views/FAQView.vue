@@ -1,7 +1,6 @@
 <template>
     <button v-on:click=toggleWideScreen> Toggle wideScreen </button>
         <p> wideScreen: {{ this.wideScreen }} </p>
-<div class="page">
     <header>
         <h1>FAQ</h1>
         <!-- <h2> programName </h2> -->
@@ -17,7 +16,7 @@
         <!-- Här lägger vi in alla frågor och svar med hjälp av Answercomponent -->
         <div class="faq">
             <FAQ
-                v-for="item in questions"
+                v-for="item in filteredQuestions"
                     v-bind:key="item.id"
                     v-bind:faq="item"
                     :class="{
@@ -34,7 +33,6 @@
         />
     </section>
     </div>
-</div>
 </template>
 
 <script>
@@ -61,13 +59,16 @@
             }
         },
         computed: {
-            /*programId() {
-                return Object.keys(this.programs)
-                        .filter(id => id.endsWith('2Y'));
-            },*/
-            programName(){
-                return this.programs[this.programid][0]
-            }
+            currentProgramId() {
+                return this.$route.params.programid;
+            },
+            filteredQuestions() {
+                return this.questions.filter(
+                item => item.programId === this.currentProgramId
+                || item.programId === "all"
+
+    );
+  }
             
         },
         created: function () {
@@ -81,7 +82,13 @@
         },
         methods: {
             submitQuestion: function (d) {
-            socket.emit("addFaqQuestion", d)
+            socket.emit("addFaqQuestion", {
+                question: d.question,
+                name: d.name,
+                email: d.email,
+                consent: d.consent,
+                programId: this.currentProgramId
+            })
             },
             toggleWideScreen: function () {
                 this.wideScreen = !this.wideScreen;
@@ -91,10 +98,6 @@
 </script>
 
 <style scoped>
-    .page{
-        background: linear-gradient(135deg, #20B2AA, #FFFACD);
-        color: #1E242B
-    }
     .faq {
         padding: 1em 2em 6em;
         gap: 1rem;

@@ -5,7 +5,7 @@
     </header>
     <main>
         <AdminFilter
-            v-bind:programs="programs"
+            v-bind:programs="uiLabels.program_nameinfo"
             v-bind:filterText="uiLabels.filterProgram"
             v-bind:allProgramsText="uiLabels.allPrograms"
             v-on:selectProgram="selectProgram" />
@@ -16,6 +16,8 @@
                 <p>{{ question.text}}</p>
             </section>
             <section class="questionInformation">
+                <p class ="programname"> 
+                    {{uiLabels.program_nameinfo?.[question.programId]?.name}}</p>
                 <p class="name">
                     {{ uiLabels.name }}: {{ question.name }}
                 </p>
@@ -35,6 +37,8 @@
                     v-bind:questionID="question.id"
                     v-bind:answerPlaceholder="uiLabels.answerPlaceholder"
                     v-bind:buttonText="getButtonText(question)"
+                    v-bind:consent="question.consent"
+                    v-bind:publishToAllText="uiLabels.publishToAll"
                     v-on:submitFaqAnswer="submitFaqAnswer" />
             </section>
             <section class="throwQuestionButton">
@@ -68,7 +72,6 @@ export default {
     data: function () {
         return {
             questions: [],
-            programs: {},
             selectedProgram: "all"
         }
     },
@@ -88,7 +91,7 @@ export default {
             }
             else {
                 return this.questions.filter(
-                    question => question.programID === this.selectedProgram);
+                    question => question.programId === this.selectedProgram);
             }
         },
 
@@ -101,12 +104,15 @@ export default {
             }
         },
 
-        submitFaqAnswer({questionID, answer}) {
+        submitFaqAnswer({questionID, answer, programID}) {
             const question = this.questions.find (
                 question => question.id === questionID
             );
             if (question && question.email) {
-                socket.emit('submitFaqAnswer', {questionID, answer});
+                socket.emit('submitFaqAnswer', {
+                    questionID, 
+                    answer,
+                    programID});
                 this.sendEmail(question,answer);
             }   
         },
@@ -158,6 +164,11 @@ export default {
         box-shadow: 0.5em 0.5em 1em #000000;
         padding: 1em;
         margin: 1em;
+    }
+
+    .programname {
+        font-size: 1em;
+        margin: 0.1em;
     }
 
     .name {

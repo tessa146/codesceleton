@@ -13,8 +13,9 @@
 	"publicationAccepted": "Consent given to publication on FAQ",
 	"publicationNotAccepted": "No consent given to publication on FAQ",
 	"answerPlaceholder": "Write your answer here",
-	"publishAndEmail": "Publish and email answer",
+	"publishAndEmail": "Publish to current programme and email answer",
 	"onlyEmail": "Email answer",
+	"publishToAll": "Publish on all programs and email",
 	"throwQuestionButtonText": "Discard question",
 
 	"emailSubject": "Answer to your question about program",

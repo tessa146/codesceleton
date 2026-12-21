@@ -25,6 +25,7 @@ StaticData.prototype.getUILabels = function (lang) {
   return loadJSON(`labels-${lang}.json`);
 }
 
+
 StaticData.prototype.getRandomCourseQuestion = function (lang) {
   if (!["en", "sv"].some(el => el === lang))
     lang = "en";

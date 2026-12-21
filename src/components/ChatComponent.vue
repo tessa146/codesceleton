@@ -8,7 +8,7 @@
                     </div>
                     <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
                 </div>
-                <button type="submit" id="sendquestion" v-on:click.prevent="sendQuestion">
+                <button id="sendquestion" v-on:click="sendQuestion">
                 ↑
                 </button>
             </div>
@@ -33,6 +33,7 @@
     },
     methods: {
         sendQuestion: function() {
+            console.log("Chat component:" , this.nq)
             this.$emit('submitQuestion', {
                 question: this.nq,
                 name: this.n,

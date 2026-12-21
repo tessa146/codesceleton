@@ -35,7 +35,7 @@ function sockets(io, socket, data, staticData) {
   });
 
   socket.on('submitFaqAnswer', function(d) {
-    data.submitFaqAnswer(d.questionID, d.answer);
+    data.submitFaqAnswer(d.questionID, d.answer, d.programID);
     io.emit('faqQuestionsUpdate', data.faqQuestions);
     io.emit('answeredFaqQuestionsUpdate', data.answeredFaqQuestions);
   });

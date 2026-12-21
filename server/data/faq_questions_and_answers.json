@@ -1,82 +1,332 @@
 [
   {
     "id": 1,
+    "programId": "TST2Y",
     "question": "Hur ser studietakten ut?",
     "answer": "Den motsvarar heltidsstudier på cirka 40 timmar i veckan."
   },
   {
     "id": 2,
+    "programId": "TIT2Y",
     "question": "Behöver jag ha förkunskaper i programmering?",
     "answer": "Nej, grunderna gås igenom från start under första terminen."
   },
   {
     "id": 3,
+    "programId": "TTF2Y",
     "question": "Hur mycket schemalagd undervisning brukar det vara?",
     "answer": "Det varierar mellan kurser och perioder, men består ofta av föreläsningar, lektioner, laborationer och grupparbete tillsammans med självstudier."
   },
   {
     "id": 4,
+    "programId": "TKT2Y",
     "question": "Hur fungerar examinationerna i kurserna?",
     "answer": "Vanliga examinationsformer är skriftliga tentamina, inlämningsuppgifter, laborationsredovisningar och projektarbeten."
   },
   {
     "id": 5,
+    "programId": "TIE2Y",
     "question": "Finns det möjlighet att åka på utbytesstudier under utbildningen?",
     "answer": "Ja, många studenter åker på utbyte under en termin senare i programmet efter att grundkurserna är avklarade."
   },
   {
     "id": 6,
+    "programId": "TES2Y",
     "question": "Hur brukar samarbetet med näringslivet eller branschen se ut?",
     "answer": "Det förekommer bland annat genom gästföreläsningar, studiebesök, examensarbeten och projekt kopplade till verkliga case."
   },
   {
     "id": 7,
+    "programId": "TMV2Y",
     "question": "Hur är sammanhållningen bland studenterna på programmet?",
     "answer": "Många kurser bygger på grupparbete och labbar, vilket gör det lätt att lära känna kursare både i studierna och på fritiden."
   },
   {
     "id": 8,
+    "programId": "TEL2Y",
     "question": "Vad kan man arbeta med efter examen?",
     "answer": "Utbildningen öppnar dörrar till roller inom teknik, analys, utveckling, projektledning och rådgivning i både privat och offentlig sektor."
   },
   {
     "id": 9,
+    "programId": "TMA2Y",
     "question": "Hur mycket matematik är det på programmet?",
     "answer": "Under de första åren läser man flera grundläggande kurser i matematik, som envariabelanalys, flervariabelanalys, linjär algebra och matematisk statistik, som sedan används i tekniska kurser."
   },
   {
     "id": 10,
+    "programId": "TMB2Y",
     "question": "Går det att kombinera studierna med extrajobb eller studentengagemang?",
     "answer": "Ja, många engagerar sig i sektionen, nationer eller har ett extrajobb vid sidan av studierna, men under tentaperioder behöver man oftast prioritera plugget."
   },
   {
     "id": 11,
+    "programId": "TTM2Y",
     "question": "Vilka inriktningar eller valmöjligheter finns längre fram i utbildningen?",
     "answer": "Senare i programmet väljer man fördjupning och valbara kurser utifrån intresse, till exempel inom IT, energi, systemanalys eller hållbar utveckling."
   },
   {
     "id": 12,
+    "programId": "TIT2Y",
     "question": "Hur ser en vanlig skoldag ut?",
     "answer": "En dag kan innehålla en förmiddagsföreläsning, en lektion eller datorlabb på eftermiddagen och egen studietid med kursare mellan passen."
   },
   {
     "id": 13,
+    "programId": "TST2Y",
     "question": "Behöver man en särskilt kraftfull dator för utbildningen?",
     "answer": "Nej, en vanlig bärbar dator räcker långt för programmering, rapportskrivning och beräkningsprogram, och vid tyngre uppgifter finns universitetets datorsalar."
   },
   {
     "id": 14,
+    "programId": "TTF2Y",
     "question": "Vad händer om man inte klarar en tenta på första försöket?",
     "answer": "Det är helt normalt och det finns alltid omtentamenstillfällen senare under läsåret där man kan skriva tentan igen."
   },
   {
     "id": 15,
+    "programId": "TIE2Y",
     "question": "Hur är mottagningen för nya studenter i början av terminen?",
     "answer": "Mottagningen ordnas av äldre studenter med både sociala aktiviteter och praktisk introduktion så att man snabbt lär känna klassen och hittar på campus."
   },
   {
     "id": 16,
+    "programId": "TES2Y",
     "question": "Hur mycket grupparbete ingår i kurserna?",
     "answer": "I många projekt- och tillämpningskurser arbetar man i mindre grupper, vilket tränar samarbete, kommunikation och projektplanering."
+  },
+  {
+    "id": 17,
+    "programId": "TKT2Y",
+    "question": "Hur mycket tid tillbringas i kemilabb jämfört med föreläsningssalen?",
+    "answer": "Laborationer är en viktig del av programmet och ökar särskilt när du läser kurser i organisk kemi, fysikalisk kemi och processteknik."
+  },
+  {
+    "id": 18,
+    "programId": "TKT2Y",
+    "question": "Vilka säkerhetskrav gäller på kemilaborationer?",
+    "answer": "Du får genomgång i labbsäkerhet, skyddsutrustning och kemikaliehantering innan du startar, och grundläggande säkerhetsmoment krävs för att få delta."
+  },
+  {
+    "id": 19,
+    "programId": "TKT2Y",
+    "question": "Vilka branscher anställer civilingenjörer i kemiteknik?",
+    "answer": "Vanliga arbetsgivare finns inom läkemedel, skogs- och pappersindustri, batteriteknik, hållbara material, livsmedel och konsultbolag."
+  },
+  {
+    "id": 20,
+    "programId": "TKT2Y",
+    "question": "Kan man göra examensarbete på företag utomlands?",
+    "answer": "Ja, det förekommer både genom universitetets utbytesnätverk och via egna kontakter med forskningsinstitut eller industri."
+  },
+  {
+    "id": 21,
+    "programId": "TMB2Y",
+    "question": "Hur mycket bioinformatik och programmering ingår i molekylär bioteknik?",
+    "answer": "Du får grundläggande programmering och dataanalys som används för sekvensanalys, modellering och laborativ datahantering."
+  },
+  {
+    "id": 22,
+    "programId": "TMB2Y",
+    "question": "Hur ser labbmiljön ut under de första åren?",
+    "answer": "Du börjar med grundläggande kemi- och cellbiologilabbar och går sedan vidare mot molekylärbiologiska metoder och projektarbeten."
+  },
+  {
+    "id": 23,
+    "programId": "TMB2Y",
+    "question": "Vilka karriärvägar är vanligast efter examen?",
+    "answer": "Många arbetar inom biotech, läkemedelsutveckling, diagnostik, kliniska prövningar eller fortsätter med doktorandstudier."
+  },
+  {
+    "id": 24,
+    "programId": "TMB2Y",
+    "question": "Finns det möjlighet att kombinera bioteknik med ekonomi eller IT?",
+    "answer": "Ja, genom valbara kurser, sidoprojekt och examensarbete kan du profilera dig mot exempelvis beräkningsbiologi eller affärsutveckling."
+  },
+  {
+    "id": 25,
+    "programId": "TTF2Y",
+    "question": "Hur teoretisk är teknisk fysik jämfört med andra ingenjörsprogram?",
+    "answer": "Programmet har en stark teoretisk och matematisk grund, men kombineras med numeriska metoder, experimentella labbar och tillämpade projekt."
+  },
+  {
+    "id": 26,
+    "programId": "TTF2Y",
+    "question": "Vilka verktyg använder man för simulering och beräkningar?",
+    "answer": "Vanliga verktyg är Python, MATLAB, C/C++ och olika beräknings- och simuleringsmiljöer beroende på kurs."
+  },
+  {
+    "id": 27,
+    "programId": "TTF2Y",
+    "question": "Kan man välja inriktning mot kvantteknik eller fotonik?",
+    "answer": "Ja, senare i utbildningen finns goda möjligheter att fördjupa sig inom bland annat optik, kvantfysik, beräkningsfysik och tillämpad mekanik."
+  },
+  {
+    "id": 28,
+    "programId": "TMV2Y",
+    "question": "Vad fokuserar miljö- och vattenteknik mest på?",
+    "answer": "Programmet förenar teknik, hydrologi, kemi och systemtänk för att lösa frågor om vattenförsörjning, rening, cirkulära flöden och klimatanpassning."
+  },
+  {
+    "id": 29,
+    "programId": "TMV2Y",
+    "question": "Ingår det fältarbete eller studiebesök i vatten- och avloppsanläggningar?",
+    "answer": "Ja, i flera kurser ingår provtagning, fältmoment och studiebesök kopplade till kommunala och industriella system."
+  },
+  {
+    "id": 30,
+    "programId": "TMV2Y",
+    "question": "Hur ser arbetsmarknaden ut för miljö- och vattentekniker?",
+    "answer": "Efterfrågan är stabil hos teknikkonsulter, kommuner, VA-bolag, myndigheter och företag med fokus på hållbar infrastruktur."
+  },
+  {
+    "id": 31,
+    "programId": "TMV2Y",
+    "question": "Behöver man vara expert på juridik eller policy redan från start?",
+    "answer": "Nej, regelverk och samhällsperspektiv introduceras successivt i kurser där teknik möter planering och hållbarhet."
+  },
+  {
+    "id": 32,
+    "programId": "TIT2Y",
+    "question": "Vilka språk och tekniker brukar man stöta på i informationsteknologi?",
+    "answer": "Du möter bland annat Python, Java, C/C++, databaser, nätverk, operativsystem och modern webbutveckling."
+  },
+  {
+    "id": 33,
+    "programId": "TIT2Y",
+    "question": "Hur ser balansen ut mellan hårdvara och mjukvara?",
+    "answer": "Grunden täcker både datorteknik/systemnära kod och högre abstraktionsnivåer som algoritmer, distribuerade system och mjukvaruarkitektur."
+  },
+  {
+    "id": 34,
+    "programId": "TIT2Y",
+    "question": "Finns det studentprojekt där man bygger hela system i team?",
+    "answer": "Ja, projektkurserna är centrala och tränar versionshantering, kravställning, testning och samarbete i större kodbaser."
+  },
+  {
+    "id": 35,
+    "programId": "TMA2Y",
+    "question": "Vad skiljer teknisk matematik från ren matematik?",
+    "answer": "Teknisk matematik lägger extra vikt vid modellering, numeriska metoder, optimering och tillämpningar inom teknik, finans och data."
+  },
+  {
+    "id": 36,
+    "programId": "TMA2Y",
+    "question": "Hur mycket programmering ingår i utbildningen?",
+    "answer": "Programmering används löpande för att implementera algoritmer, simulera stokastiska processer och analysera data."
+  },
+  {
+    "id": 37,
+    "programId": "TMA2Y",
+    "question": "Vilka roller tar civilingenjörer i teknisk matematik efter examen?",
+    "answer": "Vanliga spår är maskininlärning, kvantitativ finans, riskanalys, optimering, R&D samt forskning."
+  },
+  {
+    "id": 38,
+    "programId": "TMA2Y",
+    "question": "Kan man läsa kurser i statistik och maskininlärning som fördjupning?",
+    "answer": "Ja, sannolikhetsteori, statistisk inferens och maskininlärning är naturliga byggstenar senare i programmet."
+  },
+  {
+    "id": 39,
+    "programId": "TEL2Y",
+    "question": "Vilka områden täcker elektroteknik utöver klassiska kretsar?",
+    "answer": "Det omfattar bland annat signalbehandling, inbyggda system, reglerteknik, kraftelektronik, kommunikation och sensorteknik."
+  },
+  {
+    "id": 40,
+    "programId": "TEL2Y",
+    "question": "Hur mycket labbutrustning som oscilloskop och lödning får man använda?",
+    "answer": "Du får praktisk vana vid mätinstrument, kretsbygge, felsökning och mikrokontrollers i laborationskurserna."
+  },
+  {
+    "id": 41,
+    "programId": "TEL2Y",
+    "question": "Hur relevant är elektroteknik för elektrifiering och autonoma system?",
+    "answer": "Mycket relevant, eftersom styrning, kraftomvandling, sensorfusion och kommunikation är kärnan i elfordon, drönare och robotik."
+  },
+  {
+    "id": 42,
+    "programId": "TEL2Y",
+    "question": "Kan man kombinera elektroteknik med mjukvaruutveckling?",
+    "answer": "Ja, många går mot inbyggd mjukvara, FPGA-utveckling, edge-AI eller systemarkitektur."
+  },
+  {
+    "id": 43,
+    "programId": "TES2Y",
+    "question": "Vilka energislag och system behandlas i energisystem?",
+    "answer": "Programmet tar upp elnät, sol- och vindkraft, kärnkraft, värmesystem, energilagring, vätgas och marknadsmekanismer."
+  },
+  {
+    "id": 44,
+    "programId": "TES2Y",
+    "question": "Hur mycket systemanalys och ekonomi ingår i utbildningen?",
+    "answer": "Du lär dig inte bara fysiken bakom energiteknik, utan också hur investeringar, styrmedel och effektbalans fungerar i praktiken."
+  },
+  {
+    "id": 45,
+    "programId": "TES2Y",
+    "question": "Vilka typer av examensarbeten är vanliga på programmet?",
+    "answer": "Många skriver exjobb hos energibolag, nätägare, industrier eller forskningsgrupper kring omställning och flexibilitet."
+  },
+  {
+    "id": 46,
+    "programId": "TST2Y",
+    "question": "Vad innebär det sociotekniska perspektivet i system i teknik och samhälle?",
+    "answer": "Att man analyserar och designar tekniska system i samspelet med människor, organisationer, regelverk och samhällsbehov."
+  },
+  {
+    "id": 47,
+    "programId": "TST2Y",
+    "question": "Hur kombineras IT och samhällsvetenskap i kurserna?",
+    "answer": "Du läser både tekniska kurser (som programmering, databaser och reglerteknik) och kurser om styrning, historia, vetenskapsteori och design."
+  },
+  {
+    "id": 48,
+    "programId": "TST2Y",
+    "question": "Vilka jobb brukar studenter på TST2Y få efter examen?",
+    "answer": "Många arbetar som systemutvecklare, produktägare, lösningsarkitekter, verksamhetsutvecklare eller tekniska konsulter."
+  },
+  {
+    "id": 49,
+    "programId": "TIE2Y",
+    "question": "Hur är fördelningen mellan teknik och ekonomi/ledning i industriell ekonomi?",
+    "answer": "Du får en solid teknisk grund i matematik och ingenjörsämnen parallellt med företagsekonomi, kalkylering, strategi och organisation."
+  },
+  {
+    "id": 50,
+    "programId": "TIE2Y",
+    "question": "Vilka roller är vanligast direkt efter examen?",
+    "answer": "Managementkonsult, affärsutvecklare, produktchef, controller, supply chain-analytiker eller trainee på större industribolag."
+  },
+  {
+    "id": 51,
+    "programId": "TIE2Y",
+    "question": "Finns det möjlighet att fördjupa sig tekniskt inom ett specifikt område?",
+    "answer": "Ja, genom valbara kurser och inriktningar kan du bygga en tydlig teknisk profil, till exempel mot IT, energi eller produktion."
+  },
+  {
+    "id": 52,
+    "programId": "TTM2Y",
+    "question": "Vad tillför materialvetenskap utöver teknisk fysik?",
+    "answer": "Du får djupare förståelse för sambandet mellan atomstruktur, mikrostruktur och makroskopiska egenskaper hos metaller, polymerer, keramer och halvledare."
+  },
+  {
+    "id": 53,
+    "programId": "TTM2Y",
+    "question": "Vilka karaktäriseringstekniker används i materialforskning?",
+    "answer": "Exempelvis mikroskopi, diffraktion, spektroskopi och mekanisk provning för att undersöka ytor och materialdefekter."
+  },
+  {
+    "id": 54,
+    "programId": "TTM2Y",
+    "question": "Var behövs ingenjörer med materialvetenskaplig kompetens?",
+    "answer": "Inom halvledarindustri, batterier, rymd- och flygmaterial, medicinteknik samt cirkulär materialåtervinning."
+  },
+  {
+    "id": 55,
+    "programId": "TTM2Y",
+    "question": "Hur ser möjligheterna till utbytesstudier ut för TTM2Y?",
+    "answer": "Det finns goda möjligheter att åka på utbyte under termin 7 eller motsvarande, förutsatt att du planerar kursval och tillgodoräkning i god tid."
   }
 ]
