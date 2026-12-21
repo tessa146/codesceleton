@@ -118,11 +118,10 @@ h3{
 }
 
 .skinnyComponent{
-    flex: 0 0 80%;
     scroll-snap-align: center;
 }
 /*Gör så att den längsta beskrivningen, stapeldiagrammet bestämmer höjden på alla saktioner*/
-.wideComponent.programColumn{
+.wideComponent.programColumn, .skinnyComponent.programColumn{
     display:grid;
     grid-row:span 7;/*7 är antalet barn i komponenten dvs antal rader*/
     grid-template-rows: subgrid;
@@ -166,6 +165,9 @@ h3{
 
 #changeProgramButton{
     padding:0.5rem;
+    width: 15em;
+    max-width: 90%;
+    min-height: 3.5em;
     font-size:1rem;
     align-self: center;
     margin-top: 0.5rem;

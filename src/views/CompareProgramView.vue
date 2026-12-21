@@ -159,7 +159,8 @@ header, nav, footer{
 
 .skinnyView{
     width: 96%;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     overflow-x: scroll;
     scroll-snap-type: x mandatory;
 }
