@@ -53,9 +53,6 @@
 @close="activeProgram=null" 
 />
 
-<button v-on:click=toggleWideScreen> Toggle wideScreen </button>
-<p> wideScreen: {{ this.wideScreen }} </p>
-
 </template>
 
 <script>
@@ -81,7 +78,7 @@
                 //finns ngn data, men om man gör quizet borde de inte laddas in i denna ordning
                 rankedPrograms: [],
                 selectedProgramcode: [null, null,null], //håller koll på vilka program som är valda
-                wideScreen: true
+                wideScreen: window.matchMedia("(width > 60em)").matches
             }
         },
         computed:{
@@ -104,7 +101,13 @@
             socket.emit('rankingViewOpened');
 
             console.log(this.rankedPrograms);
+
+            window.addEventListener("resize", this.toggleWideScreen);
         },
+
+        unmounted: function () {
+            window.removeEventListener("resize", this.toggleWideScreen);
+},
     
         methods: {
             buildProgramData(programCode){//returnerar programdata för valt program
@@ -125,7 +128,7 @@
                 this.selectedProgramcode[this.activeProgram]=newCode;//this.activeProgram håller koll på vilken kolumn
             },
             toggleWideScreen: function () {
-                this.wideScreen = !this.wideScreen;
+                this.wideScreen = window.matchMedia("(width > 60em)").matches;
             },
             
         }
