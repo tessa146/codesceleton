@@ -14,7 +14,7 @@
         <ChooseSelfButton
           v-bind:description="uiLabels.chooseSelfDescription"
           v-bind:buttonText="uiLabels.chooseSelfButtonText"
-          v-bind:link="'/compare/'" />
+          v-bind:link="'/compare/?chooseYourself=true'" />
           </section>
     </main>
   </div>
