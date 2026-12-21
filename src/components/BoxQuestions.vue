@@ -47,7 +47,6 @@
 
 <style scoped>
     .box{
-        border: 3px solid black;
         padding: 20px;
     }
 
@@ -70,6 +69,10 @@
     place-content: center;
   
     }
+.alternatives input[type=checkbox]:checked {
+    background-color: hotpink;
+}
+
 .alternatives input[type=checkbox]:checked::after {
     content: "✓";
     color: black;
