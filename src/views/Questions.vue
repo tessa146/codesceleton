@@ -11,7 +11,7 @@
         </div>
 
 
-        <button class="PrimaryButton" v-on:click="sendAnswers"
+        <button class="primaryButton" v-on:click="sendAnswers"
             v-bind:disabled="likedSubjects.length + dislikedSubjects.length === 0">
             {{uiLabels.nextButton}}
         </button>
