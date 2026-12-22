@@ -43,8 +43,6 @@ export default {
     padding: 0.5rem;
     font-size: 1rem;
     border: 2px solid black;
-    box-shadow: 3px 3px 0px black;
-    font-family: inherit;
     max-width: 100%;
 }
 

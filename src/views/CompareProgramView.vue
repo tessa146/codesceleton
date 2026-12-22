@@ -88,18 +88,19 @@
         },
       
         created(){
+            if (this.$route.query.chooseYourself !== "true"){
             //tar emot array och sparar om den är inte är tom
-            socket.on('rankedPrograms', d => {
-                if (d.length > 0){
-                    for (let i = 0; i < 3; i++){
-                        this.selectedProgramcode[i] = d[i].id;
+                socket.on('rankedPrograms', d => {
+                    if (d.length > 0){
+                        for (let i = 0; i < 3; i++){
+                            this.selectedProgramcode[i] = d[i].id;
+                        }
                     }
-                }
-            });
+                });
 
             //berättar att ngn vill ha rankningsinfo
             socket.emit('rankingViewOpened');
-
+            }
             console.log(this.rankedPrograms);
 
             window.addEventListener("resize", this.toggleWideScreen);
@@ -159,7 +160,8 @@ header, nav, footer{
 
 .skinnyView{
     width: 96%;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     overflow-x: scroll;
     scroll-snap-type: x mandatory;
 }

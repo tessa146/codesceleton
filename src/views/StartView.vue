@@ -14,7 +14,7 @@
         <ChooseSelfButton
           v-bind:description="uiLabels.chooseSelfDescription"
           v-bind:buttonText="uiLabels.chooseSelfButtonText"
-          v-bind:link="'/compare/'" />
+          v-bind:link="'/compare/?chooseYourself=true'" />
           </section>
     </main>
   </div>
@@ -50,7 +50,6 @@ export default {
   header h1 {
     font-size: 2em;
     color: black;
-    font-family: 'Times New Roman', serif;
   }
   
   main {
