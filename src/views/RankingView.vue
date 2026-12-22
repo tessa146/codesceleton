@@ -67,15 +67,18 @@
 .tableRow {
   display: grid;
   grid-template-columns: 20% 55% 25%;
-  padding: 0.5em;
+  padding: 1em;
   text-align:left;
 }
 .faqButton {
   font-size: 1em;
-  padding:0.5em 1em;
+  color:navy;
 }
 .faqButton:hover {
   cursor: pointer;
+}
+.faqButton:visited{
+  color:hotpink;
 }
 
 #ranking {

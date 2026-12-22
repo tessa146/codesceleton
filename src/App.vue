@@ -60,7 +60,6 @@ header {
   background-color: ivory;
   width: 100%;
   text-align: center;
-  margin: 0.2em 0;
   padding: 0.5em 0;
 }
 
@@ -108,8 +107,11 @@ header h1 {
 .breadcrumbs {
   text-align: left;
   padding: 0.2em 0.7em;
+  color:black;
 }
-
+.breadcrumbs:deep(a){
+  color:navy
+}
 
 </style>
 

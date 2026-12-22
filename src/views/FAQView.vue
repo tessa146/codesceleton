@@ -1,5 +1,4 @@
 <template>
-    <div class="page">
     <header>
         <h1>{{uiLabels.questionsAndAnswers}}</h1>
         <h3> {{uiLabels.answersOnQuestions}}
@@ -25,7 +24,6 @@
         v-on:submitQuestion="submitQuestion"
         />
     </section>
-</div>
 </template>
 
 <script>
@@ -89,10 +87,6 @@
 </script>
 
 <style scoped>
-    .page{ 
-        min-height: 100vh;
-        background: rgb(255, 255, 244);
-    }
     .faq {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));

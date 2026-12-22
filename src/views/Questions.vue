@@ -83,6 +83,9 @@
     @media screen and (max-width:60em){
         .wrapper{
         grid-template-columns: auto;
+        width: 60%;
+        gap: 3em;
+        
     }
     }
 
