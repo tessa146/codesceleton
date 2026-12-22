@@ -1,5 +1,5 @@
 <template>
-        <form>
+        <form v-on:submit.prevent="sendQuestion">
             <div class="chatbox">
                 <div class="chat">
                     <div v-if="nq.trim().length>0" class="contactdetails">
@@ -8,7 +8,7 @@
                     </div>
                     <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
                 </div>
-                <button id="sendquestion" v-on:click="sendQuestion" :class="{active:allFieldsFilled}">
+                <button type="submit" id="sendquestion" :class="{active:allFieldsFilled}">
                 ↑
                 </button>
             </div>
@@ -133,6 +133,7 @@
         margin-left: 0.5em;
         margin-right: 0.5em;
     }
+    /*gör knappen rosa när alla fält är ifyllda, då allFieldsFilled activeras*/
     #sendquestion.active{
         background-color: hotpink;
         color:black;
