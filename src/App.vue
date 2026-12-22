@@ -60,7 +60,6 @@ header {
   background-color: ivory;
   width: 100%;
   text-align: center;
-  margin: 0.2em 0;
   padding: 0.5em 0;
 }
 
