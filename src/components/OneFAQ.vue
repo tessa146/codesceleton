@@ -26,7 +26,7 @@ export default {
     }
     .question {
         padding: 0.6em 0.6em;
-        background: linear-gradient(90deg, #B3E5F5, rgb(255, 212, 133), #F0EEC2);
+        background-color: beige;
     }
     .answer{
         padding: 0.2em 0.6em;
