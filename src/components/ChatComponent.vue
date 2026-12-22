@@ -54,6 +54,7 @@
         /*background-color: beige;*/
         padding: 1em 2em;
         gap: 1em;
+        background-color: ivory;
             }
     .chatbox { /* chattruta + knapp*/
         display: flex;
