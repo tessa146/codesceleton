@@ -60,6 +60,7 @@
     import ProgramData from '/src/components/ProgramDataComponent.vue'
     import ProgramSelector from '/src/components/ProgramSelector.vue'
     import engProgramData from '../../server/data/eng_data/eng_program_data.json'
+    import graphColors from '../../server/data/graph_colors.json'
    
     const socket=io("localhost:3000");
 
@@ -101,7 +102,6 @@
             //berättar att ngn vill ha rankningsinfo
             socket.emit('rankingViewOpened');
             }
-            console.log(this.rankedPrograms);
 
             window.addEventListener("resize", this.toggleWideScreen);
         },
@@ -119,10 +119,7 @@
                     data: engProgramData[programCode],
                     nameinfo: this.uiLabels.program_nameinfo[programCode],
                     description: this.uiLabels.program_description[programCode],
-
-                    code: programCode,
-                    studyPlanLink:engProgramData[programCode].study_plan,
-                    programLink: engProgramData[programCode].course_website
+                    colors: graphColors
                 }
             },
             replaceProgram(newCode){//tar emot det program man klickat på i ProgramSelector och 

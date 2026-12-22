@@ -39,6 +39,7 @@ prototype of the Data object/class
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 ***********************************************/
 
+//---------- Funktioner för att matcha användare med program-----------------
 Data.prototype.loadJSON = function(file){
   const ans = JSON.parse(readFileSync(new URL(`./data/${file}`, import.meta.url), "utf8"));
   console.log("file successfully loaded!");
@@ -100,7 +101,7 @@ Data.prototype.match_programs = function(likes, dislikes){
   this.fill_best_match(program_data);
   this.find_best_match(program_data, likes, dislikes);
 }
-
+//----------------------------------------------------------------
 
 
 Data.prototype.pollExists = function (pollId) {

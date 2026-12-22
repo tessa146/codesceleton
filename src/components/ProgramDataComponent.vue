@@ -21,9 +21,9 @@
         <div class="oneSubject"
          v-for="[subject, amount] of Object.entries(programData.data.classifications)">
                 
-            <div v-if="amount*100 > 4" class="coloredBox" :style="{height: amount*this.subjectBoxSize + 'px', margin: 5 + 'pt'}"></div>
+            <div v-if="amount*100 > 4" class="coloredBox" :style="{height: amount*this.subjectBoxSize + 'px', backgroundColor: programData.colors[subject]}"></div>
 
-            <div v-else class="coloredBox" :style="{height: 0.04*subjectBoxSize + 'px', margin: 5 + 'pt'}"></div>
+            <div v-else class="coloredBox" :style="{height: 0.04*subjectBoxSize + 'px', backgroundColor: programData.colors[subject]}"></div>
 
             <div class="subjectText">
                 {{ uiLabels.classification_labels[subject] }} {{ Math.round(amount*100) }}%
@@ -148,9 +148,9 @@ h3{
     grid-auto-columns: 1fr 1fr;
 }
 
-.coloredBox{
+.coloredBox{ 
     grid-column: 1/span 1;
-    background-color: hotpink;
+    margin: 3pt 5pt 3pt 10pt; /*mer utrymme till vänster och mindre uppåt och neråt*/
 }
 
 .subjectText{
