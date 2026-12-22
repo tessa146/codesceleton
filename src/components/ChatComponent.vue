@@ -8,7 +8,7 @@
                     </div>
                     <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
                 </div>
-                <button id="sendquestion" v-on:click="sendQuestion">
+                <button id="sendquestion" v-on:click="sendQuestion" :class="{active:allFieldsFilled}">
                 ↑
                 </button>
             </div>
@@ -43,6 +43,17 @@
             this.nq = '';
             this.qc = false;
         }
+    },
+    computed:{
+        allFieldsFilled(){
+            return (
+            this.nq.trim().length>0 &&
+            this.n.trim().length>0 &&
+            this.em.trim().length>0
+            )
+           
+        }
+
     }
 }
 </script>
@@ -121,5 +132,10 @@
         border: none;
         margin-left: 0.5em;
         margin-right: 0.5em;
+    }
+    #sendquestion.active{
+        background-color: hotpink;
+        color:black;
+        cursor:pointer;
     }
 </style>
