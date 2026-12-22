@@ -108,8 +108,11 @@ header h1 {
 .breadcrumbs {
   text-align: left;
   padding: 0.2em 0.7em;
+  color:black;
 }
-
+.breadcrumbs:deep(a){
+  color:navy
+}
 
 </style>
 
