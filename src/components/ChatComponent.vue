@@ -85,9 +85,33 @@
     
     .consent {
         width: 10em;
-        font-size: 0.8em
+        font-size: 0.8em;
+        display:flex;
+        align-items: center;
         }
+    input[type="checkbox"]{
+        appearance:none;
+        -webkit-appearance: none;
+        width: 1.1rem;
+        height: 1.1rem;
+        border: 2px solid black;
+        border-radius: 4px;
+        cursor: pointer;
+        display: inline-grid;
+        place-content: center;
+        flex-shrink: 0;
+    }
     
+   input[type=checkbox]:checked {
+    background-color: hotpink;
+}
+
+    input[type=checkbox]:checked::after {
+    content: "✓";
+    color: black;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
     #sendquestion {
         align-items: center;
         justify-content: center;
