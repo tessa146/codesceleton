@@ -164,6 +164,7 @@ header, nav, footer{
     grid-template-columns: 100% 100% 100%;
     overflow-x: scroll;
     scroll-snap-type: x mandatory;
+    padding-bottom: 3em;
 }
 </style>
 
