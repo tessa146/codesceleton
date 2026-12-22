@@ -186,6 +186,13 @@ h3{
 }
 #masters{
     flex-grow:1;
+    padding: 0.7em;
+
+}
+
+#masters ul{
+    padding-left: 2em;
+    padding-right: 2em;
 }
 .pinkPlus{
     color: hotpink;
