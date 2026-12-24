@@ -100,7 +100,7 @@
             background-color:hotpink;
         }
         .selectedBox{
-            border:3px solid black;
+            border:5px solid black;
             opacity: 0.75;
         }
 
