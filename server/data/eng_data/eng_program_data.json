@@ -341,9 +341,153 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=f39d9938-4ed2-43b0-9c80-507764827e7f",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-kemiteknik",
-    "masters":["k_pharmaceut","k_material"]
+    "masters": [
+      "k_pharmaceut",
+      "k_material"
+    ],
+    "subject_courses": {
+      "Kemi": [
+        {
+          "id": "1KB103",
+          "credits": 10
+        },
+        {
+          "id": "1KB208",
+          "credits": 10
+        },
+        {
+          "id": "1KB016",
+          "credits": 10
+        },
+        {
+          "id": "1KB410",
+          "credits": 10
+        },
+        {
+          "id": "1KB203",
+          "credits": 5
+        },
+        {
+          "id": "1KB057",
+          "credits": 5
+        },
+        {
+          "id": "1KB408",
+          "credits": 5
+        },
+        {
+          "id": "1KB308",
+          "credits": 10
+        },
+        {
+          "id": "1KB501",
+          "credits": 5
+        },
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1KB058",
+          "credits": 10
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1KB103",
+          "credits": 10
+        },
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1FA104",
+          "credits": 5
+        },
+        {
+          "id": "1KB208",
+          "credits": 10
+        },
+        {
+          "id": "1KB410",
+          "credits": 10
+        },
+        {
+          "id": "1KB203",
+          "credits": 5
+        },
+        {
+          "id": "1KB501",
+          "credits": 5
+        },
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1KB290",
+          "credits": 30
+        },
+        {
+          "id": "1KB710",
+          "credits": 10
+        }
+      ],
+      "Datavetenskap": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA350",
+          "credits": 5
+        },
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MS005",
+          "credits": 5
+        },
+        {
+          "id": "1MA016",
+          "credits": 10
+        },
+        {
+          "id": "1MA010",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA104",
+          "credits": 5
+        }
+      ],
+      "Biologi": [
+        {
+          "id": "1KB408",
+          "credits": 5
+        }
+      ]
+    }
   },
-
   "TES2Y": {
     "nickname": "ES",
     "courses": [
@@ -645,9 +789,144 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10067",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-energisystem",
-    "masters":["es_options"]
+    "masters": [
+      "es_options"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1FA527",
+          "credits": 5
+        },
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA102",
+          "credits": 5
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1EL016",
+          "credits": 5
+        },
+        {
+          "id": "1EL004",
+          "credits": 5
+        },
+        {
+          "id": "1FA540",
+          "credits": 5
+        },
+        {
+          "id": "1TE655",
+          "credits": 5
+        },
+        {
+          "id": "1FA311",
+          "credits": 15
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MA090",
+          "credits": 5
+        },
+        {
+          "id": "1MA016",
+          "credits": 10
+        }
+      ],
+      "System i teknik och samhälle": [
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1TE655",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA527",
+          "credits": 5
+        },
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA102",
+          "credits": 5
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1FA540",
+          "credits": 5
+        }
+      ],
+      "Energiteknik": [
+        {
+          "id": "1EL004",
+          "credits": 5
+        }
+      ]
+    }
   },
-
   "TIT2Y": {
     "nickname": "IT",
     "courses": [
@@ -987,7 +1266,7 @@
       }
     ],
     "classifications": {
-     "Industriell teknik": 0.02,
+      "Industriell teknik": 0.02,
       "Matematik": 0.17,
       "Datavetenskap": 0.24,
       "Teknik": 0.55,
@@ -1000,9 +1279,150 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10068",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-informationsteknologi",
-    "masters":["it_dataanalysis","it_computersystems","it_embeddedsystems","it_human","it_software"]
+    "masters": [
+      "it_dataanalysis",
+      "it_computersystems",
+      "it_embeddedsystems",
+      "it_human",
+      "it_software"
+    ],
+    "subject_courses": {
+      "Industriell teknik": [
+        {
+          "id": "1TE743",
+          "credits": 5
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA348",
+          "credits": 5
+        },
+        {
+          "id": "1MA350",
+          "credits": 5
+        },
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA017",
+          "credits": 5
+        },
+        {
+          "id": "1MS321",
+          "credits": 5
+        },
+        {
+          "id": "1TD403",
+          "credits": 5
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        }
+      ],
+      "Datavetenskap": [
+        {
+          "id": "1DT051",
+          "credits": 10
+        },
+        {
+          "id": "1DL201",
+          "credits": 20
+        },
+        {
+          "id": "1DT093",
+          "credits": 10
+        },
+        {
+          "id": "1DL221",
+          "credits": 20
+        },
+        {
+          "id": "1MD034",
+          "credits": 5
+        },
+        {
+          "id": "1TD403",
+          "credits": 5
+        },
+        {
+          "id": "1DL305",
+          "credits": 5
+        },
+        {
+          "id": "1DL034",
+          "credits": 5
+        },
+        {
+          "id": "1DT003",
+          "credits": 20
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1DT051",
+          "credits": 10
+        },
+        {
+          "id": "1DL201",
+          "credits": 20
+        },
+        {
+          "id": "1DT093",
+          "credits": 10
+        },
+        {
+          "id": "1DL221",
+          "credits": 20
+        },
+        {
+          "id": "1MD034",
+          "credits": 5
+        },
+        {
+          "id": "1TD403",
+          "credits": 5
+        },
+        {
+          "id": "1DL305",
+          "credits": 5
+        },
+        {
+          "id": "1RT485",
+          "credits": 5
+        },
+        {
+          "id": "1TE717",
+          "credits": 10
+        },
+        {
+          "id": "1DT003",
+          "credits": 20
+        },
+        {
+          "id": "1TE746",
+          "credits": 10
+        },
+        {
+          "id": "1DT350",
+          "credits": 15
+        },
+        {
+          "id": "1DT960",
+          "credits": 30
+        }
+      ],
+      "Människa-datorinteraktion": [
+        {
+          "id": "1MD034",
+          "credits": 5
+        }
+      ]
+    }
   },
-
   "TEL2Y": {
     "nickname": "E",
     "courses": [
@@ -1442,9 +1862,160 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10066",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-elektroteknik",
-    "masters":["e_options"]
+    "masters": [
+      "e_options"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1TE705",
+          "credits": 5
+        },
+        {
+          "id": "1TE704",
+          "credits": 5
+        },
+        {
+          "id": "1TE667",
+          "credits": 5
+        },
+        {
+          "id": "1TE668",
+          "credits": 15
+        },
+        {
+          "id": "1TE669",
+          "credits": 10
+        },
+        {
+          "id": "1TE770",
+          "credits": 10
+        },
+        {
+          "id": "1TE771",
+          "credits": 5
+        },
+        {
+          "id": "1EL995",
+          "credits": 5
+        },
+        {
+          "id": "1TE791",
+          "credits": 5
+        },
+        {
+          "id": "1TE301",
+          "credits": 5
+        },
+        {
+          "id": "1TE689",
+          "credits": 5
+        },
+        {
+          "id": "1TE300",
+          "credits": 5
+        },
+        {
+          "id": "1TE670",
+          "credits": 5
+        },
+        {
+          "id": "1FA104",
+          "credits": 5
+        },
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1FA527",
+          "credits": 5
+        },
+        {
+          "id": "1TE708",
+          "credits": 15
+        },
+        {
+          "id": "1TE706",
+          "credits": 30
+        }
+      ],
+      "Industriell teknik": [
+        {
+          "id": "1TE743",
+          "credits": 5
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MA090",
+          "credits": 5
+        },
+        {
+          "id": "1MS005",
+          "credits": 5
+        },
+        {
+          "id": "1MA016",
+          "credits": 10
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA104",
+          "credits": 5
+        },
+        {
+          "id": "1FA527",
+          "credits": 5
+        },
+        {
+          "id": "1FA522",
+          "credits": 5
+        }
+      ],
+      "System i teknik och samhälle": [
+        {
+          "id": "1RT490",
+          "credits": 5
+        }
+      ]
+    }
   },
-
   "TMB2Y": {
     "nickname": "X",
     "courses": [
@@ -2164,9 +2735,324 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=4bfbfcf7-c6eb-40c5-9124-6730b6ede86c",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-molekylar-bioteknik",
-    "masters": ["x_biotech","x_bioinformatics","x_biophysics"]
+    "masters": [
+      "x_biotech",
+      "x_bioinformatics",
+      "x_biophysics"
+    ],
+    "subject_courses": {
+      "Biologi": [
+        {
+          "id": "1MB205",
+          "credits": 15
+        },
+        {
+          "id": "1MB405",
+          "credits": 15
+        },
+        {
+          "id": "1MB112",
+          "credits": 10
+        },
+        {
+          "id": "1MB102",
+          "credits": 15
+        },
+        {
+          "id": "1KB426",
+          "credits": 5
+        },
+        {
+          "id": "1MB203",
+          "credits": 5
+        },
+        {
+          "id": "1MB204",
+          "credits": 5
+        },
+        {
+          "id": "1MB311",
+          "credits": 5
+        },
+        {
+          "id": "1MB335",
+          "credits": 10
+        },
+        {
+          "id": "1MB381",
+          "credits": 10
+        }
+      ],
+      "Datavetenskap": [
+        {
+          "id": "1DL301",
+          "credits": 5
+        },
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD722",
+          "credits": 5
+        },
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1DL481",
+          "credits": 5
+        },
+        {
+          "id": "1DL034",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1DL301",
+          "credits": 5
+        },
+        {
+          "id": "1MB519",
+          "credits": 15
+        },
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD722",
+          "credits": 5
+        },
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1FA104",
+          "credits": 5
+        },
+        {
+          "id": "1RT495",
+          "credits": 5
+        },
+        {
+          "id": "1TE061",
+          "credits": 5
+        },
+        {
+          "id": "1TE698",
+          "credits": 5
+        },
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1MB112",
+          "credits": 10
+        },
+        {
+          "id": "1KB473",
+          "credits": 10
+        },
+        {
+          "id": "1MB102",
+          "credits": 15
+        },
+        {
+          "id": "1KB426",
+          "credits": 5
+        },
+        {
+          "id": "1MB204",
+          "credits": 5
+        },
+        {
+          "id": "1MB311",
+          "credits": 5
+        },
+        {
+          "id": "1FA533",
+          "credits": 5
+        },
+        {
+          "id": "1MB335",
+          "credits": 10
+        },
+        {
+          "id": "1MB332",
+          "credits": 15
+        },
+        {
+          "id": "1KB769",
+          "credits": 15
+        },
+        {
+          "id": "1MB518",
+          "credits": 15
+        },
+        {
+          "id": "1MB930",
+          "credits": 30
+        },
+        {
+          "id": "1TV451",
+          "credits": 5
+        },
+        {
+          "id": "1RT002",
+          "credits": 5
+        },
+        {
+          "id": "1MB773",
+          "credits": 10
+        },
+        {
+          "id": "1MB774",
+          "credits": 15
+        },
+        {
+          "id": "1MB775",
+          "credits": 20
+        }
+      ],
+      "Bioinformatik": [
+        {
+          "id": "1MB519",
+          "credits": 15
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MA090",
+          "credits": 5
+        },
+        {
+          "id": "1MS005",
+          "credits": 5
+        },
+        {
+          "id": "1MA016",
+          "credits": 10
+        }
+      ],
+      "Industriell teknik": [
+        {
+          "id": "1TE743",
+          "credits": 5
+        },
+        {
+          "id": "1TE061",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA104",
+          "credits": 5
+        },
+        {
+          "id": "1FA533",
+          "credits": 5
+        }
+      ],
+      "Inbyggda system": [
+        {
+          "id": "1RT495",
+          "credits": 5
+        }
+      ],
+      "Kemi": [
+        {
+          "id": "1KB425",
+          "credits": 15
+        },
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1KB018",
+          "credits": 10
+        },
+        {
+          "id": "1KB473",
+          "credits": 10
+        },
+        {
+          "id": "1KB426",
+          "credits": 5
+        },
+        {
+          "id": "1KB769",
+          "credits": 15
+        }
+      ],
+      "Materialteknik": [
+        {
+          "id": "1TE698",
+          "credits": 5
+        }
+      ],
+      "Biofysik": [
+        {
+          "id": "1MB518",
+          "credits": 15
+        }
+      ],
+      "Vattenteknik": [
+        {
+          "id": "1TV451",
+          "credits": 5
+        }
+      ],
+      "Företagsekonomi": [
+        {
+          "id": "2FE030",
+          "credits": 5
+        }
+      ]
+    }
   },
-
   "TST2Y": {
     "nickname": "STS",
     "courses": [
@@ -2528,7 +3414,7 @@
       }
     ],
     "classifications": {
-       "Datavetenskap": 0.05,
+      "Datavetenskap": 0.05,
       "Teknik": 0.32,
       "Matematik": 0.25,
       "Fysik": 0.01,
@@ -2549,9 +3435,193 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10071",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-system-teknik-och-samhalle",
-    "masters":["sts_es","sts_it"]
+    "masters": [
+      "sts_es",
+      "sts_it"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1DL042",
+          "credits": 10
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1FA104",
+          "credits": 5
+        },
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1DL042",
+          "credits": 10
+        },
+        {
+          "id": "1MS926",
+          "credits": 5
+        },
+        {
+          "id": "1EL781",
+          "credits": 10
+        },
+        {
+          "id": "1TE702",
+          "credits": 5
+        },
+        {
+          "id": "1RT155",
+          "credits": 5
+        },
+        {
+          "id": "1RT317",
+          "credits": 5
+        },
+        {
+          "id": "1TE865",
+          "credits": 30
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA350",
+          "credits": 5
+        },
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA017",
+          "credits": 5
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MS005",
+          "credits": 5
+        },
+        {
+          "id": "1MA010",
+          "credits": 5
+        },
+        {
+          "id": "1MS926",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA104",
+          "credits": 5
+        }
+      ],
+      "System i teknik och samhälle": [
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1MS926",
+          "credits": 5
+        },
+        {
+          "id": "1EL781",
+          "credits": 10
+        },
+        {
+          "id": "2FE021",
+          "credits": 15
+        },
+        {
+          "id": "1TE702",
+          "credits": 5
+        },
+        {
+          "id": "2EH501",
+          "credits": 15
+        },
+        {
+          "id": "1RT155",
+          "credits": 5
+        },
+        {
+          "id": "5FT056",
+          "credits": 5
+        },
+        {
+          "id": "5LH650",
+          "credits": 10
+        },
+        {
+          "id": "1RT317",
+          "credits": 5
+        }
+      ],
+      "Idéhistoria": [
+        {
+          "id": "1EL781",
+          "credits": 10
+        },
+        {
+          "id": "5LH650",
+          "credits": 10
+        }
+      ],
+      "Företagsekonomi": [
+        {
+          "id": "2FE021",
+          "credits": 15
+        }
+      ],
+      "Ekonomisk historia": [
+        {
+          "id": "2EH501",
+          "credits": 15
+        }
+      ],
+      "Samhällsgeografi": [
+        {
+          "id": "2EH501",
+          "credits": 15
+        }
+      ],
+      "Teoretisk filosofi": [
+        {
+          "id": "5FT056",
+          "credits": 5
+        }
+      ]
+    }
   },
-
   "TTF2Y": {
     "nickname": "F",
     "courses": [
@@ -3718,9 +4788,478 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10072",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik",
-    "masters":["f_computational","f_electrification","f_sustainable","f_embeddedsystems","f_appliedphysics"]
+    "masters": [
+      "f_computational",
+      "f_electrification",
+      "f_sustainable",
+      "f_embeddedsystems",
+      "f_appliedphysics"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1TD396",
+          "credits": 5
+        },
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD722",
+          "credits": 5
+        },
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1RT705",
+          "credits": 5
+        },
+        {
+          "id": "1TD184",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1TD354",
+          "credits": 5
+        },
+        {
+          "id": "1TD056",
+          "credits": 5
+        },
+        {
+          "id": "1TD343",
+          "credits": 5
+        },
+        {
+          "id": "1TD452",
+          "credits": 5
+        },
+        {
+          "id": "1TD316",
+          "credits": 15
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1TD396",
+          "credits": 5
+        },
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD722",
+          "credits": 5
+        },
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1TS327",
+          "credits": 5
+        },
+        {
+          "id": "1RT705",
+          "credits": 5
+        },
+        {
+          "id": "1TD184",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1TE765",
+          "credits": 5
+        },
+        {
+          "id": "1TE766",
+          "credits": 5
+        },
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1FA527",
+          "credits": 5
+        },
+        {
+          "id": "1TE651",
+          "credits": 10
+        },
+        {
+          "id": "1RT495",
+          "credits": 5
+        },
+        {
+          "id": "1TE626",
+          "credits": 5
+        },
+        {
+          "id": "1EL021",
+          "credits": 5
+        },
+        {
+          "id": "1TE039",
+          "credits": 5
+        },
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1TE028",
+          "credits": 10
+        },
+        {
+          "id": "1TD354",
+          "credits": 5
+        },
+        {
+          "id": "1TE754",
+          "credits": 10
+        },
+        {
+          "id": "1FA252",
+          "credits": 5
+        },
+        {
+          "id": "1FA404",
+          "credits": 5
+        },
+        {
+          "id": "1TD056",
+          "credits": 5
+        },
+        {
+          "id": "1TE721",
+          "credits": 15
+        },
+        {
+          "id": "1FA026",
+          "credits": 5
+        },
+        {
+          "id": "1TM013",
+          "credits": 5
+        },
+        {
+          "id": "1EL002",
+          "credits": 5
+        },
+        {
+          "id": "1TE609",
+          "credits": 5
+        },
+        {
+          "id": "1TE720",
+          "credits": 5
+        },
+        {
+          "id": "1TM044",
+          "credits": 5
+        },
+        {
+          "id": "1TE624",
+          "credits": 5
+        },
+        {
+          "id": "1TD343",
+          "credits": 5
+        },
+        {
+          "id": "1TE623",
+          "credits": 5
+        },
+        {
+          "id": "1TE661",
+          "credits": 5
+        },
+        {
+          "id": "1TM035",
+          "credits": 5
+        },
+        {
+          "id": "1TM043",
+          "credits": 5
+        },
+        {
+          "id": "1TE664",
+          "credits": 15
+        },
+        {
+          "id": "1TM012",
+          "credits": 5
+        },
+        {
+          "id": "1GV214",
+          "credits": 5
+        },
+        {
+          "id": "1TD316",
+          "credits": 15
+        },
+        {
+          "id": "1FA495",
+          "credits": 15
+        },
+        {
+          "id": "1FA457",
+          "credits": 5
+        },
+        {
+          "id": "1GV350",
+          "credits": 15
+        },
+        {
+          "id": "1EL996",
+          "credits": 15
+        },
+        {
+          "id": "1TE864",
+          "credits": 30
+        }
+      ],
+      "Dataanalys": [
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1RT705",
+          "credits": 5
+        },
+        {
+          "id": "1TD184",
+          "credits": 5
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1RT705",
+          "credits": 5
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MA090",
+          "credits": 5
+        },
+        {
+          "id": "1MS029",
+          "credits": 5
+        },
+        {
+          "id": "1FA121",
+          "credits": 5
+        },
+        {
+          "id": "1MA360",
+          "credits": 10
+        },
+        {
+          "id": "1MA361",
+          "credits": 10
+        },
+        {
+          "id": "1MA356",
+          "credits": 5
+        },
+        {
+          "id": "1TD343",
+          "credits": 5
+        },
+        {
+          "id": "1TD452",
+          "credits": 5
+        }
+      ],
+      "Industriell teknik": [
+        {
+          "id": "1TS327",
+          "credits": 5
+        }
+      ],
+      "Tillämpad beräkningsvetenskap": [
+        {
+          "id": "1TD184",
+          "credits": 5
+        },
+        {
+          "id": "1TD354",
+          "credits": 5
+        },
+        {
+          "id": "1TD056",
+          "credits": 5
+        }
+      ],
+      "Elektroteknik": [
+        {
+          "id": "1TE765",
+          "credits": 5
+        },
+        {
+          "id": "1TE766",
+          "credits": 5
+        }
+      ],
+      "Förnybar elproduktion": [
+        {
+          "id": "1TE765",
+          "credits": 5
+        },
+        {
+          "id": "1TE766",
+          "credits": 5
+        },
+        {
+          "id": "1EL021",
+          "credits": 5
+        },
+        {
+          "id": "1TE028",
+          "credits": 10
+        },
+        {
+          "id": "1TE754",
+          "credits": 10
+        }
+      ],
+      "System i teknik och samhälle": [
+        {
+          "id": "1RT490",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA527",
+          "credits": 5
+        },
+        {
+          "id": "1FA522",
+          "credits": 5
+        },
+        {
+          "id": "1TE626",
+          "credits": 5
+        },
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1FA121",
+          "credits": 5
+        },
+        {
+          "id": "1FA252",
+          "credits": 5
+        },
+        {
+          "id": "1FA346",
+          "credits": 5
+        },
+        {
+          "id": "1FA140",
+          "credits": 5
+        },
+        {
+          "id": "1FA404",
+          "credits": 5
+        },
+        {
+          "id": "1FA352",
+          "credits": 10
+        },
+        {
+          "id": "1FA026",
+          "credits": 5
+        },
+        {
+          "id": "1TM013",
+          "credits": 5
+        },
+        {
+          "id": "1EL002",
+          "credits": 5
+        },
+        {
+          "id": "1TM044",
+          "credits": 5
+        },
+        {
+          "id": "1FA535",
+          "credits": 10
+        },
+        {
+          "id": "1TM035",
+          "credits": 5
+        },
+        {
+          "id": "1TM043",
+          "credits": 5
+        },
+        {
+          "id": "1FA457",
+          "credits": 5
+        }
+      ],
+      "Inbyggda system": [
+        {
+          "id": "1RT495",
+          "credits": 5
+        }
+      ],
+      "Kvantteknologi": [
+        {
+          "id": "1TE039",
+          "credits": 5
+        },
+        {
+          "id": "1FA352",
+          "credits": 10
+        }
+      ],
+      "Energiteknik": [
+        {
+          "id": "1TE028",
+          "credits": 10
+        }
+      ]
+    }
   },
-  
   "TMV2Y": {
     "nickname": "W",
     "courses": [
@@ -4107,10 +5646,193 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10070",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-miljo-och-vattenteknik",
-    "masters":["w_resources","w_geotechnic","w_wastewater","w_air","w_business","w_modelling"
-  ]
+    "masters": [
+      "w_resources",
+      "w_geotechnic",
+      "w_wastewater",
+      "w_air",
+      "w_business",
+      "w_modelling"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA102",
+          "credits": 5
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1TV024",
+          "credits": 5
+        },
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1RT242",
+          "credits": 5
+        },
+        {
+          "id": "1TV000",
+          "credits": 10
+        },
+        {
+          "id": "1TV021",
+          "credits": 5
+        },
+        {
+          "id": "1KB100",
+          "credits": 5
+        },
+        {
+          "id": "1TV015",
+          "credits": 15
+        },
+        {
+          "id": "1TV017",
+          "credits": 15
+        },
+        {
+          "id": "1TV962",
+          "credits": 30
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA017",
+          "credits": 5
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MA090",
+          "credits": 5
+        },
+        {
+          "id": "1MS005",
+          "credits": 5
+        }
+      ],
+      "System i teknik och samhälle": [
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1RT242",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA102",
+          "credits": 5
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1TV024",
+          "credits": 5
+        },
+        {
+          "id": "1TV015",
+          "credits": 15
+        }
+      ],
+      "Geovetenskap": [
+        {
+          "id": "1TV024",
+          "credits": 5
+        },
+        {
+          "id": "1TV000",
+          "credits": 10
+        },
+        {
+          "id": "1TV021",
+          "credits": 5
+        },
+        {
+          "id": "1TV015",
+          "credits": 15
+        }
+      ],
+      "Kemi": [
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1KB018",
+          "credits": 10
+        },
+        {
+          "id": "1KB301",
+          "credits": 5
+        },
+        {
+          "id": "1KB100",
+          "credits": 5
+        }
+      ],
+      "Biologi": [
+        {
+          "id": "1TV021",
+          "credits": 5
+        }
+      ]
+    }
   },
-  
   "TIE2Y": {
     "nickname": "INDEK",
     "courses": [
@@ -4879,9 +6601,355 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=aec2f35d-04f4-4a33-9a54-44d67d940e26",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-industriell-ekonomi",
-    "masters":["indek_innovation","indek_digitalisation"]
+    "masters": [
+      "indek_innovation",
+      "indek_digitalisation"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1DL301",
+          "credits": 5
+        },
+        {
+          "id": "1DL210",
+          "credits": 5
+        },
+        {
+          "id": "1DL360",
+          "credits": 5
+        },
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1DL400",
+          "credits": 5
+        },
+        {
+          "id": "1TD169",
+          "credits": 5
+        },
+        {
+          "id": "1TD184",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1DT118",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1DL042",
+          "credits": 10
+        },
+        {
+          "id": "1TS321",
+          "credits": 5
+        }
+      ],
+      "System i teknik och samhälle": [
+        {
+          "id": "1DL301",
+          "credits": 5
+        },
+        {
+          "id": "1RT490",
+          "credits": 5
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1DL301",
+          "credits": 5
+        },
+        {
+          "id": "1DL210",
+          "credits": 5
+        },
+        {
+          "id": "1TS325",
+          "credits": 5
+        },
+        {
+          "id": "1DL360",
+          "credits": 5
+        },
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1DL400",
+          "credits": 5
+        },
+        {
+          "id": "1TD169",
+          "credits": 5
+        },
+        {
+          "id": "1TD184",
+          "credits": 5
+        },
+        {
+          "id": "1TD352",
+          "credits": 5
+        },
+        {
+          "id": "1DT118",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1TS328",
+          "credits": 5
+        },
+        {
+          "id": "1FA104",
+          "credits": 5
+        },
+        {
+          "id": "1RT490",
+          "credits": 5
+        },
+        {
+          "id": "1TS363",
+          "credits": 5
+        },
+        {
+          "id": "1TS301",
+          "credits": 15
+        },
+        {
+          "id": "1TS302",
+          "credits": 5
+        },
+        {
+          "id": "1TS303",
+          "credits": 5
+        },
+        {
+          "id": "1DL042",
+          "credits": 10
+        },
+        {
+          "id": "1TS318",
+          "credits": 10
+        },
+        {
+          "id": "1EL007",
+          "credits": 5
+        },
+        {
+          "id": "1TE717",
+          "credits": 10
+        },
+        {
+          "id": "1TS320",
+          "credits": 5
+        },
+        {
+          "id": "1TS330",
+          "credits": 15
+        },
+        {
+          "id": "1TS368",
+          "credits": 5
+        },
+        {
+          "id": "1TS332",
+          "credits": 15
+        },
+        {
+          "id": "1TS340",
+          "credits": 5
+        },
+        {
+          "id": "1TS341",
+          "credits": 5
+        },
+        {
+          "id": "1TE763",
+          "credits": 10
+        },
+        {
+          "id": "1TS321",
+          "credits": 5
+        },
+        {
+          "id": "1TS342",
+          "credits": 5
+        },
+        {
+          "id": "1TE742",
+          "credits": 5
+        },
+        {
+          "id": "1TS360",
+          "credits": 5
+        },
+        {
+          "id": "1TS364",
+          "credits": 10
+        },
+        {
+          "id": "1TS352",
+          "credits": 10
+        },
+        {
+          "id": "1TS354",
+          "credits": 30
+        },
+        {
+          "id": "1TS355",
+          "credits": 5
+        }
+      ],
+      "Bioinformatik": [
+        {
+          "id": "1TS325",
+          "credits": 5
+        }
+      ],
+      "Industriell teknik": [
+        {
+          "id": "1TS325",
+          "credits": 5
+        },
+        {
+          "id": "1TS328",
+          "credits": 5
+        },
+        {
+          "id": "1TS363",
+          "credits": 5
+        },
+        {
+          "id": "1TS341",
+          "credits": 5
+        },
+        {
+          "id": "1TE763",
+          "credits": 10
+        },
+        {
+          "id": "1TS321",
+          "credits": 5
+        },
+        {
+          "id": "1TS342",
+          "credits": 5
+        },
+        {
+          "id": "1TS311",
+          "credits": 5
+        },
+        {
+          "id": "1TE742",
+          "credits": 5
+        },
+        {
+          "id": "1TE735",
+          "credits": 5
+        },
+        {
+          "id": "1TE051",
+          "credits": 5
+        },
+        {
+          "id": "1TS360",
+          "credits": 5
+        }
+      ],
+      "Dataanalys": [
+        {
+          "id": "1DL360",
+          "credits": 5
+        },
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1DL400",
+          "credits": 5
+        },
+        {
+          "id": "1TD169",
+          "credits": 5
+        },
+        {
+          "id": "1TD184",
+          "credits": 5
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1RT700",
+          "credits": 5
+        },
+        {
+          "id": "1MA350",
+          "credits": 5
+        },
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA017",
+          "credits": 5
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MS005",
+          "credits": 5
+        },
+        {
+          "id": "1MA010",
+          "credits": 5
+        }
+      ],
+      "Tillämpad beräkningsvetenskap": [
+        {
+          "id": "1TD169",
+          "credits": 5
+        },
+        {
+          "id": "1TD184",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA104",
+          "credits": 5
+        }
+      ]
+    }
   },
-  
   "TTM2Y": {
     "nickname": "Q",
     "courses": [
@@ -5401,9 +7469,242 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=10073",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-fysik-med-materialvetenskap",
-    "masters":["q_options"]
+    "masters": [
+      "q_options"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA102",
+          "credits": 5
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1KB211",
+          "credits": 5
+        },
+        {
+          "id": "1KB210",
+          "credits": 10
+        },
+        {
+          "id": "1KB501",
+          "credits": 5
+        },
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1TM143",
+          "credits": 5
+        },
+        {
+          "id": "1TM144",
+          "credits": 5
+        },
+        {
+          "id": "1TM146",
+          "credits": 5
+        },
+        {
+          "id": "1KB260",
+          "credits": 5
+        },
+        {
+          "id": "1TM006",
+          "credits": 5
+        },
+        {
+          "id": "1TG300",
+          "credits": 5
+        },
+        {
+          "id": "1TE610",
+          "credits": 5
+        },
+        {
+          "id": "1FA513",
+          "credits": 5
+        },
+        {
+          "id": "1KB201",
+          "credits": 5
+        },
+        {
+          "id": "1TE635",
+          "credits": 10
+        },
+        {
+          "id": "1TM141",
+          "credits": 5
+        },
+        {
+          "id": "1KB282",
+          "credits": 5
+        },
+        {
+          "id": "1TM142",
+          "credits": 5
+        },
+        {
+          "id": "1TM000",
+          "credits": 15
+        },
+        {
+          "id": "1TE860",
+          "credits": 30
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA013",
+          "credits": 10
+        },
+        {
+          "id": "1MA017",
+          "credits": 5
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1TD342",
+          "credits": 5
+        },
+        {
+          "id": "1MA034",
+          "credits": 5
+        },
+        {
+          "id": "1MA090",
+          "credits": 5
+        },
+        {
+          "id": "1MS005",
+          "credits": 5
+        },
+        {
+          "id": "1FA121",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA522",
+          "credits": 5
+        },
+        {
+          "id": "1FA105",
+          "credits": 10
+        },
+        {
+          "id": "1FA102",
+          "credits": 5
+        },
+        {
+          "id": "1FA514",
+          "credits": 5
+        },
+        {
+          "id": "1FA121",
+          "credits": 5
+        },
+        {
+          "id": "1KB260",
+          "credits": 5
+        },
+        {
+          "id": "1TG300",
+          "credits": 5
+        },
+        {
+          "id": "1FA513",
+          "credits": 5
+        },
+        {
+          "id": "1TM142",
+          "credits": 5
+        }
+      ],
+      "Kemi": [
+        {
+          "id": "1KB211",
+          "credits": 5
+        },
+        {
+          "id": "1KB210",
+          "credits": 10
+        },
+        {
+          "id": "1KB501",
+          "credits": 5
+        },
+        {
+          "id": "1KB300",
+          "credits": 5
+        },
+        {
+          "id": "1KB502",
+          "credits": 5
+        },
+        {
+          "id": "1TM143",
+          "credits": 5
+        },
+        {
+          "id": "1TM144",
+          "credits": 5
+        },
+        {
+          "id": "1TM146",
+          "credits": 5
+        },
+        {
+          "id": "1KB260",
+          "credits": 5
+        },
+        {
+          "id": "1KB201",
+          "credits": 5
+        },
+        {
+          "id": "1TM141",
+          "credits": 5
+        },
+        {
+          "id": "1TM142",
+          "credits": 5
+        }
+      ]
+    }
   },
-  
   "TMA2Y": {
     "nickname": "TM",
     "courses": [
@@ -5566,6 +7867,67 @@
     },
     "study_plan": "https://www.uu.se/utbildning/studieplan?query=12fb1388-7c5c-4c8b-9b4f-ac17e43b31d6",
     "course_website": "https://www.uu.se/utbildning/program/civilingenjorsprogrammet-teknisk-matematik",
-    "masters":["tm_dataanalysis","tm_modelling"]
+    "masters": [
+      "tm_dataanalysis",
+      "tm_modelling"
+    ],
+    "subject_courses": {
+      "Datavetenskap": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        }
+      ],
+      "Teknik": [
+        {
+          "id": "1TD433",
+          "credits": 5
+        },
+        {
+          "id": "1MA355",
+          "credits": 5
+        },
+        {
+          "id": "1FA107",
+          "credits": 10
+        }
+      ],
+      "Matematik": [
+        {
+          "id": "1MA348",
+          "credits": 5
+        },
+        {
+          "id": "1MA350",
+          "credits": 5
+        },
+        {
+          "id": "1MA024",
+          "credits": 5
+        },
+        {
+          "id": "1MA032",
+          "credits": 5
+        },
+        {
+          "id": "1MA360",
+          "credits": 10
+        },
+        {
+          "id": "1MA361",
+          "credits": 10
+        },
+        {
+          "id": "1MA355",
+          "credits": 5
+        }
+      ],
+      "Fysik": [
+        {
+          "id": "1FA107",
+          "credits": 10
+        }
+      ]
+    }
   }
 }
