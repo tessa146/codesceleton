@@ -124,6 +124,7 @@
             },
             replaceProgram(newCode){//tar emot det program man klickat på i ProgramSelector och 
                 this.selectedProgramcode[this.activeProgram]=newCode;//this.activeProgram håller koll på vilken kolumn
+                this.activeProgram=null;
             },
             toggleWideScreen: function () {
                 this.wideScreen = window.matchMedia("(width > 60em)").matches;
