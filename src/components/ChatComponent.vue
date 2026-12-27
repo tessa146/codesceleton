@@ -1,5 +1,6 @@
 <template>
         <form v-on:submit.prevent="sendQuestion">
+            <h4> {{uiLabels.askYourQuestion}} </h4>
             <div class="chatbox">
                 <div class="chat">
                     <div v-if="nq.trim().length>0" class="contactdetails">
@@ -8,13 +9,13 @@
                     </div>
                     <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
                 </div>
+                <div class="consent">
+                    <input type="checkbox" id="showquestion" v-model="qc">
+                     <label for="showquestion">{{uiLabels.consentText}}</label>
+                </div>
                 <button type="submit" id="sendquestion" :class="{active:allFieldsFilled}">
-                ↑
+                    ↑
                 </button>
-            </div>
-            <div class="consent">
-              <input type="checkbox" id="showquestion" v-model="qc">
-              <label for="showquestion">{{uiLabels.consentText}}</label>
             </div>
         </form>
 </template>
@@ -60,24 +61,26 @@
 <style scoped>
     form { /* chattruta + knapp + concent*/
         display: flex;
-        justify-content: center;
-        align-items: center;
-        /*background-color: beige;*/
+        flex-direction: column;
         padding: 1em 2em;
-        gap: 1em;
         background-color: ivory;
+
             }
-    .chatbox { /* chattruta + knapp*/
+    .chatbox{
         display: flex;
         flex:1;
+        gap: 1em;
+        width: 100%;
         align-items: center;
-        max-width: 48em;
-        border: 0.1em solid;
-        }
-    .chat {
+        justify-content: center;
+
+    }
+    .chat { /* chattruta*/
         display: flex;
         flex:1;
         flex-direction: column;
+        max-width: 48em;
+        border: 0.1em solid;
         }
 
     input[type="text"], input[type="email"]{
@@ -138,5 +141,8 @@
         background-color: hotpink;
         color:black;
         cursor:pointer;
+    }
+    h4 {
+        margin:0 0 1em 0;
     }
 </style>

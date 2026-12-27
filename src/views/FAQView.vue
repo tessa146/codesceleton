@@ -1,11 +1,17 @@
 <template>
+    <Info v-if="showIntro" v-bind:uiLabels="uiLabels" v-on:close="closeIntro">
+    </Info>
     <header>
+        <div class="headertop">
+        <button type="button" class="primaryButton" v-on:click="showIntro=true">
+            ?
+        </button>
         <h1>{{uiLabels.questionsAndAnswers}}</h1>
+        </div>
         <h3> {{uiLabels.answersOnQuestions}}
             {{ uiLabels.program_nameinfo?.[currentProgramId]?.shortName}} !</h3>
     </header>
     <section>
-        <p>{{uiLabels.othersQuestions}}</p>
         <div class="faq">
             <FAQ
                 v-for="item in filteredQuestions"
@@ -29,6 +35,7 @@
 <script>
     import FAQ from '../components/OneFAQ.vue'
     import Chat from '../components/ChatComponent.vue'
+    import Info from '../components/InfoComponent.vue'
     import faqData from '../../server/data/faq_questions_and_answers.json'
     import io from 'socket.io-client';
     const socket = io("localhost:3000");
@@ -38,12 +45,14 @@
         props: ['uiLabels'],
         components: {
         FAQ,
-        Chat
+        Chat,
+        Info
         },
 
         data: function () {
         return {
-            questions:faqData,
+            questions: faqData,
+            showIntro: true,
             
             }
         },
@@ -61,6 +70,9 @@
             
         },
         created: function () {
+            if (localStorage.getItem('faqIntroSeen') === '1') {
+            this.showIntro = false;
+            }
             socket.on("faqQuestionReceived", function (d) {
                 console.log("Fråga mottagen av klienten:", d);
             });
@@ -70,6 +82,10 @@
             socket.emit("getAnsweredFaqQuestions")
         },
         methods: {
+            closeIntro() {
+                this.showIntro = false;
+                localStorage.setItem('faqIntroSeen', '1');
+            },
             submitQuestion: function (d) {
             socket.emit("addFaqQuestion", {
                 question: d.question,
@@ -87,10 +103,11 @@
 </script>
 
 <style scoped>
+    
     .faq {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        padding: 1em 2em 7em;
+        padding: 1em 2em 10em;
         gap: 1rem;
     }   
     @media screen and (max-width:60em){
@@ -100,6 +117,17 @@
             overflow-y: auto;
                 }
             }
+    .headertop {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;  
+    }
+    .primaryButton{
+        position: absolute;
+        right: 1em;
+        background: transparent;
+        }
     .chat{ /* chattruta + knapp + concent*/
         
         position: fixed;

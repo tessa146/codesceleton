@@ -34,11 +34,15 @@
 
 	"changeLanguage": "Byt till svenska",
 
+  "instructionOne": "1. Ask your question and fill in your contact details below.",
+    "instructionTwo": "2. Get answers from a student directly to your email inbox. Your answer will be received within approximately 2 working days",
+    "instructionThree": "3. If you check the box below, your question may be shown anonymously on the page.",
 	"questionsAndAnswers": "Questions & Answers",
 	"answersOnQuestions": "Have your questions answered by current students in the Master's Programme in ",
 	"othersQuestions": "See answers on others questions below",
+  "askYourQuestion":"Ask your question to a student in the programme",
 	"consentText": "Do not show my question anonymously",
-	"questionText": "Write your questions here",
+	"questionText": "Write your questions here...",
 	"nameInput":"Name",
 	"emailInput":"E-mail",
 

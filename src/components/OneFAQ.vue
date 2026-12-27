@@ -22,7 +22,7 @@ export default {
     .roundedBox {
         overflow: hidden;
         text-align: left;
-        box-shadow: 0 4px 12px rgba(15, 39, 71, 0.14);
+        /*box-shadow: 0 4px 12px rgba(15, 39, 71, 0.14);*/
     }
     .question {
         padding: 0.6em 0.6em;

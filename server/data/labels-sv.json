@@ -34,13 +34,18 @@
 
 	"changeLanguage": "Change to English",
 
+    "instructionOne": "1. Ställ din fråga och fyll i dina kontaktuppgifter längst ner.",
+    "instructionTwo": "2. Få svar av en student direkt till din mail. Vi svarar inom cirka 2 arbetsdagar.",
+    "instructionThree": "3. Om du ger godkännande och fyller i boxen längst ner kan din fråga publiceras anonymt på sidan.",
 	"questionsAndAnswers": "Frågor & svar",
 	"answersOnQuestions": "Få svar på dina frågor från studenter på Civilingenjörsprogrammet i ",
 	"othersQuestions": "Se svaren på frågor som andra har ställt",
+    "askYourQuestion":"Ställ din fråga till en student på programmet",
 	"consentText": "Visa inte min fråga anonymt",
-	"questionText": "Skriv din fråga här",
+	"questionText": "Skriv din fråga här...",
 	"nameInput":"Namn",
 	"emailInput":"E-postadress",
+
 
 	"crumbStart": "Start",
 	"crumbQuiz": "Quiz",
