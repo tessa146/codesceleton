@@ -45,7 +45,8 @@
 	"questionText": "Skriv din fråga här...",
 	"nameInput":"Namn",
 	"emailInput":"E-postadress",
-
+	"confirmationTitle": "Tack för din fråga!",
+	"confirmationText": "Din fråga har skickats. Du kommer att få svar via den mejladress du angav",
 
 	"crumbStart": "Start",
 	"crumbQuiz": "Quiz",

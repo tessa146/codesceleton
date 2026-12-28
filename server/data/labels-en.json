@@ -45,6 +45,8 @@
 	"questionText": "Write your questions here...",
 	"nameInput":"Name",
 	"emailInput":"E-mail",
+	"confirmationTitle": "Thank you for your question!",
+	"confirmationText": "Your question has been submitted. You will receive a reply at the email adress you have provided.",
 
 	"crumbStart": "Start",
 	"crumbQuiz": "Quiz",

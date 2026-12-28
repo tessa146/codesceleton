@@ -1,6 +1,8 @@
 <template>
     <Info v-if="showIntro" v-bind:uiLabels="uiLabels" v-on:close="closeIntro">
     </Info>
+    <Confirmation v-if="showConfirmation" v-bind:uiLabels="uiLabels" v-on:close="showConfirmation = false">
+    </Confirmation>
     <header>
         <div class="headertop">
         <button type="button" class="primaryButton" v-on:click="showIntro=true">
@@ -37,6 +39,7 @@
     import Chat from '../components/ChatComponent.vue'
     import Info from '../components/InfoComponent.vue'
     import faqData from '../../server/data/faq_questions_and_answers.json'
+    import Confirmation from '../components/ConfirmationComponent.vue'
     import io from 'socket.io-client';
     const socket = io("localhost:3000");
 
@@ -46,13 +49,15 @@
         components: {
         FAQ,
         Chat,
-        Info
+        Info,
+        Confirmation
         },
 
         data: function () {
         return {
             questions: faqData,
             showIntro: true,
+            showConfirmation: false
             
             }
         },
@@ -73,8 +78,9 @@
             if (localStorage.getItem('faqIntroSeen') === '1') {
             this.showIntro = false;
             }
-            socket.on("faqQuestionReceived", function (d) {
+            socket.on("faqQuestionReceived", d => { /*pil för att ärva this från omgivningen*/
                 console.log("Fråga mottagen av klienten:", d);
+                this.showConfirmation = true;
             });
              socket.on("answeredFaqQuestionsUpdate", questions => {
                 this.questions = [...faqData, ...questions];
