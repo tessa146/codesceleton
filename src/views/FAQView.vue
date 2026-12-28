@@ -9,7 +9,7 @@
         <h1>{{uiLabels.questionsAndAnswers}}</h1>
         </div>
         <h3> {{uiLabels.answersOnQuestions}}
-            {{ uiLabels.program_nameinfo?.[currentProgramId]?.shortName}} !</h3>
+            {{ uiLabels.program_nameinfo?.[currentProgramId]?.shortName}}!</h3>
     </header>
     <section>
         <div class="faq">

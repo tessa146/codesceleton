@@ -5,7 +5,7 @@
             v-bind:placeholder="answerPlaceholder">  
         </textarea>
         <button class="primaryButton" v-on:click="submitFaqAnswer">{{ buttonText }}</button>
-        <button class="primaryButton" v-if="consent === false"
+        <button class="primaryButton" v-if="consent === true"
             v-on:click="submitFaqAnswer('all')">{{ publishToAllText }}
         </button>
     </div>

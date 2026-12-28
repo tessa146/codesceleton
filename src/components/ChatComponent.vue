@@ -7,7 +7,7 @@
                         <input type="text" id="name" v-model="n" required="required" :placeholder="uiLabels.nameInput">
                         <input type="email" id="e-mail" v-model="em" required="required" :placeholder="uiLabels.emailInput">
                     </div>
-                    <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
+                    <input type="textarea" id="newquestion" maxlength="500" v-model="nq" required="required" :placeholder="uiLabels.questionText">
                 </div>
                 <div class="consent">
                     <input type="checkbox" id="showquestion" v-model="qc">
@@ -83,7 +83,7 @@
         border: 0.1em solid;
         }
 
-    input[type="text"], input[type="email"]{
+    input[type="textarea"], input[type="text"], input[type="email"]{
         box-sizing: border-box;
         width:100%;
         padding: 1em;

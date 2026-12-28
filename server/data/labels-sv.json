@@ -41,7 +41,7 @@
 	"answersOnQuestions": "Få svar på dina frågor från studenter på Civilingenjörsprogrammet i ",
 	"othersQuestions": "Se svaren på frågor som andra har ställt",
     "askYourQuestion":"Ställ din fråga till en student på programmet",
-	"consentText": "Visa inte min fråga anonymt",
+	"consentText": "Jag godkänner att min fråga visas anonymt",
 	"questionText": "Skriv din fråga här...",
 	"nameInput":"Namn",
 	"emailInput":"E-postadress",
@@ -102,51 +102,51 @@
 
 	"program_nameinfo": {
     	"TKT2Y": {
-        	"name": "Civilingenjör i kemiteknik",
+        	"name": "Civilingenjör i Kemiteknik",
         	"shortName": "Kemiteknik"
     	},
     	"TMB2Y": {
-    	    "name": "Civilingenjörsprogrammet i molekylär bioteknik",
-        	"shortName": "Molekylär bioteknik"
+    	    "name": "Civilingenjörsprogrammet i Molekylär Bioteknik",
+        	"shortName": "Molekylär Bioteknik"
 	    },
     	"TTF2Y": {
-        	"name": "Civilingenjörsprogrammet i teknisk fysik",
-        	"shortName": "Teknisk fysik"
+        	"name": "Civilingenjörsprogrammet i Teknisk Fysik",
+        	"shortName": "Teknisk Fysik"
     	},
     	"TMV2Y": {
-    	    "name": "Civilingenjörsprogrammet i miljö- och vattenteknik",
-    	    "shortName": "Miljö- och vattenteknik"
+    	    "name": "Civilingenjörsprogrammet i Miljö- och Vattenteknik",
+    	    "shortName": "Miljö- och Vattenteknik"
     	},
     	"TIT2Y": {
-    	    "name": "Civilingenjörsprogrammet i informationsteknologi",
+    	    "name": "Civilingenjörsprogrammet i Informationsteknologi",
     	    "shortName": "Informationsteknologi"
     	},
     	"TMA2Y": {
-    	    "name": "Civilingenjörsprogrammet i teknisk matematik",
-    	    "shortName": "Teknisk matematik"
+    	    "name": "Civilingenjörsprogrammet i Teknisk Matematik",
+    	    "shortName": "Teknisk Matematik"
 
     	},
     	"TEL2Y": {
-    	    "name": "Civilingenjörsprogrammet i elektroteknik",
+    	    "name": "Civilingenjörsprogrammet i Elektroteknik",
     	    "shortName": "Elektroteknik"
 			
     	},
     	"TES2Y": {
-    	    "name": "Civilingenjörsprogrammet i energisystem",
+    	    "name": "Civilingenjörsprogrammet i Energisystem",
     	    "shortName": "Energisystem"
 			
     	},
     	"TST2Y": {
-    	    "name": "Civilingenjörsprogrammet i system i teknik och samhälle",
-    	    "shortName": "System i teknik och samhälle"
+    	    "name": "Civilingenjörsprogrammet i System i Teknik och Samhälle",
+    	    "shortName": "System i Teknik och Samhälle"
     	}, 
     	"TIE2Y": {
-    	    "name": "Civilingenjörsprogrammet i industriell ekonomi",
-    	    "shortName": "Industriell ekonomi"
+    	    "name": "Civilingenjörsprogrammet i Industriell Ekonomi",
+    	    "shortName": "Industriell Ekonomi"
     	},
     	"TTM2Y": {
-    	    "name": "Civilingenjörsprogrammet i teknisk fysik med materialvetenskap",
-    	    "shortName": "Teknisk fysik med materialvetenskap"
+    	    "name": "Civilingenjörsprogrammet i Teknisk fysik med Materialvetenskap",
+    	    "shortName": "Teknisk Fysik med Materialvetenskap"
     	}
 	},
 
