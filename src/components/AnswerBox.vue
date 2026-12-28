@@ -4,9 +4,17 @@
             maxlength="500"
             v-bind:placeholder="answerPlaceholder">  
         </textarea>
-        <button class="primaryButton" v-on:click="submitFaqAnswer">{{ buttonText }}</button>
         <button class="primaryButton" v-if="consent === true"
-            v-on:click="submitFaqAnswer('all')">{{ publishToAllText }}
+            v-on:click="submitFaqAnswer()">
+        {{ publishAndEmailText }}
+        </button>
+        <button class="primaryButton" v-if="consent === true"
+            v-on:click="submitFaqAnswer('all')">
+            {{ publishToAllText }}
+        </button>
+        <button class="primaryButton" 
+            v-on:click="submitFaqAnswer('none')">
+            {{ onlyEmailText }}
         </button>
     </div>
 </template>
@@ -15,9 +23,10 @@
 <script>
 export default {
     props: ['questionID',
-            'buttonText',
             'answerPlaceholder',
             'consent',
+            'onlyEmailText',
+            'publishAndEmailText',
             'publishToAllText'
             ],
     data: function() {

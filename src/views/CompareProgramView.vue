@@ -116,6 +116,7 @@
                     return null
                 }
                 return {
+                    code: programCode,
                     data: engProgramData[programCode],
                     nameinfo: this.uiLabels.program_nameinfo[programCode],
                     description: this.uiLabels.program_description[programCode],

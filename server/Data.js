@@ -176,7 +176,7 @@ Data.prototype.submitFaqAnswer = function(questionID, answer, programID)
 {
   for (let i=0; i < this.faqQuestions.length; i++) {
     if (this.faqQuestions[i].id === questionID) {
-      if (this.faqQuestions[i].consent === true) {
+      if (this.faqQuestions[i].consent === true && programID !== "none") {
       this.answeredFaqQuestions.push({
         id: questionID,
         question: this.faqQuestions[i].text,

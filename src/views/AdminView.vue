@@ -36,7 +36,8 @@
                 <AnswerBox 
                     v-bind:questionID="question.id"
                     v-bind:answerPlaceholder="uiLabels.answerPlaceholder"
-                    v-bind:buttonText="getButtonText(question)"
+                    v-bind:onlyEmailText="uiLabels.onlyEmail"
+                    v-bind:publishAndEmailText="uiLabels.publishAndEmail"
                     v-bind:consent="question.consent"
                     v-bind:publishToAllText="uiLabels.publishToAll"
                     v-on:submitFaqAnswer="submitFaqAnswer" />
@@ -92,15 +93,6 @@ export default {
             else {
                 return this.questions.filter(
                     question => question.programId === this.selectedProgram);
-            }
-        },
-
-        getButtonText(question) {
-            if (question.consent === true) {
-                return this.uiLabels.publishAndEmail;
-            }
-            else {
-                return this.uiLabels.onlyEmail;
             }
         },
 
