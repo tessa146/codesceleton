@@ -164,6 +164,10 @@ h3{
 
 /* Stil på ID */
 
+#subjectContainer{
+    padding: 0.3em;
+}
+
 #changeProgramButton{
     padding:0.5rem;
     width: 15em;

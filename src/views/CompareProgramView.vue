@@ -79,7 +79,7 @@
                 //finns ngn data, men om man gör quizet borde de inte laddas in i denna ordning
                 rankedPrograms: [],
                 selectedProgramcode: [null, null,null], //håller koll på vilka program som är valda
-                wideScreen: window.matchMedia("(width > 60em)").matches
+                wideScreen: window.matchMedia("(width > 65em)").matches
             }
         },
         computed:{
@@ -127,7 +127,7 @@
                 this.activeProgram=null;
             },
             toggleWideScreen: function () {
-                this.wideScreen = window.matchMedia("(width > 60em)").matches;
+                this.wideScreen = window.matchMedia("(width > 65em)").matches;
             },
             
         }
