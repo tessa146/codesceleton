@@ -23,7 +23,7 @@
                 </p>
                 <p class="email"> 
                     {{ uiLabels.emailAddress }}: {{question.email}}</p>
-                <p class="accepted" v-if="question.consent === false">
+                <p class="accepted" v-if="question.consent === true">
                     {{ uiLabels.publicationAccepted }}
                 </p>
                 <p class="unAccepted" v-else>
@@ -96,7 +96,7 @@ export default {
         },
 
         getButtonText(question) {
-            if (question.consent === false) {
+            if (question.consent === true) {
                 return this.uiLabels.publishAndEmail;
             }
             else {
