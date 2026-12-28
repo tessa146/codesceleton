@@ -121,6 +121,11 @@ h3{
 .skinnyComponent{
     scroll-snap-align: center;
 }
+/*Lägger tll kantinjer på höger sida för wide view förutom sista*/
+.wideComponent:not(:last-child){
+    border-right: 0.20em solid rgba(0,0,0,0.2);
+}
+
 /*Gör så att den längsta beskrivningen, stapeldiagrammet bestämmer höjden på alla saktioner*/
 .wideComponent.programColumn, .skinnyComponent.programColumn{
     display:grid;

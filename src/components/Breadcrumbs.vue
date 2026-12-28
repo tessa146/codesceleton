@@ -1,5 +1,11 @@
 <template>
     <div class="breadcrumbs" v-if="trail.length>0">
+        <router-link v-if="trail.length>1"
+            :to="trail[trail.length -2].path"
+            class="crumbLink backarrow"
+            aria-label="Back">
+            ←
+        </router-link>
         <!--loopar igenom alla besökta sidor som ligger i arrayen trail-->
         <span v-for="(crumb, index) in trail" :key="crumb.path">
             <!--Skapar en länk till varje hemsida man besökt, men inte den man är på -->
@@ -80,5 +86,6 @@
     text-decoration:none;
     
 }
+
 
 </style>
