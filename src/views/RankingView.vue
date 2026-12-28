@@ -84,7 +84,7 @@
 #ranking {
         width: 80%;
         max-width: 700px;
-        margin: 1.5rem auto;
+        margin: 1.5rem auto 0.2rem;
         padding: 1.5rem;
     }
 </style>
