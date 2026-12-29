@@ -132,7 +132,15 @@
     .primaryButton{
         position: absolute;
         right: 1em;
-        background: transparent;
+        width: 2.2em;
+        height: 2.2em;
+        padding:0;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        /*background: transparent;*/
+        border:solid 1.5px;
+        border-radius:50%;
         }
     .chat{ /* chattruta + knapp + concent*/
         

@@ -17,6 +17,7 @@
 	"onlyEmail": "Email answer",
 	"publishToAll": "Publish on all programs and email answer",
 	"throwQuestionButtonText": "Discard question",
+  "sendButton":"Send",
 
 	"emailSubject": "Answer to your question about program",
 	"emailGreeting": "Hello",

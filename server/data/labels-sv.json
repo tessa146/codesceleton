@@ -17,6 +17,7 @@
 	"onlyEmail": "Mejla svar",
 	"publishToAll": "Publicera på alla program och mejla svar",
 	"throwQuestionButtonText": "Släng fråga",
+    "sendButton":"Skicka",
 
 	"emailSubject": "Svar på fråga om utbildningsprogram",
 	"emailGreeting": "Hej",
