@@ -1,21 +1,30 @@
 <template>
         <form v-on:submit.prevent="sendQuestion">
-            <h4> {{uiLabels.askYourQuestion}} </h4>
-            <div class="chatbox">
+            <div class="chatHeader">
+                 <h4> {{uiLabels.askYourQuestion}} </h4>
+                 <button type="button" class="hideForm" v-on:click="isOpen=!isOpen">
+                    {{isOpen ? "↓":"↑"}}
+                 </button>      
+                </div>
+           
+            <div class="chatbox" v-if="isOpen">
                 <div class="chat">
+                    <textarea id="newquestion" maxlength="500" v-model="nq" required="required" rows="1" :placeholder="uiLabels.questionText"> </textarea>
                     <div v-if="nq.trim().length>0" class="contactdetails">
                         <input type="text" id="name" v-model="n" required="required" :placeholder="uiLabels.nameInput">
                         <input type="email" id="e-mail" v-model="em" required="required" :placeholder="uiLabels.emailInput">
                     </div>
-                    <input type="textarea" id="newquestion" maxlength="500" v-model="nq" required="required" :placeholder="uiLabels.questionText">
+                <div class="form-footer">
+                    <div class="consent">
+                        <input type="checkbox" id="showquestion" v-model="qc">
+                        <label for="showquestion">{{uiLabels.consentText}}</label>
+                    </div>
+                    <button type="submit" id="sendquestion" class="primaryButton" :class="{active:allFieldsFilled}">
+                   {{uiLabels.sendButton}} ↑
+                    </button>
                 </div>
-                <div class="consent">
-                    <input type="checkbox" id="showquestion" v-model="qc">
-                     <label for="showquestion">{{uiLabels.consentText}}</label>
-                </div>
-                <button type="submit" id="sendquestion" :class="{active:allFieldsFilled}">
-                    ↑
-                </button>
+               
+            </div>
             </div>
         </form>
 </template>
@@ -29,7 +38,8 @@
             nq: '',
             n:'',
             em:'',
-            qc: false
+            qc: false,
+            isOpen:true
         }
     },
     methods: {
@@ -83,13 +93,14 @@
         border: 0.1em solid;
         }
 
-    input[type="textarea"], input[type="text"], input[type="email"]{
+    textarea, input[type="text"], input[type="email"]{
         box-sizing: border-box;
         width:100%;
         padding: 1em;
         font-size: 1em;
         border: none;
         outline: none;
+        resize:none;
         }
     .contactdetails {
         display: flex;
@@ -98,8 +109,8 @@
         }
     
     .consent {
-        width: 10em;
         font-size: 0.8em;
+        gap:0.5em;
         display:flex;
         align-items: center;
         }
@@ -127,14 +138,20 @@
     font-weight: bold;
 }
     #sendquestion {
+        display:inline-flex;
         align-items: center;
         justify-content: center;
-        width: 2.4em;
-        height: 2.4em;
-        border-radius: 50%;
-        border: none;
+        font-size: 1em;
+        gap:0.4em;
+        width: auto;
+        height: auto;
+        margin:0;
+        border: solid black 1.5px;
         margin-left: 0.5em;
         margin-right: 0.5em;
+    }
+    #sendquestion:hover{
+        background-color: ivory;
     }
     /*gör knappen rosa när alla fält är ifyllda, då allFieldsFilled activeras*/
     #sendquestion.active{
@@ -145,4 +162,34 @@
     h4 {
         margin:0 0 1em 0;
     }
+    .form-footer{
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+        padding:0.75em;
+        border-top: solid black 0.1em;  
+    }
+    .chatHeader{
+        display:flex;
+        align-items: flex;
+        justify-content: center;
+        position:relative;
+        
+    }
+   .hideForm{
+    position:absolute;
+    right:1.2em;
+    width:1.8em;
+    height:1.8em;
+    border-radius: 50%;
+    border:1.5px solid black;
+    background-color: ivory;
+    font-size: 1em;
+    align-items: center;
+    cursor:pointer;
+   }
+   .hideForm:hover{
+    background-color: hotpink;
+   }
+
 </style>

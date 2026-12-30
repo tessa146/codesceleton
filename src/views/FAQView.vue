@@ -113,7 +113,7 @@
     .faq {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        padding: 1em 2em 10em;
+        padding: 1em 2em 20em;
         gap: 1rem;
     }   
     @media screen and (max-width:60em){
@@ -132,7 +132,15 @@
     .primaryButton{
         position: absolute;
         right: 1em;
-        background: transparent;
+        width: 2.2em;
+        height: 2.2em;
+        padding:0;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        /*background: transparent;*/
+        border:solid 1.5px;
+        border-radius:50%;
         }
     .chat{ /* chattruta + knapp + concent*/
         
