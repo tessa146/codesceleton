@@ -255,10 +255,12 @@ h3{
 /* Stil på ID */
 
 #popupWindow{
-    border: 1pt, solid, black;
+    border: 2px solid black;
+    margin: 1em;
     padding: 5pt;
     position: fixed;
     z-index: 1;
+    box-shadow: 3px 3px 0px black;
 }
 
 #subjectContainer{
