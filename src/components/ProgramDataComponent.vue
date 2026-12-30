@@ -1,6 +1,23 @@
 <template>
 
 <div v-if="programData" class="programColumn"> 
+
+    <Teleport to="body">
+    <div v-if="popupOpen || popupOpenOnClick" id="popupWindow" class="roundedBox"
+    :style="{top: popupPosition.top + 'px',
+            left: popupPosition.left + 'px'}">
+        
+        <h3> {{ uiLabels.classification_labels[hoverSubject] }} </h3>
+        
+        <hr>
+        
+        <ul v-for="course of Object.values(programData.data.subject_courses[hoverSubject])">
+            <li class="courseList"> {{ uiLabels.courseNames[course.id]}}: {{ course.credits }} {{ uiLabels.credits }} </li>
+        </ul>
+    
+    </div>
+</Teleport>
+
     <div class="headerBox">
         <h2> {{programData.nameinfo.name }} </h2>  
         <button id="changeProgramButton" class="primaryButton"    @click="$emit('change-program')">
@@ -13,22 +30,38 @@
      
     <router-link :to="'/faq/'+programData.code" id="FAQbutton" class="linksButtons"> {{uiLabels.faqLink}}</router-link>
 
-    
     <div class="contained roundedBox" id="subjectContainer">
 
         <h3> {{uiLabels.subjectOverviewHeader}} </h3>
 
-        <div class="oneSubject"
-         v-for="[subject, amount] of Object.entries(programData.data.classifications)">
-                
-            <div v-if="amount*100 > 4" class="coloredBox" :style="{height: amount*this.subjectBoxSize + 'px', backgroundColor: programData.colors[subject]}"></div>
+         
 
-            <div v-else class="coloredBox" :style="{height: 0.04*subjectBoxSize + 'px', backgroundColor: programData.colors[subject]}"></div>
+        <div class="oneSubject" v-for="[subject, amount] of Object.entries(programData.data.classifications)">
+                
+            <div v-if="amount*100 > 4" 
+                @mouseenter="mouseEnter(subject, $event.currentTarget)" 
+                @mouseleave="mouseLeave()"
+                class="coloredBox" 
+                :style="{
+                    height: amount*this.subjectBoxSize + 'px', 
+                    backgroundColor: programData.colors[subject]
+                    }" ></div>
+
+            <div v-else 
+                @mouseenter="mouseEnter(subject, $event.currentTarget)" 
+                @mouseleave="mouseLeave()"
+                class="coloredBox" 
+                :style="{
+                    height: 0.04*subjectBoxSize + 'px', 
+                    backgroundColor: programData.colors[subject]
+                    }"></div>
 
             <div class="subjectText">
                 {{ uiLabels.classification_labels[subject] }} {{ Math.round(amount*100) }}%
             </div>
         </div> 
+
+       
 
         <br>
 
@@ -65,10 +98,15 @@
             {{uiLabels.noProgramButtonText}}</button> <!-- Fin knapp? se KTH:s hemsida -->
     </div>
 </div>
+
+
+
     
 </template>
 
 <script>
+
+
 
 export default{
     name: 'ProgramData',
@@ -80,7 +118,47 @@ export default{
 
     data: function () {
         return {
-            subjectBoxSize: 500
+            subjectBoxSize: 500,
+            popupOpen: false,
+            hoverSubject: null,
+            hoverElement: null,
+
+            popupPosition: {top: 0, left:0}
+        }
+    },
+
+    mounted() {
+        window.addEventListener('scroll', this.updatePopupPos);
+    },
+
+    beforeUnmount() {
+        window.removeEventListener('scroll', this.updatePopupPos);
+    },
+
+    methods: {
+        mouseEnter (subject, element) {
+            this.popupOpen = true;
+            this.hoverSubject = subject;
+            this.hoverElement = element
+
+            this.updatePopupPos();
+        },
+
+        mouseLeave () {
+            this.popupOpen = false;
+            this.hoverSubject = null;
+            this.hoverElement = null
+        },
+
+        updatePopupPos () {
+            if(this.hoverElement != null){
+                const pos = this.hoverElement.getBoundingClientRect()
+
+                this.popupPosition = {
+                top: pos.top,
+                left: pos.right + 20
+                }
+            }
         }
     }
 }
@@ -89,12 +167,6 @@ export default{
 </script>
 
 <style scoped>
-
-/* Tillfällig styling */
-
-
-
-/* semi-permanent styling */
 
 /* Övergripande stil */
 
@@ -105,6 +177,7 @@ div{
 h3{
     text-align: center;
 }
+
 
  
 /* Stil på klasser */
@@ -155,7 +228,13 @@ h3{
 
 .coloredBox{ 
     grid-column: 1/span 1;
-    margin: 3pt 5pt 3pt 10pt; /*mer utrymme till vänster och mindre uppåt och neråt*/
+    margin: 3pt 5pt 3pt 15pt; /*mer utrymme till vänster och mindre uppåt och neråt*/
+    transition: margin 0.15s ease-in-out; 
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 1px 4px;
+}
+
+.coloredBox:hover{
+    margin: 3pt -4pt 3pt 6pt;
 }
 
 .subjectText{
@@ -166,8 +245,21 @@ h3{
     align-items: center;
 }
 
+.courseList{
+    font-size: 0.85em;
+    margin: -7pt 7pt;
+    text-align: left;
+}
+
 
 /* Stil på ID */
+
+#popupWindow{
+    border: 1pt, solid, black;
+    padding: 5pt;
+    position: fixed;
+    z-index: 1;
+}
 
 #subjectContainer{
     padding: 0.3em;

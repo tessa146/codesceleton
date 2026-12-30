@@ -1,57 +1,39 @@
 <template>
     
 
-<h1> {{uiLabels.compareViewHeader}} </h1>
+    <h1> {{uiLabels.compareViewHeader}} </h1>
 
-<div :class="{
-    compareContainer: true,
-    wideView: wideScreen,
-    skinnyView: !wideScreen
-    }">
+    <div :class="{
+        compareContainer: true,
+        wideView: wideScreen,
+        skinnyView: !wideScreen
+        }">
 
-    <!--css för komponenter finns i ProgramDataComponent
-    klassdeklarationen skulle kunna flyttas till komponent 
-    men vet ej hur man gör-->
-    <ProgramData 
-        :programData="buildProgramData(selectedProgramcode[0])"
-        :uiLabels="uiLabels"
-        :class="{ 
-        aClass: true,
-        wideComponent : wideScreen,
-        skinnyComponent: !wideScreen
-    }"
-   
-    @change-program="activeProgram=0"/> 
-    <!--@ betyder v-on och lyssnar på när någon klickar jämför med annat program på kolumn 0-->
-    <ProgramData 
-    :programData="buildProgramData(selectedProgramcode[1])"
-    :uiLabels="uiLabels"
-    :class="{
-        aClass: true,
-        wideComponent : wideScreen,
-        skinnyComponent: !wideScreen
-    }"
-    @change-program="activeProgram=1"/>
-    <ProgramData 
-        :programData="buildProgramData(selectedProgramcode[2])"
-        :uiLabels="uiLabels"
-        :class="{
-        aClass: true,
-        wideComponent : wideScreen,
-        skinnyComponent: !wideScreen
-    }"
-    @change-program="activeProgram=2"/>
-   
-</div>
+
+        <ProgramData 
+            v-for="(Programcode, index) in selectedProgramcode"
+            :id="{initialScrollSnapProgram: index == 0}"
+            :key="index"
+            :programData="buildProgramData(Programcode)"
+            :uiLabels="uiLabels"
+            :class="{ 
+            aClass: true,
+            wideComponent : wideScreen,
+            skinnyComponent: !wideScreen
+        }"
+
+        @change-program="activeProgram=index"/> 
+
+    </div>
 
 <!--När man klickar på ett program skickas det valda porgrammets kod till replace-program, och klickar man x stängs programmet och activeProgram blir null-->
-<ProgramSelector v-if="activeProgram !==null"
-:availablePrograms="allPrograms"
-:selectedPrograms="selectedProgramcode"
-:uiLabels="uiLabels"
-@select-program="replaceProgram" 
-@close="activeProgram=null" 
-/>
+    <ProgramSelector v-if="activeProgram !==null"
+        :availablePrograms="allPrograms"
+        :selectedPrograms="selectedProgramcode"
+        :uiLabels="uiLabels"
+        @select-program="replaceProgram" 
+        @close="activeProgram=null" 
+    />
 
 </template>
 
@@ -67,7 +49,7 @@
     export default{
         components: {
             ProgramData,
-            ProgramSelector
+            ProgramSelector,
         },
         props:['uiLabels'],
         
@@ -145,9 +127,8 @@ header, nav, footer{
      border: 3pt, dotted, yellowgreen;
 }
 
-.compareContainer{ /*behandla globalt*/
+.compareContainer{
     margin: 2%;
-
 }
 
 .wideView{
@@ -164,6 +145,11 @@ header, nav, footer{
     overflow-x: scroll;
     scroll-snap-type: x mandatory;
     padding-bottom: 3em;
+}
+
+/* gör så att scrollSnap börjar på första programet */
+#initialScrollSnapProgram{
+    scroll-initial-target: nearest;
 }
 </style>
 

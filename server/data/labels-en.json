@@ -221,6 +221,7 @@
 "programLink":"Read more on program page!",
 "masterHeader":"Master specialisations", 
 "subjectOverviewHeader":"Subject overview",
+"credits": "credits",
 
 "masterLabels":{
 	"k_pharmaceut":"Pharmaceuticals",
