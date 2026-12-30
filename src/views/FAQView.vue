@@ -113,7 +113,7 @@
     .faq {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        padding: 1em 2em 10em;
+        padding: 1em 2em 20em;
         gap: 1rem;
     }   
     @media screen and (max-width:60em){

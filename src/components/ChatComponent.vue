@@ -1,7 +1,13 @@
 <template>
         <form v-on:submit.prevent="sendQuestion">
-            <h4> {{uiLabels.askYourQuestion}} </h4>
-            <div class="chatbox">
+            <div class="chatHeader">
+                 <h4> {{uiLabels.askYourQuestion}} </h4>
+                 <button type="button" class="hideForm" v-on:click="isOpen=!isOpen">
+                    {{isOpen ? "↓":"↑"}}
+                 </button>      
+                </div>
+           
+            <div class="chatbox" v-if="isOpen">
                 <div class="chat">
                     <textarea id="newquestion" maxlength="500" v-model="nq" required="required" rows="1" :placeholder="uiLabels.questionText"> </textarea>
                     <div v-if="nq.trim().length>0" class="contactdetails">
@@ -32,7 +38,8 @@
             nq: '',
             n:'',
             em:'',
-            qc: false
+            qc: false,
+            isOpen:true
         }
     },
     methods: {
@@ -89,7 +96,7 @@
     textarea, input[type="text"], input[type="email"]{
         box-sizing: border-box;
         width:100%;
-        padding: 1em;
+        padding: 0.8em;
         font-size: 1em;
         border: none;
         outline: none;
@@ -160,8 +167,29 @@
         align-items: center;
         justify-content: space-between;
         padding:0.75em;
-        border-top: solid black 0.1em;
-    
+        border-top: solid black 0.1em;  
+    }
+    .chatHeader{
+        display:flex;
+        align-items: flex;
+        justify-content: center;
+        position:relative;
         
     }
+   .hideForm{
+    position:absolute;
+    right:1.2em;
+    width:1.8em;
+    height:1.8em;
+    border-radius: 50%;
+    border:1.5px solid black;
+    background-color: ivory;
+    font-size: 1em;
+    align-items: center;
+    cursor:pointer;
+   }
+   .hideForm:hover{
+    background-color: hotpink;
+   }
+
 </style>
