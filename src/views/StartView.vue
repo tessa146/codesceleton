@@ -54,17 +54,18 @@ export default {
   
   main {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap:2em;
     margin: 1em 1em 0 1em;
   }
   
   .box {
-    display: grid;
-    justify-content: center;
-    align-items: center;
+    display: flex;
+    flex-direction: column;
     text-align: center;
     padding: 2em;
-    margin: 2em;
+    margin: 1em;
     /*box-shadow: 0.5em 0.5em 1em #000000;*/
   }
   

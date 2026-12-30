@@ -96,7 +96,7 @@
     textarea, input[type="text"], input[type="email"]{
         box-sizing: border-box;
         width:100%;
-        padding: 0.8em;
+        padding: 1em;
         font-size: 1em;
         border: none;
         outline: none;
