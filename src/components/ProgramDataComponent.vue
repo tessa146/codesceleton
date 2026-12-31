@@ -3,6 +3,7 @@
 <div v-if="programData" class="programColumn"> 
 
     <Teleport to="body">
+    <Transition>
     <div v-if="popupOpen" id="popupWindow" class="roundedBox"
     :style="{top: popupPosition.top + 'px',
             left: popupPosition.left + 'px'}">
@@ -16,7 +17,8 @@
         </ul>
     
     </div>
-</Teleport>
+    </Transition>
+    </Teleport>
 
     <div class="headerBox">
         <h2> {{programData.nameinfo.name }} </h2>  
@@ -176,7 +178,7 @@ export default{
                 const pos = this.hoverElement.getBoundingClientRect()
 
                 this.popupPosition = {
-                top: pos.top,
+                top: pos.top - 40,
                 left: pos.right + 20
                 }
             }
@@ -271,6 +273,19 @@ h3{
     font-size: 0.85em;
     margin: -7pt 7pt;
     text-align: left;
+}
+
+/* transition på popupWindoww */
+.v-enter-active {
+  transition: opacity 0.5s ease;
+}
+
+.v-leave-active{
+    transition: opacity 0.3s ease;
+}
+
+.v-enter-from, .v-leave-to {
+  opacity: 0;
 }
 
 
