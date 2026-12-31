@@ -3,7 +3,7 @@
 <div v-if="programData" class="programColumn"> 
 
     <Teleport to="body">
-    <div v-if="popupOpen || popupOpenOnClick" id="popupWindow" class="roundedBox"
+    <div v-if="popupOpen" id="popupWindow" class="roundedBox"
     :style="{top: popupPosition.top + 'px',
             left: popupPosition.left + 'px'}">
         
@@ -133,16 +133,22 @@ export default{
         window.addEventListener('scroll', this.updatePopupPos);
     },
 
-    created(){
-        for (let [oneSubject, oneAmount] of Object.entries(this.programData.data.classifications)){
-            let obj = {
-                subject: oneSubject,
-                amount: oneAmount
-            };
-            this.sortedSubjects.push(obj);
-        }
+    beforeUpdate(){
 
-        this.sortedSubjects.sort(this.compare);
+        this.sortedSubjects = []
+        
+        if (this.programData != null){
+
+            for (let [oneSubject, oneAmount] of Object.entries(this.programData.data.classifications)){
+                let obj = {
+                    subject: oneSubject,
+                    amount: oneAmount
+                };
+            this.sortedSubjects.push(obj);
+            }
+
+            this.sortedSubjects.sort(function (a, b){return b.amount - a.amount});
+        }
         
     },
 
@@ -175,12 +181,6 @@ export default{
                 }
             }
         },
-
-        compare (a, b){ 
-            if (a.amount > b.amount) { return -1; }
-            if (a.amount < b.amount) { return 1; }
-            return 0;
-        }
 
     }
 }
