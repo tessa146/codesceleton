@@ -36,28 +36,28 @@
 
          
 
-        <div class="oneSubject" v-for="[subject, amount] of Object.entries(programData.data.classifications)">
+        <div class="oneSubject" v-for="classification of sortedSubjects">
                 
-            <div v-if="amount*100 > 4" 
-                @mouseenter="mouseEnter(subject, $event.currentTarget)" 
+            <div v-if="classification.amount*100 > 4" 
+                @mouseenter="mouseEnter(classification.subject, $event.currentTarget)" 
                 @mouseleave="mouseLeave()"
                 class="coloredBox" 
                 :style="{
-                    height: amount*this.subjectBoxSize + 'px', 
-                    backgroundColor: programData.colors[subject]
+                    height: classification.amount*this.subjectBoxSize + 'px', 
+                    backgroundColor: programData.colors[classification.subject]
                     }" ></div>
 
             <div v-else 
-                @mouseenter="mouseEnter(subject, $event.currentTarget)" 
+                @mouseenter="mouseEnter(classification.subject, $event.currentTarget)" 
                 @mouseleave="mouseLeave()"
                 class="coloredBox" 
                 :style="{
                     height: 0.04*subjectBoxSize + 'px', 
-                    backgroundColor: programData.colors[subject]
+                    backgroundColor: programData.colors[classification.subject]
                     }"></div>
 
             <div class="subjectText">
-                {{ uiLabels.classification_labels[subject] }} {{ Math.round(amount*100) }}%
+                {{ uiLabels.classification_labels[classification.subject] }} {{ Math.round(classification.amount*100) }}%
             </div>
         </div> 
 
@@ -123,12 +123,27 @@ export default{
             hoverSubject: null,
             hoverElement: null,
 
-            popupPosition: {top: 0, left:0}
+            popupPosition: {top: 0, left:0},
+
+            sortedSubjects: [] 
         }
     },
 
     mounted() {
         window.addEventListener('scroll', this.updatePopupPos);
+    },
+
+    created(){
+        for (let [oneSubject, oneAmount] of Object.entries(this.programData.data.classifications)){
+            let obj = {
+                subject: oneSubject,
+                amount: oneAmount
+            };
+            this.sortedSubjects.push(obj);
+        }
+
+        this.sortedSubjects.sort(this.compare);
+        
     },
 
     beforeUnmount() {
@@ -159,7 +174,14 @@ export default{
                 left: pos.right + 20
                 }
             }
+        },
+
+        compare (a, b){ 
+            if (a.amount > b.amount) { return -1; }
+            if (a.amount < b.amount) { return 1; }
+            return 0;
         }
+
     }
 }
 
