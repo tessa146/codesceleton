@@ -3,30 +3,21 @@
             <h4> {{uiLabels.askYourQuestion}} </h4>
             <div class="chatbox">
                 <div class="chat">
+                    <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
                     <div v-if="nq.trim().length>0" class="contactdetails">
                         <input type="text" id="name" v-model="n" required="required" :placeholder="uiLabels.nameInput">
                         <input type="email" id="e-mail" v-model="em" required="required" :placeholder="uiLabels.emailInput">
                     </div>
-<<<<<<< Updated upstream
-                    <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
-=======
                 <div class="form-footer">
                     <div class="consent">
                         <input type="checkbox" id="showquestion" v-model="qc">
                         <label for="showquestion">{{uiLabels.consentText}}</label>
                     </div>
-                    <button type="submit" id="sendquestion" class="primaryButton" :class="{active:allFieldsFilled}">
+                    <button type="submit"  class="primaryButton" :class="{active:allFieldsFilled}">
                    {{uiLabels.sendButton}}
                     </button>
->>>>>>> Stashed changes
                 </div>
-                <div class="consent">
-                    <input type="checkbox" id="showquestion" v-model="qc">
-                     <label for="showquestion">{{uiLabels.consentText}}</label>
                 </div>
-                <button type="submit" id="sendquestion" :class="{active:allFieldsFilled}">
-                    ↑
-                </button>
             </div>
         </form>
 </template>
@@ -156,8 +147,6 @@
     h4 {
         margin:0 0 1em 0;
     }
-<<<<<<< Updated upstream
-=======
     .form-footer{
         display:flex;
         align-items: center;
@@ -185,5 +174,4 @@
     cursor:pointer;
    }
 
->>>>>>> Stashed changes
 </style>

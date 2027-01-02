@@ -122,9 +122,7 @@
     .primaryButton{
         position: absolute;
         right: 1em;
-<<<<<<< Updated upstream
         background: transparent;
-=======
         width: 1.5em;
         height: 1.5em;
         padding:0;
@@ -134,7 +132,6 @@
         background: transparent;
         border:solid 3px;
         border-radius:50%;
->>>>>>> Stashed changes
         }
     .chat{ /* chattruta + knapp + concent*/
         

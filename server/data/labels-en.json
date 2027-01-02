@@ -45,6 +45,7 @@
 	"questionText": "Write your questions here...",
 	"nameInput":"Name",
 	"emailInput":"E-mail",
+  "sendbutton":"Send",
 
 	"crumbStart": "Start",
 	"crumbQuiz": "Quiz",

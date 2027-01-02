@@ -45,6 +45,7 @@
 	"questionText": "Skriv din fråga här...",
 	"nameInput":"Namn",
 	"emailInput":"E-postadress",
+    "sendButton":"Skicka",
 
 
 	"crumbStart": "Start",
