@@ -261,6 +261,8 @@
 },
 
 "courseNames": {
+  "1MA355": "Introduktion till teknisk matematik",
+  "1FA107": "Teknisk mekanik",
   "1TM128": "Additiv tillverkning i medicinska tillämpningar",
   "1KB103": "Analytisk kemi med mätvärdesbehandling och kemometri",
   "1MB517": "Populationsgenomisk analys",

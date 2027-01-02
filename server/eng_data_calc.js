@@ -27,34 +27,134 @@ function writeJSON (file, data){
 
 let programData = loadJSON("eng_data/eng_program_data.json");
 const subjectConversion = loadJSON("eng_data/course_classification.json");
-const coursesEn = loadJSON("course_names_en.json");
-const coursesSv = loadJSON("course_names_sv.json");
-const engCourses = loadJSON("all_eng_courses.json")
+let quizSubjectConversion = loadJSON("eng_data/subject_conversion.json")
+let courseLabels_en = loadJSON("course_names_en.json");
+let courseLabels_sv = loadJSON("course_names_sv.json");
 
 //här kan vi ändra i eng_program_data, 
 // en ny fil kan skapas med writeJSON och kan sedan byta ut eng_program_data
 
-let engCourseIds = []
+let newCourses = [];
 
-for (let course of Object.values(engCourses)){
-    engCourseIds.push(course.id);
+for (let program of Object.values(programData)){
+
+    let newCourses = []
+
+    for (let course of Object.values(program.courses)){
+        
+        for (let termin of course.semester_period){
+            if(termin.semester < 7){
+                newCourses.push(course);
+                break;
+            }
+        }
+
+    }
+
+    program.courses = newCourses;
+
+    console.log(program.nickname);
+    console.log(program.courses.length);
+    console.log(newCourses.length);
+    
+}
+
+//lägger till procentsats för varje ämnesområde i programmet
+//finns i attribut classifications, namnet är nyckel och mängden är värdet
+//loopa över alla ingenjörsprogram
+for (let program of Object.values(programData)){
+
+    let mandatory_credits = 0;
+
+    //skapar nytt attribut för alla ämnen
+    program.classifications = {};
+
+    //beräkna antal obligatoriska hp för programmet 
+    for (let course of program.courses){
+        mandatory_credits += course.credits;
+    }
+
+
+    for (let course of program.courses){
+        let no_class = course.classifications.length; //antal klassifikationer
+        let credits = course.credits;
+
+        //loopa över alla klassifikationer
+        for (let classification of course.classifications){
+            let subject = subjectConversion[classification]; //ändrar namnet
+
+            //relativ storlek av kursen
+            let rel_credits = (credits/no_class)/mandatory_credits;
+
+                if(subject in program.classifications){
+                    program.classifications[subject] += rel_credits;
+                }
+
+                else{
+                    program.classifications[subject] = rel_credits;
+                }
+        }
+    }
+
+    for (let [subject, amount] of Object.entries(program.classifications)){
+        amount = Math.round(amount*100)/100;
+        program.classifications[subject] = amount;
+    }
 }
 
 
-let engCoursesEn = {};
-let engCoursesSv = {};
+for (let program of Object.values(programData)){
 
-for (let [courseId, name] of Object.entries(coursesEn)){
-   
-    if (engCourseIds.includes(courseId)){
-        engCoursesEn[courseId] = name[0];
-        engCoursesSv[courseId] = coursesSv[courseId][0];
+    program.quiz_classifications = {};
+
+    //loopa över alla ämnen och relativ storlek
+    for (let [subject, amount] of Object.entries(program.classifications)){
+
+        //översätter till gymnasieämne
+        let newName = quizSubjectConversion[subject];
+        
+        //om attributen redan finns, öka mängden
+        if(newName in program.quiz_classifications){
+            program.quiz_classifications[newName] += amount;
+        }
+
+        else{
+            program.quiz_classifications[newName] = amount;
+        }
+    }
+}
+
+//subject_courses: {
+// ämne1: [alla kurser som objekt]
+//  ämne2: [alla kurser som objekt]
+//.....}
+
+for (let [programId, data] of Object.entries(programData)){
+    //skapar ny attribut
+    data.subject_courses= {};
+
+    for (let subject of Object.keys(data.classifications)){
+        data.subject_courses[subject] = [];
+    }
+
+    for (let course of Object.values(data.courses)){
+        
+        for (let classification of course.classifications){
+            let subject = subjectConversion[classification];
+            let obj = {id: course.id, credits: course.credits}
+
+            //vissa ämnen är 0% => visas inte i graf, så de räknas inte med
+            if(data.subject_courses[subject]){
+                data.subject_courses[subject].push(obj);
+            }
+            
+        }
     }
 
 }
 
-writeJSON("eng_course_names_sv.json", engCoursesSv);
-writeJSON("eng_course_names_en.json", engCoursesEn);
+writeJSON("engPrograms.json", programData);
+
 
 
 

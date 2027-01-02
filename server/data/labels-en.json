@@ -261,6 +261,8 @@
 },
 
 "courseNames": {
+  "1MA355": "Introduction to Engineering Mathematics",
+  "1FA107": "Engineering Mechanics",
   "1TM128": "Additive Manufacturing in Medicine",
   "1KB103": "Analytical Chemistry with Data Analysis and Chemometrics",
   "1MB517": "Population Genomic Analysis",
