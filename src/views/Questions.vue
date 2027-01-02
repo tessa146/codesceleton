@@ -69,8 +69,6 @@
 <style scoped>
     @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
     .questionsTemplate{
-        background: linear-gradient(90deg, #B3E5F5, #97E6B3, #F0EEC2);
-        font-family: "Work Sans", sans-serif;
     }
     
     .wrapper{

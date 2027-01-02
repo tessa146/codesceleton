@@ -1,10 +1,10 @@
 <template>
-    <Info v-if="showIntro" v-bind:uiLabels="uiLabels" v-on:close="closeIntro">
+    <Info v-if="showIntro" v-bind:uiLabels="uiLabels" v-on:close="showIntro=false">
     </Info>
     <header>
         <div class="headertop">
         <button type="button" class="primaryButton" v-on:click="showIntro=true">
-            ?
+            i
         </button>
         <h1>{{uiLabels.questionsAndAnswers}}</h1>
         </div>
@@ -82,10 +82,6 @@
             socket.emit("getAnsweredFaqQuestions")
         },
         methods: {
-            closeIntro() {
-                this.showIntro = false;
-                localStorage.setItem('faqIntroSeen', '1');
-            },
             submitQuestion: function (d) {
             socket.emit("addFaqQuestion", {
                 question: d.question,
@@ -126,7 +122,19 @@
     .primaryButton{
         position: absolute;
         right: 1em;
+<<<<<<< Updated upstream
         background: transparent;
+=======
+        width: 1.5em;
+        height: 1.5em;
+        padding:0;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        border:solid 3px;
+        border-radius:50%;
+>>>>>>> Stashed changes
         }
     .chat{ /* chattruta + knapp + concent*/
         

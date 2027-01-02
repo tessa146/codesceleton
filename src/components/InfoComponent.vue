@@ -14,7 +14,8 @@
 <script>
 export default {
   name: 'Info',
-  props: ['uiLabels']
+  props: ['uiLabels'],
+  emit: ['close']
 }
 </script>
 <style scoped>

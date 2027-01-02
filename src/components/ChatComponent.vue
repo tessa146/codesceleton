@@ -7,7 +7,18 @@
                         <input type="text" id="name" v-model="n" required="required" :placeholder="uiLabels.nameInput">
                         <input type="email" id="e-mail" v-model="em" required="required" :placeholder="uiLabels.emailInput">
                     </div>
+<<<<<<< Updated upstream
                     <input type="text" id="newquestion" v-model="nq" required="required" :placeholder="uiLabels.questionText">
+=======
+                <div class="form-footer">
+                    <div class="consent">
+                        <input type="checkbox" id="showquestion" v-model="qc">
+                        <label for="showquestion">{{uiLabels.consentText}}</label>
+                    </div>
+                    <button type="submit" id="sendquestion" class="primaryButton" :class="{active:allFieldsFilled}">
+                   {{uiLabels.sendButton}}
+                    </button>
+>>>>>>> Stashed changes
                 </div>
                 <div class="consent">
                     <input type="checkbox" id="showquestion" v-model="qc">
@@ -63,7 +74,7 @@
         display: flex;
         flex-direction: column;
         padding: 1em 2em;
-        background-color: ivory;
+        background-color: #FFFFF8;
 
             }
     .chatbox{
@@ -117,7 +128,7 @@
     }
     
    input[type=checkbox]:checked {
-    background-color: hotpink;
+    background-color: rgb(255, 182, 45);
 }
 
     input[type=checkbox]:checked::after {
@@ -138,11 +149,41 @@
     }
     /*gör knappen rosa när alla fält är ifyllda, då allFieldsFilled activeras*/
     #sendquestion.active{
-        background-color: hotpink;
+        background-color: #F5B056;
         color:black;
         cursor:pointer;
     }
     h4 {
         margin:0 0 1em 0;
     }
+<<<<<<< Updated upstream
+=======
+    .form-footer{
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+        padding:0.75em;
+        border-top: solid black 0.1em;  
+    }
+    .chatHeader{
+        display:flex;
+        align-items: flex;
+        justify-content: center;
+        position:relative;
+        
+    }
+   .hideForm{
+    position:absolute;
+    right:1.2em;
+    width:1.8em;
+    height:1.8em;
+    border-radius: 50%;
+    border:none;
+    background-color: transparent;
+    font-size: 1em;
+    align-items: center;
+    cursor:pointer;
+   }
+
+>>>>>>> Stashed changes
 </style>

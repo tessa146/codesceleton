@@ -182,7 +182,7 @@ h3{
 }
 #changeProgramButton:hover{
     cursor: pointer;
-    background-color: hotpink;
+    background-color: #F5B056;
 }
 #masters{
     flex-grow:1;
@@ -195,7 +195,7 @@ h3{
     padding-right: 2em;
 }
 .pinkPlus{
-    color: hotpink;
+    color: #F5B056;
     font-size: 1.5em;
     font-weight: bold;
     margin-right: 0.3em;

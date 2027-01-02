@@ -44,7 +44,7 @@ export default {
     <Logo class="logoPosition"/>
     <h1>CivilKompassen</h1>
     <button class="langButton" v-on:click="switchLanguage">
-      {{ uiLabels.changeLanguage }}
+      {{ uiLabels.changeLanguage }} 🌐︎
     </button>
     </header>
     <div class="breadcrumbs">
@@ -56,23 +56,23 @@ export default {
 <style scoped>
 
 header {
-  position: relative;
-  background-color: ivory;
-  width: 100%;
+  position: relative;display: flex;
+  align-items: center;
   text-align: center;
+  background-color: #FFFFF8;
+  width: 100%;
   padding: 0.5em 0;
 }
 
 .logoPosition {
-  position: absolute;
-  top: 50%;
-  left: 0.5em;
-  transform: translateY(-50%);
+  flex-shrink: 0;
 }
 
 header h1 {
-  font-size: 3em;
+  font-size: 2em;
   color: black;
+  margin-left: -0.5em;
+
 }
 @media screen and (max-width: 50em) {
   header h1 {
@@ -85,13 +85,13 @@ header h1 {
   position: absolute;
   top: 1em;
   right: 1em;
-  background-color:ivory;
+  background-color:#FFFFF8;
   color: black;
-  border: 1px solid black;
   padding: 0.3em 0.3em;
   cursor: pointer;
   font-size: 1em;
-  border-radius: 0.5em;
+  border-radius:9999px;
+  border:none;
 }
 
 @media screen and (max-width: 50em) {
@@ -102,7 +102,7 @@ header h1 {
 }
 .langButton:hover {
   cursor: pointer;
-  background-color: hotpink;
+  background-color: #F5B056;
 }
 .breadcrumbs {
   text-align: left;
@@ -119,17 +119,17 @@ header h1 {
  @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
    /**/
   body{
-        background: linear-gradient(90deg, #B3E5F5, #97E6B3, #F0EEC2);
+        background: linear-gradient(90deg, #B3E5F5, #FFF3DC);
         font-family: "Work Sans", sans-serif;
     }
   .roundedBox{
     border-radius: 17px;
-    background-color: ivory;
+    background-color: #FFFFF8;
   }
   .primaryButton{
   text-decoration: none; /*tar bort understrykning*/
   display: inline-block;
-  background-color: ivory;
+  background-color: #FFFFF8;
   border-radius:9999px;
   border:none;
   font-size: 1.5em;
@@ -140,12 +140,12 @@ header h1 {
   font-weight: bold;
   }
   .primaryButton:hover{
-    background-color: hotpink;
+    background-color: #F5B056;
   }
   .linksButtons{
     text-decoration: none;
     display: inline-block;
-    background-color: ivory;
+    background-color: #FFFFF8;
     color: black;
     border-radius:9999px;
     padding: 0.6em 1.5em;;
@@ -157,7 +157,7 @@ header h1 {
   }
 
   .linksButtons:hover{
-    background-color: hotpink;
+    background-color: #F5B056;
   }
 
   .linksButtons::after{

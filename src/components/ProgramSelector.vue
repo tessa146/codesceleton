@@ -81,7 +81,7 @@
         .programBox{
             color:black;
             border:2px;
-            background-color: hotpink;
+            background-color: #F5B056;
             border-radius: 7px;
             cursor:pointer;
             margin:1rem; 
@@ -97,7 +97,7 @@
         }
         .closeButton:hover{
             cursor:pointer;
-            background-color:hotpink;
+            background-color:#F5B056;
         }
         .selectedBox{
             border:5px solid black;

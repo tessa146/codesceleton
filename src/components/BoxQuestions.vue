@@ -70,7 +70,7 @@
   
     }
 .alternatives input[type=checkbox]:checked {
-    background-color: hotpink;
+    background-color: #F5B056;
 }
 
 .alternatives input[type=checkbox]:checked::after {

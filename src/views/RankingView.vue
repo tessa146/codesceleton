@@ -78,7 +78,7 @@
   cursor: pointer;
 }
 .faqButton:visited{
-  color:hotpink;
+  color:#F5B056;
 }
 
 #ranking {
